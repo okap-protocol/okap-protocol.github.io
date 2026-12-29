@@ -1,0 +1,2403 @@
+{
+  "namespace": "e4701d8a-810d-4506-b37b-4beccc6f2f95",
+  "nodes": {
+    "translation": {
+      "id": "translation",
+      "kind": "Object",
+      "version": 1,
+      "column": 0,
+      "row": 0,
+      "year": "1954",
+      "references": [
+        "ibm"
+      ],
+      "topic": "",
+      "title": "Machine translation",
+      "attribution": "Early example · Georgetown and IBM",
+      "description": "In a 1954 demonstration, an IBM 701 translated a set of Russian sentences into English. It illustrates a goal shared by very different translation systems.",
+      "scope": "Rule systems, statistical translation, parallel corpora and the work of human translators.",
+      "granularity": "overview"
+    },
+    "encoder": {
+      "id": "encoder",
+      "kind": "Object",
+      "version": 1,
+      "column": 1,
+      "row": 0,
+      "year": "2014",
+      "references": [
+        "cho"
+      ],
+      "topic": "",
+      "title": "Encoder–decoder",
+      "attribution": "Cho et al. · Phrase modeling",
+      "description": "One network reads a sequence into a fixed-length vector. Another generates a target sequence from it. The authors used this model to score candidate phrase pairs in a translation system.",
+      "scope": "This is one recurrent implementation. Other sequence models from the same period remain to be added.",
+      "granularity": "example"
+    },
+    "align": {
+      "id": "align",
+      "kind": "Object",
+      "version": 1,
+      "column": 2,
+      "row": 0,
+      "year": "2014",
+      "references": [
+        "bah"
+      ],
+      "topic": "align",
+      "title": "Soft alignment",
+      "attribution": "Bahdanau, Cho and Bengio · Alignment",
+      "description": "For each new word, the model assigns fresh weights to the positions in the source sentence. Different parts of the translation can draw on different parts of the original.",
+      "scope": "This example uses additive attention for translation. Dot product scoring uses a different calculation.",
+      "granularity": "example"
+    },
+    "math": {
+      "id": "math",
+      "kind": "Object",
+      "version": 1,
+      "column": 0,
+      "row": 1,
+      "year": "",
+      "references": [
+        "mat"
+      ],
+      "topic": "",
+      "title": "Vectors & matrices",
+      "attribution": "Teaching source · Gilbert Strang, MIT",
+      "description": "A matrix arranges numbers in rows and columns. One entry of a matrix product can be computed as a dot product. For [1, 2] and [3, 4], this gives 1×3 + 2×4 = 11.",
+      "scope": "The history of linear algebra, numerical error and matrix algorithms. The lecture explains the operation and makes no priority claim.",
+      "granularity": "overview"
+    },
+    "dot": {
+      "id": "dot",
+      "kind": "Object",
+      "version": 1,
+      "column": 1,
+      "row": 1,
+      "year": "2015",
+      "references": [
+        "luong"
+      ],
+      "topic": "dot",
+      "title": "Dot product scoring",
+      "attribution": "Luong, Pham and Manning · Scoring methods",
+      "description": "A dot product between two state vectors scores a position in the source sentence. The paper compares this choice with other scoring functions.",
+      "scope": "The raw score still needs normalization before it can weight the information being combined.",
+      "granularity": "example"
+    },
+    "scaled": {
+      "id": "scaled",
+      "kind": "Object",
+      "version": 1,
+      "column": 2,
+      "row": 1,
+      "year": "2017",
+      "references": [
+        "qk",
+        "heads"
+      ],
+      "topic": "scaled",
+      "title": "Scaled dot product",
+      "attribution": "Vaswani et al. · Attention calculation",
+      "description": "Compute dot products between queries and keys, divide by the square root of the key dimension, then use softmax to turn the scores into weights for combining values.",
+      "scope": "This describes the calculation inside one head. The detailed graph covers the projections and concatenation.",
+      "granularity": "example"
+    },
+    "learning": {
+      "id": "learning",
+      "kind": "Object",
+      "version": 1,
+      "column": 0,
+      "row": 2,
+      "year": "1959",
+      "references": [
+        "samuel"
+      ],
+      "topic": "",
+      "title": "Machine learning",
+      "attribution": "Early example · Arthur L. Samuel",
+      "description": "Samuel reported how a checkers program improved its evaluation of positions through experience.",
+      "scope": "Statistical learning, neural networks, backpropagation and parameter optimization each have their own histories.",
+      "granularity": "overview"
+    },
+    "words": {
+      "id": "words",
+      "kind": "Object",
+      "version": 1,
+      "column": 1,
+      "row": 2,
+      "year": "2003",
+      "references": [
+        "bengio"
+      ],
+      "topic": "",
+      "title": "Word vectors",
+      "attribution": "Bengio et al. · Neural language modeling",
+      "description": "As the model learns to predict the next word, it also learns a vector for each word. Similar words can benefit from training examples in different sentences.",
+      "scope": "This is a documented example. Earlier work on distributed representations remains to be added.",
+      "granularity": "example"
+    },
+    "token": {
+      "id": "token",
+      "kind": "Object",
+      "version": 1,
+      "column": 2,
+      "row": 2,
+      "year": "2017",
+      "references": [
+        "token"
+      ],
+      "topic": "sin",
+      "title": "Token embeddings",
+      "attribution": "Vaswani et al. · Input representation",
+      "description": "A lookup maps each token to a learned vector. The model adds position information. The token representation and the way position is supplied can be recorded separately.",
+      "scope": "Vector lookup, weight tying and position encoding have separate records.",
+      "granularity": "example"
+    },
+    "compression": {
+      "id": "compression",
+      "kind": "Object",
+      "version": 1,
+      "column": 0,
+      "row": 4,
+      "year": "",
+      "references": [
+        "gage",
+        "sennrich"
+      ],
+      "topic": "",
+      "title": "Data compression",
+      "attribution": "Example source · Philip Gage",
+      "description": "A file often contains repeated patterns. An encoder can replace them with shorter symbols and store the rules needed to recover the original.",
+      "scope": "Information theory, entropy coding, dictionary methods, file formats and decompression software.",
+      "granularity": "overview"
+    },
+    "bpe": {
+      "id": "bpe",
+      "kind": "Object",
+      "version": 1,
+      "column": 1,
+      "row": 4,
+      "year": "1994",
+      "references": [
+        "gage",
+        "sennrich"
+      ],
+      "topic": "",
+      "title": "Byte pair encoding",
+      "attribution": "Philip Gage · Compression software",
+      "description": "Gage published compression and decompression code. The compressor repeatedly substitutes an unused byte for a frequent adjacent pair and records the substitution.",
+      "scope": "For ABABAB, an unused X can stand for AB, giving XXX. The decoder needs the rule X → AB, so a short input may not save space.",
+      "granularity": "example"
+    },
+    "subword": {
+      "id": "subword",
+      "kind": "Object",
+      "version": 1,
+      "column": 2,
+      "row": 4,
+      "year": "2016",
+      "references": [
+        "sennrich"
+      ],
+      "topic": "",
+      "title": "Subword units",
+      "attribution": "Sennrich, Haddow and Birch · Adapting BPE",
+      "description": "The paper cites Gage and changes the units being merged from bytes to characters or character sequences. The translation system can then represent rare words with familiar pieces.",
+      "scope": "The goal here is a vocabulary for translation. The date is the ACL edition. A preprint appeared in 2015.",
+      "granularity": "example"
+    },
+    "parallel": {
+      "id": "parallel",
+      "kind": "Object",
+      "version": 1,
+      "column": 0,
+      "row": 5,
+      "year": "",
+      "references": [
+        "parallel"
+      ],
+      "topic": "",
+      "title": "Parallel computing",
+      "attribution": "Engineering example · NVIDIA GP100",
+      "description": "Independent portions of a calculation can run on different execution units. Many entries of a matrix product can be evaluated at the same time.",
+      "scope": "Multicore processors, vector machines, scheduling, memory systems and distributed computing.",
+      "granularity": "overview"
+    },
+    "gpu": {
+      "id": "gpu",
+      "kind": "Object",
+      "version": 1,
+      "column": 1,
+      "row": 5,
+      "year": "",
+      "references": [
+        "parallel"
+      ],
+      "topic": "",
+      "title": "GPU execution",
+      "attribution": "Example · NVIDIA engineering",
+      "description": "A GPU distributes many similar operations across processing units. This branch illustrates one way to organize that work with a concrete chip design.",
+      "scope": "The evolution of GPUs, drivers, programming interfaces, math libraries and vendor implementations.",
+      "granularity": "overview"
+    },
+    "p100": {
+      "id": "p100",
+      "kind": "Object",
+      "version": 1,
+      "column": 2,
+      "row": 5,
+      "year": "",
+      "references": [
+        "parallel",
+        "p100"
+      ],
+      "topic": "",
+      "title": "Tesla P100",
+      "attribution": "NVIDIA · Hardware design",
+      "description": "The P100 is a hardware implementation of GPU parallelism for numerical workloads. The Transformer paper reports the model and number of accelerators used.",
+      "scope": "The data sheet illustrates a PCIe product. The paper does not establish the board variant or require later models to use the same hardware.",
+      "granularity": "example"
+    },
+    "program": {
+      "id": "program",
+      "kind": "Object",
+      "version": 1,
+      "column": 0,
+      "row": 6,
+      "year": "1948",
+      "references": [
+        "baby"
+      ],
+      "topic": "",
+      "title": "Stored programs",
+      "attribution": "Early example · Manchester Baby",
+      "description": "A machine can read and execute instructions held in memory. The University of Manchester documents a program run in June 1948 on Baby, built by Williams and Kilburn.",
+      "scope": "Logic circuits, memory, instruction sets, operating systems and programming languages. This is one early example.",
+      "granularity": "overview"
+    },
+    "compiler": {
+      "id": "compiler",
+      "kind": "Object",
+      "version": 1,
+      "column": 1,
+      "row": 6,
+      "year": "",
+      "references": [
+        "cc"
+      ],
+      "topic": "",
+      "title": "Compilers",
+      "attribution": "Tool example · Emscripten project",
+      "description": "Compilers translate source code to a target format. A toolchain can make an existing translation engine usable in a browser.",
+      "scope": "Compiler history, language front ends, optimization, linking and runtime libraries.",
+      "granularity": "overview"
+    },
+    "wasm": {
+      "id": "wasm",
+      "kind": "Object",
+      "version": 1,
+      "column": 2,
+      "row": 6,
+      "year": "2019",
+      "references": [
+        "wasm",
+        "cc"
+      ],
+      "topic": "",
+      "title": "WebAssembly",
+      "attribution": "W3C WebAssembly Working Group · Standard",
+      "description": "WebAssembly specifies a portable low-level code format. A compiler can emit it and a browser can provide the environment to execute it.",
+      "scope": "The date is the W3C Recommendation for Core 1.0. Browser implementations and later extensions are separate work.",
+      "granularity": "example"
+    },
+    "transformer": {
+      "id": "transformer",
+      "kind": "Object",
+      "version": 1,
+      "column": 3,
+      "row": 1,
+      "year": "2017",
+      "references": [
+        "arch",
+        "qk",
+        "heads",
+        "token"
+      ],
+      "topic": "transformer",
+      "title": "Transformer",
+      "attribution": "Vaswani et al. · Model architecture",
+      "description": "The paper organizes the encoder and decoder around attention. Multiple heads process relationships among tokens in parallel. Token representation, attention scoring and the arrangement of layers can each be traced separately.",
+      "scope": "Only three methodological paths appear here. The detailed graph covers residual connections, normalization and layer structure.",
+      "granularity": "example"
+    },
+    "training": {
+      "id": "training",
+      "kind": "Object",
+      "version": 1,
+      "column": 3,
+      "row": 4.5,
+      "year": "2017",
+      "references": [
+        "data",
+        "hardware"
+      ],
+      "topic": "",
+      "title": "English–German run",
+      "attribution": "Vaswani et al. · Experimental setup",
+      "description": "The English–German experiment used about 4.5 million sentence pairs encoded with BPE. The authors report training on one machine with eight NVIDIA P100 GPUs.",
+      "scope": "These are conditions of the reported experiment. Corpus contributors, data cleaning scripts and individual engineering roles remain to be documented.",
+      "granularity": "example"
+    },
+    "port": {
+      "id": "port",
+      "kind": "Object",
+      "version": 1,
+      "column": 3,
+      "row": 6,
+      "year": "2022",
+      "references": [
+        "port"
+      ],
+      "topic": "",
+      "title": "Browser port",
+      "attribution": "Bergamot project · Engine port",
+      "description": "The team compiled the translation engine to WebAssembly with Emscripten, adapted threading code and connected the engine to the add-on through JavaScript bindings.",
+      "scope": "This entry covers the port described in 2022. Individual commits, test cases and maintainers remain open for further entries.",
+      "granularity": "example"
+    },
+    "student": {
+      "id": "student",
+      "kind": "Object",
+      "version": 1,
+      "column": 4,
+      "row": 1,
+      "year": "2022",
+      "references": [
+        "teacher"
+      ],
+      "topic": "",
+      "title": "Model distillation",
+      "attribution": "Firefox Translations team · Model training and compression",
+      "description": "The team trained a large Transformer to generate translations, then used those translations to train a smaller model for personal computers. Weights were also quantized to eight bits.",
+      "scope": "The architecture link concerns the teacher. It establishes neither reuse of the 2017 weights nor identical teacher and student architectures.",
+      "granularity": "example"
+    },
+    "pack": {
+      "id": "pack",
+      "kind": "Object",
+      "version": 1,
+      "column": 4,
+      "row": 6,
+      "year": "2022",
+      "references": [
+        "pack"
+      ],
+      "topic": "",
+      "title": "On-demand files",
+      "attribution": "Bergamot project · API and packaging",
+      "description": "The prototype bundled every language file with the engine. A new interface let the engine accept file contents separately. Users could download just the language pairs they needed.",
+      "scope": "The change concerns distribution and deployment. It can be recorded independently of any claim to the translation algorithm.",
+      "granularity": "example"
+    },
+    "test": {
+      "id": "test",
+      "kind": "Object",
+      "version": 1,
+      "column": 5,
+      "row": 1,
+      "year": "2022",
+      "references": [
+        "bench"
+      ],
+      "topic": "",
+      "title": "CPU benchmark",
+      "attribution": "Firefox Translations team · Performance and quality evaluation",
+      "description": "For English to Portuguese on FLORES, the team reported 631 seconds for the teacher and 17.9 seconds for the quantized student to decode the dataset on one CPU core. BLEU fell from 52.5 to 50.7.",
+      "scope": "These are published measurements for a dataset. They do not give the latency of one web page. No independent replication is claimed.",
+      "granularity": "example"
+    },
+    "firefox": {
+      "id": "firefox",
+      "kind": "Object",
+      "version": 1,
+      "column": 5,
+      "row": 4.5,
+      "year": "2022",
+      "references": [
+        "addon",
+        "pack",
+        "teacher"
+      ],
+      "topic": "",
+      "title": "Firefox Translations",
+      "attribution": "Mozilla and the Bergamot consortium · Browser integration",
+      "description": "When a user requested a translation, the add-on ran the engine locally. Delivering this feature involved training a small model, porting an engine and changing how language files reached users.",
+      "scope": "This example concerns the 2022 Firefox Translations add-on. Interface design, accessibility, testing and later maintenance remain to be traced.",
+      "granularity": "example"
+    }
+  },
+  "edges": [
+    {
+      "source": "translation",
+      "target": "encoder",
+      "label": "Later approach to the same task",
+      "basis": "context",
+      "reference": null
+    },
+    {
+      "source": "encoder",
+      "target": "align",
+      "label": "Extends the encoder–decoder approach",
+      "basis": "documented",
+      "reference": "bah"
+    },
+    {
+      "source": "align",
+      "target": "transformer",
+      "label": "Earlier attention cited in the paper",
+      "basis": "documented",
+      "reference": "arch"
+    },
+    {
+      "source": "math",
+      "target": "dot",
+      "label": "Uses a dot product for scoring",
+      "basis": "documented",
+      "reference": "luong"
+    },
+    {
+      "source": "dot",
+      "target": "scaled",
+      "label": "Adds scaling to dot products",
+      "basis": "documented",
+      "reference": "heads"
+    },
+    {
+      "source": "scaled",
+      "target": "transformer",
+      "label": "Used inside multi-head attention",
+      "basis": "documented",
+      "reference": "heads"
+    },
+    {
+      "source": "learning",
+      "target": "words",
+      "label": "Another instance of learning from examples",
+      "basis": "context",
+      "reference": null
+    },
+    {
+      "source": "words",
+      "target": "token",
+      "label": "Two examples of learned representations",
+      "basis": "context",
+      "reference": null
+    },
+    {
+      "source": "token",
+      "target": "transformer",
+      "label": "Supplies input representations",
+      "basis": "documented",
+      "reference": "token"
+    },
+    {
+      "source": "compression",
+      "target": "bpe",
+      "label": "One compression method",
+      "basis": "documented",
+      "reference": "sennrich"
+    },
+    {
+      "source": "bpe",
+      "target": "subword",
+      "label": "Cites BPE and changes the merge units",
+      "basis": "documented",
+      "reference": "sennrich"
+    },
+    {
+      "source": "subword",
+      "target": "training",
+      "label": "BPE used for English–German",
+      "basis": "documented",
+      "reference": "data"
+    },
+    {
+      "source": "parallel",
+      "target": "gpu",
+      "label": "Illustrates parallel execution on a GPU",
+      "basis": "documented",
+      "reference": "parallel"
+    },
+    {
+      "source": "gpu",
+      "target": "p100",
+      "label": "A hardware implementation",
+      "basis": "documented",
+      "reference": "parallel"
+    },
+    {
+      "source": "p100",
+      "target": "training",
+      "label": "Eight P100 GPUs used in training",
+      "basis": "documented",
+      "reference": "hardware"
+    },
+    {
+      "source": "transformer",
+      "target": "training",
+      "label": "Training run in the paper",
+      "basis": "documented",
+      "reference": "data"
+    },
+    {
+      "source": "program",
+      "target": "compiler",
+      "label": "From executing programs to generating them",
+      "basis": "context",
+      "reference": null
+    },
+    {
+      "source": "compiler",
+      "target": "wasm",
+      "label": "Compilation target",
+      "basis": "documented",
+      "reference": "cc"
+    },
+    {
+      "source": "wasm",
+      "target": "port",
+      "label": "Target of the engine port",
+      "basis": "documented",
+      "reference": "port"
+    },
+    {
+      "source": "port",
+      "target": "pack",
+      "label": "Changes engine API and packaging",
+      "basis": "documented",
+      "reference": "pack"
+    },
+    {
+      "source": "pack",
+      "target": "firefox",
+      "label": "Delivers selected language pairs",
+      "basis": "documented",
+      "reference": "pack"
+    },
+    {
+      "source": "transformer",
+      "target": "student",
+      "label": "Architecture of the teacher model",
+      "basis": "documented",
+      "reference": "teacher"
+    },
+    {
+      "source": "student",
+      "target": "test",
+      "label": "Evaluates speed and quality",
+      "basis": "documented",
+      "reference": "bench"
+    },
+    {
+      "source": "student",
+      "target": "firefox",
+      "label": "Model trained for local translation",
+      "basis": "documented",
+      "reference": "teacher"
+    }
+  ],
+  "routes": [
+    {
+      "name": "Translation",
+      "ids": [
+        "translation",
+        "encoder",
+        "align",
+        "transformer",
+        "student",
+        "firefox"
+      ]
+    },
+    {
+      "name": "Attention",
+      "ids": [
+        "math",
+        "dot",
+        "scaled",
+        "transformer",
+        "student",
+        "firefox"
+      ]
+    },
+    {
+      "name": "Learning",
+      "ids": [
+        "learning",
+        "words",
+        "token",
+        "transformer",
+        "student",
+        "test"
+      ]
+    },
+    {
+      "name": "Compression",
+      "ids": [
+        "compression",
+        "bpe",
+        "subword",
+        "training"
+      ]
+    },
+    {
+      "name": "Hardware",
+      "ids": [
+        "parallel",
+        "gpu",
+        "p100",
+        "training"
+      ]
+    },
+    {
+      "name": "Browser engineering",
+      "ids": [
+        "program",
+        "compiler",
+        "wasm",
+        "port",
+        "pack",
+        "firefox"
+      ]
+    }
+  ],
+  "status": "Illustrative curation, pending review",
+  "sources": {
+    "ibm": {
+      "title": "IBM Developer · Introduction to natural language processing",
+      "locator": "Georgetown demonstration, 1954",
+      "url": "https://developer.ibm.com/learningpaths/get-started-artificial-intelligence/next-steps/beginner-natural-language-processing/"
+    },
+    "cho": {
+      "title": "Cho et al. · Learning Phrase Representations using RNN Encoder–Decoder",
+      "locator": "EMNLP 2014 · §2",
+      "url": "https://aclanthology.org/D14-1179/"
+    },
+    "bah": {
+      "title": "Bahdanau, Cho & Bengio · Jointly Learning to Align and Translate",
+      "locator": "v1 · pp. 2–3",
+      "url": "https://arxiv.org/pdf/1409.0473v1#page=3"
+    },
+    "mat": {
+      "title": "Gilbert Strang · MIT OpenCourseWare",
+      "locator": "Lecture 2 · Multiplying and Factoring Matrices",
+      "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/resources/lecture-2-multiplying-and-factoring-matrices/"
+    },
+    "luong": {
+      "title": "Luong, Pham & Manning · Effective Approaches to Attention-based Neural Machine Translation",
+      "locator": "v1 · §3.1, p. 3",
+      "url": "https://arxiv.org/pdf/1508.04025v1#page=3"
+    },
+    "samuel": {
+      "title": "Arthur L. Samuel · Some Studies in Machine Learning Using the Game of Checkers",
+      "locator": "IBM Journal of Research and Development · 1959",
+      "url": "https://ebiquity.umbc.edu/paper/html/id/1190/Some-Studies-in-Machine-Learning-Using-the-Game-of-Checkers"
+    },
+    "bengio": {
+      "title": "Bengio et al. · A Neural Probabilistic Language Model",
+      "locator": "JMLR 2003 · PDF p. 3",
+      "url": "https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf#page=3"
+    },
+    "gage": {
+      "title": "Philip Gage · A New Algorithm for Data Compression",
+      "locator": "1994 · archived text, PDF p. 1",
+      "url": "https://www.derczynski.com/papers/archive/BPE_Gage.pdf#page=1"
+    },
+    "sennrich": {
+      "title": "Sennrich, Haddow & Birch · Neural Machine Translation of Rare Words with Subword Units",
+      "locator": "ACL 2016 · pp. 1717–1718, Algorithm 1",
+      "url": "https://aclanthology.org/P16-1162.pdf#page=3"
+    },
+    "parallel": {
+      "title": "NVIDIA · Pascal Architecture Whitepaper",
+      "locator": "v1.2 · GP100, p. 10",
+      "url": "https://images.nvidia.com/content/pdf/tesla/whitepaper/pascal-architecture-whitepaper-v1.2.pdf#page=10"
+    },
+    "p100": {
+      "title": "NVIDIA · Tesla P100 PCIe",
+      "locator": "Product data sheet · p. 1",
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/tesla-p100/pdf/nvidia-tesla-p100-PCIe-datasheet.pdf#page=1"
+    },
+    "baby": {
+      "title": "University of Manchester · History and heritage",
+      "locator": "1948 · Small-Scale Experimental Machine",
+      "url": "https://www.cs.manchester.ac.uk/about/history-and-heritage/"
+    },
+    "cc": {
+      "title": "Emscripten · About Emscripten",
+      "locator": "Compiler toolchain",
+      "url": "https://emscripten.org/docs/introducing_emscripten/about_emscripten.html"
+    },
+    "wasm": {
+      "title": "W3C · WebAssembly Core Specification",
+      "locator": "1.0 · 2019 Recommendation, Introduction",
+      "url": "https://www.w3.org/TR/2019/REC-wasm-core-1-20191205/"
+    },
+    "arch": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · §§1–3, p. 2",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=2"
+    },
+    "qk": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · §3.2.1 · Eq. 1, p. 3",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=3"
+    },
+    "heads": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · Fig. 2 · §3.2.2, p. 4",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=4"
+    },
+    "token": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · §3.4, p. 5",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=5"
+    },
+    "data": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · §5.1, p. 6",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=6"
+    },
+    "hardware": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · §5.2, p. 7",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=7"
+    },
+    "teacher": {
+      "title": "Evgeny Pavlov · Training efficient neural network models for Firefox Translations",
+      "locator": "The model · Knowledge distillation · Quantization",
+      "url": "https://hacks.mozilla.org/2022/06/training-efficient-neural-network-models-for-firefox-translations/"
+    },
+    "bench": {
+      "title": "Evgeny Pavlov · Training efficient neural network models for Firefox Translations",
+      "locator": "Results · en–pt, FLORES",
+      "url": "https://hacks.mozilla.org/2022/06/training-efficient-neural-network-models-for-firefox-translations/"
+    },
+    "addon": {
+      "title": "Mozilla Hacks · Neural Machine Translation Engine for Firefox Translations add-on",
+      "locator": "Introduction · Firefox Translations add-on",
+      "url": "https://hacks.mozilla.org/2022/06/neural-machine-translation-engine-for-firefox-translations-add-on/"
+    },
+    "port": {
+      "title": "Mozilla Hacks · Neural Machine Translation Engine for Firefox Translations add-on",
+      "locator": "Prototyping · Porting to Wasm",
+      "url": "https://hacks.mozilla.org/2022/06/neural-machine-translation-engine-for-firefox-translations-add-on/"
+    },
+    "pack": {
+      "title": "Mozilla Hacks · Neural Machine Translation Engine for Firefox Translations add-on",
+      "locator": "Solution · Scalability, demand-based language support and binary size",
+      "url": "https://hacks.mozilla.org/2022/06/neural-machine-translation-engine-for-firefox-translations-add-on/"
+    },
+    "roles1": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · 2017-06-12 · p. 1, author note",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=1"
+    },
+    "roles7": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v7 · 2023-08-02 · p. 1, author note",
+      "url": "https://arxiv.org/pdf/1706.03762v7#page=1"
+    },
+    "tie7": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v7 · p. 5, §3.4 · ref. [30]",
+      "url": "https://arxiv.org/pdf/1706.03762v7#page=5"
+    },
+    "pos7": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v7 · p. 6, §3.5",
+      "url": "https://arxiv.org/pdf/1706.03762v7#page=6"
+    },
+    "pos1": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · p. 5, §3.5",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=5"
+    },
+    "ablate": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v7 · p. 9, Table 3, base & (E)",
+      "url": "https://arxiv.org/pdf/1706.03762v7#page=9"
+    },
+    "prior": {
+      "title": "Press & Wolf · Using the Output Embedding to Improve Language Models",
+      "locator": "EACL 2017 · PDF p. 3, TWWT",
+      "url": "https://aclanthology.org/E17-2025.pdf#page=3"
+    },
+    "trial": {
+      "title": "Press & Wolf · Using the Output Embedding to Improve Language Models",
+      "locator": "EACL 2017 · PDF p. 5, Table 8",
+      "url": "https://aclanthology.org/E17-2025.pdf#page=5"
+    },
+    "rare": {
+      "title": "Sennrich, Haddow & Birch · Neural Machine Translation of Rare Words with Subword Units",
+      "locator": "ACL 2016 · p. 1720, Table 2",
+      "url": "https://aclanthology.org/P16-1162.pdf#page=6"
+    },
+    "request": {
+      "title": "Bergamot Translator · Issue #28",
+      "locator": "2021-02-16 · opening request",
+      "url": "https://github.com/browsermt/bergamot-translator/issues/28"
+    },
+    "closure": {
+      "title": "Bergamot Translator · Issue #28",
+      "locator": "2021-05-18 · closing comment by abhi-agg",
+      "url": "https://github.com/browsermt/bergamot-translator/issues/28"
+    },
+    "modelPR": {
+      "title": "Bergamot Translator · PR #55",
+      "locator": "XapaJIaMnu · model loading",
+      "url": "https://github.com/browsermt/bergamot-translator/pull/55"
+    },
+    "shortPR": {
+      "title": "Bergamot Translator · PR #69",
+      "locator": "qianqianzhu · binary shortlist",
+      "url": "https://github.com/browsermt/bergamot-translator/pull/69"
+    },
+    "headsTrial": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v7 · p. 9, Table 3, base & (A)",
+      "url": "https://arxiv.org/pdf/1706.03762v7#page=9"
+    },
+    "fermatNote": {
+      "title": "University of Alberta · Notes on the Fermat Numbers",
+      "locator": "p. 1 · Fermat’s conjecture and Euler’s counterexample",
+      "url": "https://www.math.ualberta.ca/~isaac/math324/s10/fermat_numbers.pdf#page=1"
+    },
+    "fermatHistory": {
+      "title": "Heinz Klaus Strick · Pierre de Fermat",
+      "locator": "MacTutor · p. 3, Fermat primes",
+      "url": "https://mathshistory.st-andrews.ac.uk/Strick/fermat.pdf#page=3"
+    }
+  },
+  "resultBranches": {
+    "compare": {
+      "anchor": "token",
+      "column": 2,
+      "row": 3,
+      "title": "Learned positions",
+      "metric": "BLEU 25.8 → 25.7",
+      "topic": "sin"
+    },
+    "size": {
+      "anchor": "token",
+      "column": 1,
+      "row": 3,
+      "title": "Decoder-only tying",
+      "metric": "BLEU 16.79 → 16.54",
+      "topic": null
+    },
+    "headcount": {
+      "anchor": "transformer",
+      "column": 3,
+      "row": 0,
+      "title": "8 vs. 32 heads",
+      "metric": "BLEU 25.8 → 25.4",
+      "topic": "mha"
+    },
+    "measure": {
+      "anchor": "student",
+      "column": 4,
+      "row": 0,
+      "title": "Quantized student",
+      "metric": "BLEU 52.5 → 50.7",
+      "topic": null
+    }
+  },
+  "objects": {
+    "lookup": {
+      "id": "lookup",
+      "title": "Token vectors",
+      "type": "Method"
+    },
+    "tying": {
+      "id": "tying",
+      "title": "Weight tying",
+      "type": "Method"
+    },
+    "position": {
+      "id": "position",
+      "title": "Position representation",
+      "type": "Method"
+    },
+    "design": {
+      "id": "design",
+      "title": "Architecture",
+      "type": "Model"
+    },
+    "attention": {
+      "id": "attention",
+      "title": "Attention mechanisms",
+      "type": "Method"
+    },
+    "code": {
+      "id": "code",
+      "title": "Model & software",
+      "type": "Implementation"
+    },
+    "pairs": {
+      "id": "pairs",
+      "title": "Pair merging",
+      "type": "Algorithm"
+    },
+    "vocab": {
+      "id": "vocab",
+      "title": "Translation vocabulary",
+      "type": "Method"
+    },
+    "files": {
+      "id": "files",
+      "title": "Language file API",
+      "type": "Implementation"
+    },
+    "delivery": {
+      "id": "delivery",
+      "title": "Add-on deployment",
+      "type": "Implementation"
+    },
+    "models": {
+      "id": "models",
+      "title": "Local translation model",
+      "type": "Model"
+    },
+    "fermat": {
+      "id": "fermat",
+      "title": "Fermat number conjecture",
+      "type": "Hypothesis"
+    },
+    "counterexample": {
+      "id": "counterexample",
+      "title": "Counterexample",
+      "type": "Finding"
+    }
+  },
+  "contributions": {
+    "embedding": {
+      "id": "embedding",
+      "object": "lookup",
+      "role": "Uses",
+      "title": "Embedding lookup and scaling",
+      "work": "The encoder and decoder look up a vector for each token. They scale it by the square root of the model dimension before adding position information.",
+      "version": 1
+    },
+    "three": {
+      "id": "three",
+      "object": "tying",
+      "role": "Proposes",
+      "title": "Propose three-way tying",
+      "work": "Press and Wolf used a joint source and target vocabulary to share one matrix across the encoder input, decoder input and decoder output.",
+      "version": 1
+    },
+    "decoderTie": {
+      "id": "decoderTie",
+      "object": "tying",
+      "role": "Uses",
+      "title": "Decoder-only tying",
+      "work": "In DL4MT, the decoder input and output share weights. The encoder retains a separate embedding matrix.",
+      "version": 1
+    },
+    "size": {
+      "id": "size",
+      "object": "tying",
+      "role": "Measures",
+      "title": "Parameter count and BLEU",
+      "work": "The authors compared parameter counts and translation quality across three tying configurations.",
+      "version": 1,
+      "experiment": {
+        "conditions": "EN–DE · DL4MT · 300k updates",
+        "columns": [
+          "Tying",
+          "Parameters",
+          "Test BLEU ↑"
+        ],
+        "rows": [
+          [
+            "None",
+            "165M",
+            "16.79"
+          ],
+          [
+            "Decoder only",
+            "119M",
+            "16.54"
+          ],
+          [
+            "Three-way",
+            "79M",
+            "17.15"
+          ]
+        ],
+        "result": "Both configurations used fewer parameters than the untied baseline. Test BLEU fell by 0.25 with decoder-only tying and rose by 0.36 with three-way tying.",
+        "outcome": "trade-off"
+      }
+    },
+    "shared": {
+      "id": "shared",
+      "object": "tying",
+      "role": "Uses",
+      "title": "Sharing in the Transformer",
+      "work": "The two embedding layers and the projection before softmax share a matrix.",
+      "version": 1
+    },
+    "sinusoid": {
+      "id": "sinusoid",
+      "object": "position",
+      "role": "Proposes",
+      "title": "Parameter-free positions",
+      "work": "The position vector has no learned parameters. The Transformer adds a vector of alternating sine and cosine values to each token vector.",
+      "version": 1
+    },
+    "compare": {
+      "id": "compare",
+      "object": "position",
+      "role": "Measures",
+      "title": "Fixed vs. learned positions",
+      "work": "The authors replaced fixed position encodings with learned embeddings and compared translation quality.",
+      "version": 1,
+      "experiment": {
+        "conditions": "EN–DE · newstest2013 development set · 100k steps",
+        "columns": [
+          "Positions",
+          "BLEU ↑",
+          "PPL ↓"
+        ],
+        "rows": [
+          [
+            "Sinusoidal",
+            "25.8",
+            "4.92"
+          ],
+          [
+            "Learned",
+            "25.7",
+            "4.92"
+          ]
+        ],
+        "result": "No measured gain. Perplexity matched and BLEU differed by 0.1.",
+        "outcome": "no-gain"
+      }
+    },
+    "replace": {
+      "id": "replace",
+      "object": "design",
+      "role": "Proposes",
+      "title": "Replace recurrence with self-attention",
+      "work": "Proposed replacing recurrent networks with self-attention and initiated the evaluation.",
+      "version": 1
+    },
+    "scale": {
+      "id": "scale",
+      "object": "attention",
+      "role": "Proposes",
+      "title": "Scaled dot-product attention",
+      "work": "Scale dot products by the square root of the key dimension before computing attention weights.",
+      "version": 1
+    },
+    "multi": {
+      "id": "multi",
+      "object": "attention",
+      "role": "Proposes",
+      "title": "Multi-head attention",
+      "work": "Project queries, keys and values, compute attention in parallel and concatenate the outputs.",
+      "version": 1
+    },
+    "first": {
+      "id": "first",
+      "object": "code",
+      "role": "Implements",
+      "title": "Design and build initial models",
+      "work": "Designed and implemented the initial Transformer models together.",
+      "version": 1
+    },
+    "variants": {
+      "id": "variants",
+      "object": "code",
+      "role": "Measures",
+      "title": "Design and evaluate variants",
+      "work": "Designed, implemented, tuned and evaluated variants in the initial codebase and Tensor2Tensor. The note does not assign all trials in a particular table to one person.",
+      "version": 1
+    },
+    "engine": {
+      "id": "engine",
+      "object": "code",
+      "role": "Implements",
+      "title": "Initial code and inference",
+      "work": "Worked on the initial codebase, efficient inference, visualizations and experiments with model variants.",
+      "version": 1
+    },
+    "t2t": {
+      "id": "t2t",
+      "object": "code",
+      "role": "Implements",
+      "title": "Build Tensor2Tensor",
+      "work": "Designed and implemented parts of Tensor2Tensor, which replaced the earlier codebase.",
+      "version": 1
+    },
+    "compress": {
+      "id": "compress",
+      "object": "pairs",
+      "role": "Implements",
+      "title": "Codec implementation",
+      "work": "Gage published compression and decompression code. The compressor repeatedly substitutes an unused byte for a frequent adjacent pair and records the substitution.",
+      "version": 1
+    },
+    "adapt": {
+      "id": "adapt",
+      "object": "vocab",
+      "role": "Extends",
+      "title": "Adapt BPE for subwords",
+      "work": "The paper cites Gage and changes the units being merged from bytes to characters or character sequences. The translation system can then represent rare words with familiar pieces.",
+      "version": 1
+    },
+    "raretest": {
+      "id": "raretest",
+      "object": "vocab",
+      "role": "Measures",
+      "title": "Rare-word evaluation",
+      "work": "On English–German newstest2015, rare-word unigram F1 was 40.9 for BPE-60k and 41.8 for joint BPE-J90k.",
+      "version": 1
+    },
+    "trainbpe": {
+      "id": "trainbpe",
+      "object": "vocab",
+      "role": "Uses",
+      "title": "English–German training data",
+      "work": "The Transformer English–German experiment used BPE with a shared vocabulary of about 37,000 tokens.",
+      "version": 1
+    },
+    "requestbytes": {
+      "id": "requestbytes",
+      "object": "files",
+      "role": "Proposes",
+      "title": "Request byte-buffer input",
+      "work": "On 16 February 2021, @andrenatal requested an API that accepts model, vocabulary and shortlist bytes in place of filesystem paths.",
+      "version": 1
+    },
+    "modelbytes": {
+      "id": "modelbytes",
+      "object": "files",
+      "role": "Implements",
+      "title": "Model loading · PR #55",
+      "work": "Submitted changes to load the model from a byte array. Merged on 22 March 2021.",
+      "version": 1
+    },
+    "shortlist": {
+      "id": "shortlist",
+      "object": "files",
+      "role": "Implements",
+      "title": "Shortlist loading · PR #69",
+      "work": "Submitted support for reading a binary shortlist from a byte buffer. Merged on 1 April 2021.",
+      "version": 1
+    },
+    "browser": {
+      "id": "browser",
+      "object": "delivery",
+      "role": "Implements",
+      "title": "Port to WebAssembly",
+      "work": "The team compiled the translation engine to WebAssembly with Emscripten, adapted threading code and connected the engine to the add-on through JavaScript bindings.",
+      "version": 1
+    },
+    "download": {
+      "id": "download",
+      "object": "delivery",
+      "role": "Uses",
+      "title": "Download on demand",
+      "work": "The prototype bundled every language file with the engine. A new interface let the engine accept file contents separately. Users could download just the language pairs they needed.",
+      "version": 1
+    },
+    "distill": {
+      "id": "distill",
+      "object": "models",
+      "role": "Uses",
+      "title": "Distill and quantize",
+      "work": "The team trained a large Transformer to generate translations, then used those translations to train a smaller model for personal computers. Weights were also quantized to eight bits.",
+      "version": 1
+    },
+    "measure": {
+      "id": "measure",
+      "object": "models",
+      "role": "Measures",
+      "title": "CPU time and BLEU",
+      "work": "The team measured decoding time and translation quality for both models on the same language pair.",
+      "version": 1,
+      "experiment": {
+        "conditions": "EN–PT · FLORES dataset decoding · one CPU core",
+        "columns": [
+          "Model",
+          "Time",
+          "BLEU ↑"
+        ],
+        "rows": [
+          [
+            "Teacher",
+            "631 s",
+            "52.5"
+          ],
+          [
+            "Quantized student",
+            "17.9 s",
+            "50.7"
+          ]
+        ],
+        "result": "Decoding took less time and BLEU fell by 1.8. This comparison does not isolate distillation from quantization.",
+        "outcome": "trade-off"
+      }
+    },
+    "headcount": {
+      "id": "headcount",
+      "object": "attention",
+      "role": "Measures",
+      "title": "Increasing the head count",
+      "work": "The experiment holds computation constant. As the head count increases from 8 to 16 and 32, the key and value dimensions per head fall from 64 to 32 and 16.",
+      "version": 1,
+      "experiment": {
+        "conditions": "EN–DE · newstest2013 development set · 100k steps",
+        "columns": [
+          "Heads",
+          "dₖ / dᵥ",
+          "BLEU ↑",
+          "PPL ↓"
+        ],
+        "rows": [
+          [
+            "8",
+            "64 / 64",
+            "25.8",
+            "4.92"
+          ],
+          [
+            "16",
+            "32 / 32",
+            "25.8",
+            "4.91"
+          ],
+          [
+            "32",
+            "16 / 16",
+            "25.4",
+            "5.01"
+          ]
+        ],
+        "result": "BLEU was unchanged at 16 heads and fell by 0.4 at 32.",
+        "outcome": "no-gain"
+      }
+    },
+    "conjecture": {
+      "id": "conjecture",
+      "object": "fermat",
+      "role": "Proposes",
+      "title": "State the conjecture",
+      "work": "For every nonnegative integer n, the Fermat number Fₙ = 2^(2^n) + 1 is prime.",
+      "version": 1,
+      "proof": null,
+      "statementStatus": "refuted"
+    },
+    "refutation": {
+      "id": "refutation",
+      "object": "counterexample",
+      "role": "Refutes",
+      "title": "Exhibit a counterexample",
+      "work": "In 1732 Euler showed that for n = 5, F₅ = 4,294,967,297 = 641 × 6,700,417. Both factors exceed one.",
+      "version": 1
+    }
+  },
+  "claims": {
+    "embedding": {
+      "id": "claim-embedding",
+      "contribution": "embedding",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Vaswani et al. (team)",
+          "evidence": [
+            "token",
+            "pos1"
+          ],
+          "scope": "This records the configuration in the paper. The word vectors of Bengio et al. provide historical context.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Uses"
+    },
+    "three": {
+      "id": "claim-three",
+      "contribution": "three",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Ofir Press & Lior Wolf",
+          "evidence": [
+            "prior"
+          ],
+          "scope": "The claim covers the three-way translation scheme. Input–output tying in language models has a separate history.",
+          "basis": "authorStatement"
+        }
+      ],
+      "role": "Proposes"
+    },
+    "decoderTie": {
+      "id": "claim-decoderTie",
+      "contribution": "decoderTie",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Ofir Press & Lior Wolf",
+          "evidence": [
+            "trial"
+          ],
+          "scope": "This entry covers the configuration in Table 8. It makes no priority claim.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Uses"
+    },
+    "size": {
+      "id": "claim-size",
+      "contribution": "size",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Ofir Press & Lior Wolf",
+          "evidence": [
+            "trial"
+          ],
+          "scope": "Table 8 reports three DL4MT configurations. It does not measure parameter savings in the Transformer.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Measures"
+    },
+    "shared": {
+      "id": "claim-shared",
+      "contribution": "shared",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Vaswani et al. (team)",
+          "evidence": [
+            "token"
+          ],
+          "scope": "Section 3.4 already describes the three shared weights. The passage gives no source for that choice.",
+          "basis": "historicalEntry",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Vaswani et al. (team)",
+          "evidence": [
+            "tie7",
+            "prior"
+          ],
+          "scope": "Section 3.4 says “similar to [30]”. The citation documents a comparison. Direct adoption from Press and Wolf remains unresolved.",
+          "basis": "historicalEntry",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Uses"
+    },
+    "sinusoid": {
+      "id": "claim-sinusoid",
+      "contribution": "sinusoid",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1",
+            "pos1"
+          ],
+          "scope": "Section 3.5 gives the formula. The author note reports equal contributions without naming the proposer.",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Noam Shazeer",
+          "evidence": [
+            "roles7",
+            "pos7"
+          ],
+          "scope": "The authors name Shazeer for the parameter-free position representation. This attribution does not extend to token embeddings or weight tying.",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Proposes"
+    },
+    "compare": {
+      "id": "claim-compare",
+      "contribution": "compare",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Vaswani et al. (team)",
+          "evidence": [
+            "ablate",
+            "pos7"
+          ],
+          "scope": "Table 3 does not identify who ran this comparison. The measurements do not establish equivalence on other tasks.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Measures"
+    },
+    "replace": {
+      "id": "claim-replace",
+      "contribution": "replace",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "The first version reports equal contributions and random author order. It does not assign this task to an individual.",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Jakob Uszkoreit",
+          "evidence": [
+            "roles7",
+            "arch"
+          ],
+          "scope": "The paper describes roles within this project. The attribution is limited to the task listed here. Historical priority is a separate question.",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Proposes"
+    },
+    "scale": {
+      "id": "claim-scale",
+      "contribution": "scale",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "The first version reports equal contributions and random author order. It does not assign this task to an individual.",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Noam Shazeer",
+          "evidence": [
+            "roles7",
+            "qk"
+          ],
+          "scope": "The paper describes roles within this project. The attribution is limited to the task listed here. Historical priority is a separate question.",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Proposes"
+    },
+    "multi": {
+      "id": "claim-multi",
+      "contribution": "multi",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "The first version reports equal contributions and random author order. It does not assign this task to an individual.",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Noam Shazeer",
+          "evidence": [
+            "roles7",
+            "heads"
+          ],
+          "scope": "The paper describes roles within this project. The attribution is limited to the task listed here. Historical priority is a separate question.",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Proposes"
+    },
+    "first": {
+      "id": "claim-first",
+      "contribution": "first",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "The first version reports equal contributions and random author order. It does not assign this task to an individual.",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Ashish Vaswani & Illia Polosukhin",
+          "evidence": [
+            "roles7"
+          ],
+          "scope": "The paper describes roles within this project. The attribution is limited to the task listed here. Historical priority is a separate question.",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Implements"
+    },
+    "variants": {
+      "id": "claim-variants",
+      "contribution": "variants",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "The first version reports equal contributions and random author order. It does not assign this task to an individual.",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Niki Parmar",
+          "evidence": [
+            "roles7"
+          ],
+          "scope": "The paper describes roles within this project. The attribution is limited to the task listed here. Historical priority is a separate question.",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Measures"
+    },
+    "engine": {
+      "id": "claim-engine",
+      "contribution": "engine",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "The first version reports equal contributions and random author order. It does not assign this task to an individual.",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Llion Jones",
+          "evidence": [
+            "roles7"
+          ],
+          "scope": "The paper describes roles within this project. The attribution is limited to the task listed here. Historical priority is a separate question.",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Implements"
+    },
+    "t2t": {
+      "id": "claim-t2t",
+      "contribution": "t2t",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "The first version reports equal contributions and random author order. It does not assign this task to an individual.",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Łukasz Kaiser & Aidan N. Gomez",
+          "evidence": [
+            "roles7"
+          ],
+          "scope": "The paper describes roles within this project. The attribution is limited to the task listed here. Historical priority is a separate question.",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Implements"
+    },
+    "compress": {
+      "id": "claim-compress",
+      "contribution": "compress",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Philip Gage",
+          "evidence": [
+            "gage",
+            "sennrich"
+          ],
+          "scope": "The 1994 account describes a compressor. Segmentation for translation has its own entry.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Implements"
+    },
+    "adapt": {
+      "id": "claim-adapt",
+      "contribution": "adapt",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Rico Sennrich, Barry Haddow & Alexandra Birch",
+          "evidence": [
+            "sennrich"
+          ],
+          "scope": "The authors cite Gage and explain how to learn merges from a vocabulary.",
+          "basis": "authorStatement"
+        }
+      ],
+      "role": "Extends"
+    },
+    "raretest": {
+      "id": "claim-raretest",
+      "contribution": "raretest",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Rico Sennrich, Barry Haddow & Alexandra Birch",
+          "evidence": [
+            "rare"
+          ],
+          "scope": "Vocabulary sizes also differ. The scores do not isolate the effect of joint segmentation.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Measures"
+    },
+    "trainbpe": {
+      "id": "claim-trainbpe",
+      "contribution": "trainbpe",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Vaswani et al. (team)",
+          "evidence": [
+            "data"
+          ],
+          "scope": "The passage specifies the algorithm and vocabulary size. It does not identify the code revision or merge file.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Uses"
+    },
+    "requestbytes": {
+      "id": "claim-requestbytes",
+      "contribution": "requestbytes",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "@andrenatal",
+          "evidence": [
+            "request",
+            "closure"
+          ],
+          "scope": "This account filed the request. The closing comment identifies two pull requests, each recorded separately.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Proposes"
+    },
+    "modelbytes": {
+      "id": "claim-modelbytes",
+      "contribution": "modelbytes",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "@XapaJIaMnu",
+          "evidence": [
+            "modelPR",
+            "closure"
+          ],
+          "scope": "The account is credited for submitting this change. Other code authors, reviewers and maintainers may be recorded separately.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Implements"
+    },
+    "shortlist": {
+      "id": "claim-shortlist",
+      "contribution": "shortlist",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "@qianqianzhu",
+          "evidence": [
+            "shortPR",
+            "closure"
+          ],
+          "scope": "The account is credited for submitting this change. Other code authors, reviewers and maintainers may be recorded separately.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Implements"
+    },
+    "browser": {
+      "id": "claim-browser",
+      "contribution": "browser",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Bergamot team",
+          "evidence": [
+            "port"
+          ],
+          "scope": "This entry covers the port described in 2022. Individual commits, test cases and maintainers remain open for further entries.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Implements"
+    },
+    "download": {
+      "id": "claim-download",
+      "contribution": "download",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Bergamot team",
+          "evidence": [
+            "pack"
+          ],
+          "scope": "The change concerns distribution and deployment. It can be recorded independently of any claim to the translation algorithm.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Uses"
+    },
+    "distill": {
+      "id": "claim-distill",
+      "contribution": "distill",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Firefox Translations team",
+          "evidence": [
+            "teacher"
+          ],
+          "scope": "The architecture link concerns the teacher. It establishes neither reuse of the 2017 weights nor identical teacher and student architectures.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Uses"
+    },
+    "measure": {
+      "id": "claim-measure",
+      "contribution": "measure",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Firefox Translations team",
+          "evidence": [
+            "bench"
+          ],
+          "scope": "These are published measurements for a dataset. They do not give the latency of one web page. No independent replication is claimed.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Measures"
+    },
+    "headcount": {
+      "id": "claim-headcount",
+      "contribution": "headcount",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Vaswani et al. (team)",
+          "evidence": [
+            "headsTrial"
+          ],
+          "scope": "Neither configuration exceeded the baseline BLEU. Head dimensions changed as well, so the result is specific to these configurations.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Measures"
+    },
+    "conjecture": {
+      "id": "claim-conjecture",
+      "contribution": "conjecture",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Pierre de Fermat",
+          "evidence": [
+            "fermatNote",
+            "fermatHistory"
+          ],
+          "scope": "The record attributes the proposal. The first five values are prime, which does not prove the universal statement. The original correspondence remains to be added.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Proposes"
+    },
+    "refutation": {
+      "id": "claim-refutation",
+      "contribution": "refutation",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Leonhard Euler",
+          "evidence": [
+            "fermatNote",
+            "fermatHistory"
+          ],
+          "scope": "One counterexample refutes the universal statement. Euler is credited with the refutation. Fermat retains the proposal.",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Refutes"
+    }
+  },
+  "relationships": [
+    {
+      "id": "rel-1",
+      "source": "token",
+      "type": "Decomposes Into",
+      "target": "lookup",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-2",
+      "source": "token",
+      "type": "Decomposes Into",
+      "target": "tying",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-3",
+      "source": "token",
+      "type": "Combines",
+      "target": "position",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-4",
+      "source": "embedding",
+      "type": "Combines",
+      "target": "sinusoid",
+      "evidence": [
+        "pos1"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-5",
+      "source": "size",
+      "type": "Tests",
+      "target": "three",
+      "evidence": [
+        "trial"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-6",
+      "source": "shared",
+      "type": "Overlaps With",
+      "target": "three",
+      "evidence": [
+        "tie7",
+        "prior"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-7",
+      "source": "shared",
+      "type": "Derived From",
+      "target": "three",
+      "evidence": [
+        "tie7",
+        "prior"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "rel-8",
+      "source": "compare",
+      "type": "Tests",
+      "target": "sinusoid",
+      "evidence": [
+        "ablate",
+        "pos7"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-9",
+      "source": "lookup",
+      "type": "Overlaps With",
+      "target": "words",
+      "evidence": [
+        "bengio",
+        "token"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-10",
+      "source": "transformer",
+      "type": "Decomposes Into",
+      "target": "design",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-11",
+      "source": "transformer",
+      "type": "Decomposes Into",
+      "target": "attention",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-12",
+      "source": "transformer",
+      "type": "Decomposes Into",
+      "target": "position",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-13",
+      "source": "transformer",
+      "type": "Decomposes Into",
+      "target": "code",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-14",
+      "source": "first",
+      "type": "Implements",
+      "target": "replace",
+      "evidence": [
+        "roles7",
+        "arch"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-15",
+      "source": "multi",
+      "type": "Uses",
+      "target": "scale",
+      "evidence": [
+        "heads"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-16",
+      "source": "shared",
+      "type": "Applied To",
+      "target": "transformer",
+      "evidence": [
+        "token"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-17",
+      "source": "variants",
+      "type": "Overlaps With",
+      "target": "compare",
+      "evidence": [
+        "roles7",
+        "ablate"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "rel-18",
+      "source": "t2t",
+      "type": "Replaces",
+      "target": "engine",
+      "evidence": [
+        "roles7"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-19",
+      "source": "bpe",
+      "type": "Decomposes Into",
+      "target": "pairs",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-20",
+      "source": "bpe",
+      "type": "Applied To",
+      "target": "vocab",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-21",
+      "source": "bpe",
+      "type": "Related Topic",
+      "target": "tying",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-22",
+      "source": "adapt",
+      "type": "Extends",
+      "target": "compress",
+      "evidence": [
+        "sennrich"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-23",
+      "source": "raretest",
+      "type": "Tests",
+      "target": "adapt",
+      "evidence": [
+        "rare"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-24",
+      "source": "trainbpe",
+      "type": "Uses",
+      "target": "vocab",
+      "evidence": [
+        "data"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-25",
+      "source": "three",
+      "type": "Uses",
+      "target": "adapt",
+      "evidence": [
+        "prior"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-26",
+      "source": "firefox",
+      "type": "Decomposes Into",
+      "target": "files",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-27",
+      "source": "firefox",
+      "type": "Decomposes Into",
+      "target": "delivery",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-28",
+      "source": "firefox",
+      "type": "Decomposes Into",
+      "target": "models",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-29",
+      "source": "modelbytes",
+      "type": "Implements",
+      "target": "requestbytes",
+      "evidence": [
+        "modelPR",
+        "closure"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-30",
+      "source": "shortlist",
+      "type": "Implements",
+      "target": "requestbytes",
+      "evidence": [
+        "shortPR",
+        "closure"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-31",
+      "source": "download",
+      "type": "Uses",
+      "target": "files",
+      "evidence": [
+        "pack"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-32",
+      "source": "download",
+      "type": "Extends",
+      "target": "browser",
+      "evidence": [
+        "pack",
+        "port"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-33",
+      "source": "distill",
+      "type": "Uses",
+      "target": "transformer",
+      "evidence": [
+        "teacher"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-34",
+      "source": "measure",
+      "type": "Tests",
+      "target": "distill",
+      "evidence": [
+        "bench"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-35",
+      "source": "headcount",
+      "type": "Tests",
+      "target": "multi",
+      "evidence": [
+        "headsTrial"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-36",
+      "source": "refutation",
+      "type": "Refutes",
+      "target": "conjecture",
+      "evidence": [
+        "fermatNote",
+        "fermatHistory"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-37",
+      "source": "size",
+      "type": "Tests",
+      "target": "decoderTie",
+      "evidence": [
+        "trial"
+      ],
+      "status": "documented"
+    }
+  ],
+  "views": {
+    "token": {
+      "active": "sinusoid",
+      "objects": [
+        "lookup",
+        "tying",
+        "position"
+      ]
+    },
+    "transformer": {
+      "active": "replace",
+      "objects": [
+        "design",
+        "attention",
+        "position",
+        "code"
+      ]
+    },
+    "bpe": {
+      "active": "adapt",
+      "objects": [
+        "pairs",
+        "vocab",
+        "tying"
+      ]
+    },
+    "firefox": {
+      "active": "requestbytes",
+      "objects": [
+        "files",
+        "delivery",
+        "models"
+      ]
+    },
+    "fermat": {
+      "active": "conjecture",
+      "objects": [
+        "fermat",
+        "counterexample"
+      ]
+    },
+    "words": {
+      "parent": "token",
+      "active": "embedding"
+    },
+    "scaled": {
+      "parent": "transformer",
+      "active": "scale"
+    },
+    "subword": {
+      "parent": "bpe",
+      "active": "adapt"
+    },
+    "training": {
+      "parent": "bpe",
+      "active": "trainbpe"
+    },
+    "compression": {
+      "parent": "bpe",
+      "active": "compress"
+    },
+    "port": {
+      "parent": "firefox",
+      "active": "browser"
+    },
+    "pack": {
+      "parent": "firefox",
+      "active": "download"
+    },
+    "student": {
+      "parent": "firefox",
+      "active": "distill"
+    },
+    "test": {
+      "parent": "firefox",
+      "active": "measure"
+    },
+    "wasm": {
+      "parent": "firefox",
+      "active": "browser"
+    }
+  },
+  "curation": {
+    "id": "OKAP demo",
+    "type": "AI-assisted historical registration",
+    "review": "pending"
+  }
+}

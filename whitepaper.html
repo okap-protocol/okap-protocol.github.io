@@ -1,0 +1,975 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开放知识贡献归属协议白皮书 · OKAP</title><link rel="stylesheet" href="./site.css"></head>
+<body id="top"><header><nav><a class="logo" href="./">OKAP</a>
+<a href="./whitepaper.html">白皮书</a><a href="./case.html">案例</a><a href="./foundations.html">互动谱系 ↗</a><a class="language" hreflang="en" lang="en" href="./en/whitepaper.html">English</a></nav></header>
+<main><div class="reading"><aside><strong>目录</strong><a href="#s1">1. 协议概述</a><a href="#s2">2. 基本原则</a><a href="#s3">3. 核心数据模型</a><a href="#s4">4. 知识表达规范</a><a href="#s5">5. 知识谱系</a><a href="#s6">6. 知识贡献提取</a><a href="#s7">7. 贡献差分与归属分析</a><a href="#s8">8. 归属与历史争议</a><a href="#s9">9. 知识谱系维护</a><a href="#s10">10. 登记与认证</a><a href="#s11">11. 独立公益鉴定</a><a href="#s12">12. 公开成果归属义务</a><a href="#s13">13. 兼容性与外部系统</a><a href="#s14">14. 扩展与治理</a><a href="#s15">15. 参考技术架构</a><a href="#s16">16. 实施路线</a><a href="#s17">17. 待确定事项</a><a href="#s18">18. 协议愿景</a><hr><a href="./whitepaper.pdf">PDF ↗</a><a href="./whitepaper.docx" download>Word ↓</a><a href="./whitepaper.md" download>Markdown ↓</a></aside><article><h1>OKAP White Paper V0.6</h1>
+<h2>Open Knowledge Attribution Protocol</h2>
+<h3>开放知识贡献归属协议白皮书</h3>
+<p><strong>刘旌扬</strong> · <a href="mailto:academicjyliu@gmail.com">academicjyliu@gmail.com</a></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>协议名称</td>
+<td>Open Knowledge Attribution Protocol</td>
+</tr>
+<tr>
+<td>简称</td>
+<td>OKAP</td>
+</tr>
+<tr>
+<td>版本</td>
+<td>0.6.0</td>
+</tr>
+<tr>
+<td>状态</td>
+<td>Working Draft</td>
+</tr>
+<tr>
+<td>协议性质</td>
+<td>开放、非排他、可扩展的知识贡献归属协议</td>
+</tr>
+<tr>
+<td>适用范围</td>
+<td>学术研究、技术创新、工程设计、软件及科学数据等</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h1 id="s1">1. Introduction　协议概述</h1>
+<h2 id="s1.1">1.1 背景</h2>
+<p>生成式人工智能降低了知识生产、组合和传播的成本。</p>
+<p>AI 系统可依据已有资料进行推导和改写，生成论文、研究报告、技术方案和算法。</p>
+<p>知识经多次转述后，原始出处可能遗失。核实一项成果所沿用的方法、原贡献者及本次新增的工作，往往需要重新查阅大量文献和历史记录。</p>
+<p>来源缺失可能导致已有成果被重复申报为原创。原贡献者长期得不到应有的署名，也会影响其继续研究和公开成果的意愿。</p>
+<p>溯源记录若无法公开引用，后续研究者往往需要重复核查。</p>
+<h2 id="s1.2">1.2 协议目标</h2>
+<p>OKAP 旨在建立开放、机器可读、可持续修订的知识谱系，降低溯源和归属核查的成本。</p>
+<p>知识谱系支持按成果查询下列信息。</p>
+<ol>
+<li>成果所采用的已有知识。</li>
+<li>各项知识的提出者、证明者、验证者或实现者。</li>
+<li>本次工作在已有成果基础上新增或改进的部分。</li>
+<li>各项归属主张所依据的原始材料。</li>
+<li>尚未确定或存在争议的贡献关系。</li>
+</ol>
+<h2 id="s1.3">1.3 协议范围</h2>
+<p>OKAP 规定知识对象、贡献记录、归属主张和贡献关系的表达、登记、查询与交换方式。</p>
+<p>Credit 分配不在 OKAP 的协议范围内，可由辅助网络或其他协议实现。</p>
+<hr />
+<h1 id="s2">2. Fundamental Principles　基本原则</h1>
+<h2 id="s2.1">2.1 Open Knowledge</h2>
+<p>知识原则上允许自由学习、使用、传播、组合和再创新。</p>
+<p>知识贡献登记不自动产生知识内容的排他性控制权。</p>
+<h2 id="s2.2">2.2 Contribution Declaration</h2>
+<p>登记人自行声明其贡献，自行确定登记内容和粒度，并对声明负责。</p>
+<p>登记不要求达到统一的最小知识粒度或创新幅度。</p>
+<h2 id="s2.3">2.3 Contribution-level Attribution</h2>
+<p>以具体知识贡献作为归属基本单位。</p>
+<p>同一研究成果可以包含多个独立贡献，并分别归属于不同个人或组织。</p>
+<h2 id="s2.4">2.4 Automated Attribution</h2>
+<p>AI 可依据登记记录和原始材料提取知识对象、检索先例、比较贡献差分，并提出归属及关系建议。</p>
+<p>人工登记和AI 辅助登记适用相同的归属规则。</p>
+<h2 id="s2.5">2.5 Non-exclusive Attribution</h2>
+<p>贡献归属不等于知识所有权。</p>
+<p>确认原始贡献者，不意味着其他人不能自由使用、验证、扩展和重新实现相关知识。</p>
+<h2 id="s2.6">2.6 Public Attribution</h2>
+<p>私人学习、内部研究和内部开发不触发本协议的强制性归属申报义务。</p>
+<p>采用本协议的个人或机构在正式公开发表成果或申请排他性知识产权时，应当履行相应的归属义务。</p>
+<h2 id="s2.7">2.7 Open-world Assumption</h2>
+<p>知识库中没有记录某项知识，不代表该知识不存在。</p>
+<p>知识对象或关系尚未确定，不影响其他已确定知识的登记和归属。</p>
+<h2 id="s2.8">2.8 Multi-party Attribution</h2>
+<p>同一知识对象可以存在多个独立贡献者、多个发现事件和不同维度的历史优先权。</p>
+<p>不强制为复杂知识对象指定唯一原创者。</p>
+<h2 id="s2.9">2.9 Progressive Evolution</h2>
+<p>允许从粗粒度、不完整的知识谱系开始，逐步补充、细化和修正。</p>
+<h2 id="s2.10">2.10 Extensibility</h2>
+<p>协议采用模块化架构，允许持续增加知识类型、贡献类型、关系类型、领域规范和验证机制。</p>
+<hr />
+<h1 id="s3">3. Core Data Model　核心数据模型</h1>
+<p>OKAP采用三个核心实体和一个关系层。</p>
+<h2 id="s3.1">3.1 Knowledge Object（知识对象）</h2>
+<p>描述知识本身，不直接决定其贡献者。</p>
+<p>基本类型如下：</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标识</th>
+<th>定义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>概念</td>
+<td>Concept</td>
+<td>新概念或抽象对象</td>
+</tr>
+<tr>
+<td>定义</td>
+<td>Definition</td>
+<td>对概念的严格定义</td>
+</tr>
+<tr>
+<td>命题</td>
+<td>Proposition</td>
+<td>可以判断真假的知识陈述</td>
+</tr>
+<tr>
+<td>定理</td>
+<td>Theorem</td>
+<td>具有证明的数学结论</td>
+</tr>
+<tr>
+<td>原理</td>
+<td>Principle</td>
+<td>一般性规律</td>
+</tr>
+<tr>
+<td>假设</td>
+<td>Hypothesis</td>
+<td>待验证的科学假设</td>
+</tr>
+<tr>
+<td>模型</td>
+<td>Model</td>
+<td>理论或计算模型</td>
+</tr>
+<tr>
+<td>方法</td>
+<td>Method</td>
+<td>研究或工程方法</td>
+</tr>
+<tr>
+<td>算法</td>
+<td>Algorithm</td>
+<td>可执行的计算方法</td>
+</tr>
+<tr>
+<td>发现</td>
+<td>Finding</td>
+<td>实验或观测发现</td>
+</tr>
+<tr>
+<td>数据集</td>
+<td>Dataset</td>
+<td>具有独立价值的数据资源</td>
+</tr>
+<tr>
+<td>实现</td>
+<td>Implementation</td>
+<td>具有独立价值的工程实现</td>
+</tr>
+</tbody>
+</table></div>
+<p>允许多标签分类和未来扩展。</p>
+<h2 id="s3.2">3.2 Contribution Record（贡献记录）</h2>
+<p>描述围绕某一知识对象所完成的具体工作。同一知识对象允许有多条贡献记录。</p>
+<p>贡献分为三个主要类别。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>贡献类型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Knowledge Creation 知识创造</td>
+<td>提出、发现、定义、构造、证明、推导、推广、特化、扩展、改进、优化、组合</td>
+</tr>
+<tr>
+<td>Knowledge Validation 知识验证</td>
+<td>验证、独立复现、形式化验证、测量、交叉验证、证伪、适用边界验证、鲁棒性验证</td>
+</tr>
+<tr>
+<td>Knowledge Application 知识应用</td>
+<td>工程实现、应用、系统集成、技术转化、基准测试、工程化</td>
+</tr>
+</tbody>
+</table></div>
+<p>知识验证和知识应用均可以独立登记。</p>
+<p>例如，A提出命题P，B给出证明M1，C给出另一种证明M2，D完成M2的形式化验证。</p>
+<p>上述四项贡献可以分别登记。</p>
+<h2 id="s3.3">3.3 Attribution Claim（归属主张）</h2>
+<p>归属主张载明具体贡献及其贡献者。主张人与贡献者可以是不同的个人或组织。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claim ID</td>
+<td>归属主张标识</td>
+</tr>
+<tr>
+<td>Claimant</td>
+<td>提出主张的个人或组织</td>
+</tr>
+<tr>
+<td>Contributor</td>
+<td>所指的贡献者，历史补录未查明时明确标为未知</td>
+</tr>
+<tr>
+<td>Contribution ID</td>
+<td>对应的贡献记录</td>
+</tr>
+<tr>
+<td>Claimed Role</td>
+<td>所主张的贡献角色</td>
+</tr>
+<tr>
+<td>Supporting Evidence</td>
+<td>支持材料及具体位置</td>
+</tr>
+<tr>
+<td>Priority Evidence</td>
+<td>涉及优先权时所依据的时间记录和材料</td>
+</tr>
+<tr>
+<td>Attribution Status</td>
+<td>该项主张的核查或争议状态</td>
+</tr>
+</tbody>
+</table></div>
+<p>一项贡献记录可以关联多个归属主张。</p>
+<h2 id="s3.4">3.4 Attribution Relationship（贡献关系）</h2>
+<p>描述知识对象之间、贡献记录之间及二者之间的关系。涉及归属判断时，可直接指向所涉归属主张。</p>
+<p>关系应注明起点、终点、关系类型和已知依据。关系由起点指向终点。引用特定版本时，按第 13 章标明版本。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>关系</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Uses</td>
+<td>使用</td>
+</tr>
+<tr>
+<td>Derived From</td>
+<td>推导自</td>
+</tr>
+<tr>
+<td>Extends</td>
+<td>扩展</td>
+</tr>
+<tr>
+<td>Generalizes</td>
+<td>推广</td>
+</tr>
+<tr>
+<td>Specializes</td>
+<td>特化</td>
+</tr>
+<tr>
+<td>Combines</td>
+<td>组合</td>
+</tr>
+<tr>
+<td>Tests</td>
+<td>对所指的方法、配置或命题进行检验</td>
+</tr>
+<tr>
+<td>Supports</td>
+<td>所列证据在指定条件下支持目标主张</td>
+</tr>
+<tr>
+<td>Contradicts</td>
+<td>观测结果与目标主张在所列条件下的预期不符</td>
+</tr>
+<tr>
+<td>Refutes</td>
+<td>所列依据足以否定一个明确的命题</td>
+</tr>
+<tr>
+<td>Reproduces</td>
+<td>独立实验按所列判据复现了目标结果</td>
+</tr>
+<tr>
+<td>Implements</td>
+<td>实现</td>
+</tr>
+<tr>
+<td>Applied To</td>
+<td>应用于</td>
+</tr>
+<tr>
+<td>Independently Rediscovered</td>
+<td>独立重新发现</td>
+</tr>
+<tr>
+<td>Equivalent To</td>
+<td>在指定条件下等价</td>
+</tr>
+<tr>
+<td>Refines</td>
+<td>细化</td>
+</tr>
+<tr>
+<td>Decomposes Into</td>
+<td>拆解为</td>
+</tr>
+<tr>
+<td>Overlaps With</td>
+<td>存在知识重叠</td>
+</tr>
+<tr>
+<td>Consolidates</td>
+<td>整合</td>
+</tr>
+</tbody>
+</table></div>
+<p>必须区分知识相似、知识继承和实际来源关系。</p>
+<h2 id="s3.5">3.5 实验与结论</h2>
+<p>实验记录以 Tests 关联检验对象，列明方法、条件、对照组、指标和观测结果。未见改善、结果为阴性或未能复现的实验均可登记。进行检验本身不表明结论成立。</p>
+<p>对结果作出判断时，另行指明所判断的具体命题、适用条件及依据。一次未能复现的记录不能单独推导出原命题已被证伪。证据不足时可以只登记检验及观测。</p>
+<p>例如，在相同测试集上比较两种模型，模型 B 耗时较短，准确率较低。实验记录分别关联 A 和 B。对运行时间和准确率的判断应分别说明，不宜用一条关系判定 B 整体优于或劣于 A。</p>
+<p>导入旧版 Validates 关系时保留原文。材料仅表明实施过检验时，可另记 Tests。不得自动推定检验结果支持目标主张。</p>
+<hr />
+<h1 id="s4">4. Formal Representation　知识表达规范</h1>
+<p>知识对象应当支持多种机器可读形式。</p>
+<h2 id="s4.1">4.1 表达形式</h2>
+<ul>
+<li>Natural Language：自然语言。</li>
+<li>Mathematical：数学表达式和形式化证明。</li>
+<li>Computational：算法、伪代码和源代码。</li>
+<li>Structured Data：结构化数据。</li>
+<li>Empirical Record：实验和观测记录。</li>
+</ul>
+<h2 id="s4.2">4.2 表达层级</h2>
+<p>Level 1：Fully Formalized</p>
+<p>可以通过数学证明、代码执行或形式化验证进行机器级检查。</p>
+<p>Level 2：Structured</p>
+<p>通过标准字段、变量、条件和结构化自然语言表达。</p>
+<p>Level 3：Semantic</p>
+<p>通过自然语言描述，允许AI进行语义理解和比对。</p>
+<p>不能因为某类知识暂时无法完全形式化，就排除其登记资格。</p>
+<h2 id="s4.3">4.3 同一知识对象的不同表达</h2>
+<p>同一知识对象可以有多种名称、符号和表达形式。每一种表达均可关联其原始出处。</p>
+<p>不同表达经核查指向同一知识对象时，保留各自的出处、时间及相关贡献记录。</p>
+<h2 id="s4.4">4.4 适用条件</h2>
+<p>知识表达应保留影响其含义的前提、参数、范围及限制条件。</p>
+<p>例如，算法A和算法B对同一类输入产生相同输出，可以记录二者在该范围内的功能等价关系。算法的计算步骤、复杂度和工程实现另行比较。</p>
+<h2 id="s4.5">4.5 来源定位</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th>定位方式举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>论文、报告</td>
+<td>文献标识、版本、章节、公式或表格编号</td>
+</tr>
+<tr>
+<td>软件</td>
+<td>代码库、提交版本、文件及函数</td>
+</tr>
+<tr>
+<td>数据集</td>
+<td>数据集标识、版本、子集或记录编号</td>
+</tr>
+<tr>
+<td>实验</td>
+<td>实验编号、运行条件、测量记录</td>
+</tr>
+<tr>
+<td>历史文献</td>
+<td>馆藏机构、档案号、卷页或影印件位置</td>
+</tr>
+</tbody>
+</table></div>
+<p>仅能确定作品时，允许先登记作品级来源。具体位置可以后补。</p>
+<hr />
+<h1 id="s5">5. Knowledge Genealogy　知识谱系</h1>
+<h2 id="s5.1">5.1 核心定义</h2>
+<p>所有知识对象、贡献记录、归属主张和贡献关系共同构成 Knowledge Contribution Graph（知识贡献关系图谱），简称知识谱系。</p>
+<h2 id="s5.2">5.2 知识谱系的完整性</h2>
+<p>OKAP不要求知识谱系完整。允许来源悬空、贡献者未知、关系尚未确定及多种历史解释并存。</p>
+<p>尚未登记的作品可以直接作为来源引用。历史贡献的补录不要求原贡献者本人参与。</p>
+<h2 id="s5.3">5.3 Granularity --- 知识粒度</h2>
+<p>知识粒度示例：</p>
+<ul>
+<li>G0：领域。</li>
+<li>G1：主题。</li>
+<li>G2：知识家族。</li>
+<li>G3：独立知识对象。</li>
+<li>G4：精细化知识贡献。</li>
+</ul>
+<p>以上为示意层级，不强制所有学科遵循相同层次。</p>
+<h2 id="s5.4">5.4 Resolution Status --- 解析状态</h2>
+<p>知识解析状态与知识粒度相互独立。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>状态</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identified</td>
+<td>知识对象已明确识别</td>
+</tr>
+<tr>
+<td>Partially Resolved</td>
+<td>部分内容或关系已经确定</td>
+</tr>
+<tr>
+<td>Unresolved</td>
+<td>尚无法明确识别</td>
+</tr>
+<tr>
+<td>Contested</td>
+<td>存在不同解释或归属争议</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s5.5">5.5 Progressive Refinement --- 渐进式细化</h2>
+<p>粗粒度知识对象拆分时应遵循以下原则：</p>
+<ol>
+<li>保留原始知识对象。</li>
+<li>建立父子关系。</li>
+<li>保留细化历史。</li>
+<li>不自动继承未经确认的贡献归属。</li>
+<li>允许进一步拆解、合并和修正。</li>
+</ol>
+<h2 id="s5.6">5.6 Non-destructive Evolution --- 非破坏性演进</h2>
+<p>知识谱系采用版本化管理。</p>
+<p>细化、合并、更正和撤回应保留原始标识、版本、变更内容和时间。历史记录不得被无痕覆盖。</p>
+<hr />
+<h1 id="s6">6. Contribution Extraction　知识贡献提取</h1>
+<h2 id="s6.1">6.1 目标</h2>
+<p>从论文、研究报告、专利材料、算法文档、源代码、实验记录及其他知识载体中提取独立知识贡献。</p>
+<p>提取时应区分已有知识、作者声明的新增贡献、验证贡献及应用贡献。无法确定的内容单独标注。</p>
+<h2 id="s6.2">6.2 提取方式</h2>
+<p>允许人工提取、AI辅助提取或自动批量提取。</p>
+<p>原作者明确声明的内容、第三方根据历史材料补录的内容和AI推断的内容，应当分别标明。</p>
+<h2 id="s6.3">6.3 提取结果</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Knowledge Objects</td>
+<td>涉及的知识对象</td>
+</tr>
+<tr>
+<td>Contribution Records</td>
+<td>所提取的具体贡献</td>
+</tr>
+<tr>
+<td>Prior Work</td>
+<td>已知来源及候选先例</td>
+</tr>
+<tr>
+<td>Attribution Relationships</td>
+<td>已有或待核查的贡献关系</td>
+</tr>
+<tr>
+<td>Supporting Evidence</td>
+<td>原始材料及位置</td>
+</tr>
+<tr>
+<td>Uncertainty</td>
+<td>未确定的对象、关系及原因</td>
+</tr>
+</tbody>
+</table></div>
+<p>无法从材料中确定个人分工时，可以保留作品署名及团队信息。</p>
+<h2 id="s6.4">6.4 提取示例</h2>
+<p>论文B采用论文A提出的方法M，作者对M的一个步骤作了修改，并在数据集D上进行了对照实验。</p>
+<p>从论文B中可以分别提取：</p>
+<ol>
+<li>方法M及其来源A。</li>
+<li>对M所作的具体修改。</li>
+<li>实验所用数据集D及其来源。</li>
+<li>对照实验的条件和结果。</li>
+</ol>
+<p>论文B的作者可以分别声明其方法改进和实验贡献。</p>
+<hr />
+<h1 id="s7">7. Knowledge Attribution Engine　贡献差分与归属分析</h1>
+<h2 id="s7.1">7.1 核心目标</h2>
+<p>以具体贡献为单位，将当前登记与所选先例逐项比较。比较依据为登记原文、引用版本和所附材料。图谱中节点的位置、大小和显示状态不作为归属依据。</p>
+<p>贡献差分指本次登记相对于指定先例的具体变化。方法、适用条件、证明、实现、实验和数据分别比较。采用相同方法开展的独立实验仍可构成新的实验贡献。</p>
+<h2 id="s7.2">7.2 自动处理流程</h2>
+<ol>
+<li>提取知识对象和贡献主张。</li>
+<li>检索现有知识谱系及外部文献。</li>
+<li>比较已有知识与当前成果。</li>
+<li>区分已有贡献、新增贡献、验证贡献及应用贡献。</li>
+<li>记录归属判断、来源及未决事项。</li>
+<li>生成 Attribution Report（归属报告）。</li>
+</ol>
+<h2 id="s7.3">7.3 匹配类型</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exact Match</td>
+<td>内容相同</td>
+</tr>
+<tr>
+<td>Semantic Equivalence</td>
+<td>在指定条件下语义等价</td>
+</tr>
+<tr>
+<td>Logical Entailment</td>
+<td>一项陈述可以由另一项陈述推出</td>
+</tr>
+<tr>
+<td>Partial Overlap</td>
+<td>部分知识内容重叠</td>
+</tr>
+</tbody>
+</table></div>
+<p>实际来源和独立发现须依据相关材料另行判断。</p>
+<h2 id="s7.4">7.4 归属报告</h2>
+<p>报告按贡献分别列明：</p>
+<ul>
+<li>Attribution　已有贡献及其归属。</li>
+<li>Increment　比较对象、本次工作及具体差异。</li>
+<li>Evidence　支持材料、版本、位置和检索范围。</li>
+<li>Uncertainty　未决事项和相互冲突的证据。</li>
+</ul>
+<h2 id="s7.5">7.5 自动判断状态</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>状态</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attributed</td>
+<td>已识别已有贡献及其来源</td>
+</tr>
+<tr>
+<td>Increment Identified</td>
+<td>相对于所列先例，识别出新增部分</td>
+</tr>
+<tr>
+<td>No Increment Detected</td>
+<td>在本次比较中未识别出新增部分</td>
+</tr>
+<tr>
+<td>Uncertain</td>
+<td>依据不足，暂时无法判断</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s7.6">7.6 判断依据</h2>
+<p>AI应提供判断理由和证据。相似度分数不得单独作为实际来源的依据。</p>
+<p>在检索范围内未发现先例，不得直接认定为首次原创。</p>
+<hr />
+<h1 id="s8">8. Attribution and Historical Disputes　归属与历史争议</h1>
+<h2 id="s8.1">8.1 多方归属</h2>
+<p>同一知识对象可以拥有多个独立贡献者和不同类型的贡献记录。</p>
+<p>不强制唯一原创者。</p>
+<h2 id="s8.2">8.2 历史时间维度</h2>
+<p>归属主张允许记录：</p>
+<ul>
+<li>Discovery Time：发现时间。</li>
+<li>Documentation Time：文献记录时间。</li>
+<li>Communication Time：交流传播时间。</li>
+<li>Publication Time：公开发表时间。</li>
+<li>Registration Time：协议登记时间。</li>
+</ul>
+<p>时间允许精确日期、时间范围或未知值，并附带证据。</p>
+<h2 id="s8.3">8.3 不同归属维度</h2>
+<p>必须区分：</p>
+<ul>
+<li>Knowledge Priority：知识优先权。</li>
+<li>Contribution Attribution：具体贡献归属。</li>
+<li>Knowledge Influence：知识影响关系。</li>
+</ul>
+<p>登记时间仅说明何时登记，不能替代发现时间或公开发表时间。</p>
+<h2 id="s8.4">8.4 独立发现</h2>
+<p>如果B独立重新发现了A已经提出的命题：</p>
+<ul>
+<li>A原有的贡献和优先权记录予以保留。</li>
+<li>B可以记录独立重新发现事件。</li>
+<li>如果B提出新的证明方法，单独登记该证明贡献。</li>
+<li>如果B完成形式化验证，单独登记验证贡献。</li>
+</ul>
+<p>独立发现不自动产生对原始知识的优先权，也不排除其他新增贡献。</p>
+<h2 id="s8.5">8.5 争议状态</h2>
+<ul>
+<li>Established：有充分证据支持。</li>
+<li>Supported：有较强证据支持。</li>
+<li>Contested：存在实质性争议。</li>
+<li>Unresolved：暂时无法判断。</li>
+<li>Superseded：被后续证据或裁决更新。</li>
+</ul>
+<h2 id="s8.6">8.6 历史记录的修正</h2>
+<p>某一方法见于A于2000年发表的论文。后发现B于1995年公开的报告中已明确记载该方法。</p>
+<p>可以据此补录B的相关贡献，并修正已知最早公开记录。A是否参考过B的报告，仍须另有证据。A后来完成的实验、证明或实现分别保留。</p>
+<hr />
+<h1 id="s9">9. Knowledge Genealogy Maintenance　知识谱系维护</h1>
+<h2 id="s9.1">9.1 公开记录</h2>
+<p>纳入知识谱系的登记记录全部公开，每条记录均可独立查询、引用和交换。联系方式及保密材料按第 10 章和第 12 章另行处理。差分大小、检索排序和图谱显示方式不影响记录的公开状态。登记人可按第 10.3 节提交修订或撤回声明。</p>
+<h2 id="s9.2">9.2 社区维护</h2>
+<p>社区成员可依据登记记录和原始资料补充来源、建立关系、细化对象或提出更正。每次操作应保留提出人、时间、所涉记录及版本、变更内容和已知依据。</p>
+<p>对同一关系有不同判断时，各方可分别记录依据。后续判断应引用所涉及的记录，不得覆盖他人的声明。</p>
+<h2 id="s9.3">9.3 AI 辅助分析</h2>
+<p>AI 可从登记记录和公开资料中识别知识对象，生成初步谱系，列出可能的对应关系和先例。候选关系应标明生成方式和依据，供社区核对。登记人未声明的关系不得记作其本人声明。</p>
+<h2 id="s9.4">9.4 贡献差分与图谱显示</h2>
+<p>图谱展示各项登记及其关系，不以综合摘要替代单项声明。按第 7 章逐项比较登记内容，列明所选先例、版本和具体差异。尚未完成比较的记录不得按差分为零处理。</p>
+<p>为便于阅读，视图可以暂时隐藏相对于指定先例差分较小的记录。采用此类筛选时，应说明筛选条件、列出被隐藏的记录数，并提供展开全部记录的操作。按标识查询、完整检索和全量导出应包含这些记录。</p>
+<p>例如，甲登记方法，乙只改动了一个参数，丙在新数据集上复现实验。浏览方法演进时可暂时折叠乙的记录。丙的实验如采用乙的配置，仍须引用乙登记的具体版本。</p>
+<p>隐藏中间记录时应保留原有关系。折叠乙的记录后，不得将丙对乙的引用改为对甲的直接引用。</p>
+<h2 id="s9.5">9.5 整理记录</h2>
+<p>知识谱系的补充、整理、细化和修正，默认只保留操作和修订记录。整理者可以自行决定是否将其整理成果作为独立贡献登记。整理行为不改变原有知识的贡献归属。</p>
+<hr />
+<h1 id="s10">10. Registration and Certification　登记与认证</h1>
+<h2 id="s10.1">10.1 登记方式</h2>
+<ul>
+<li>Manual Registration　登记人直接填写贡献声明。</li>
+<li>AI-assisted Registration　AI从所提交的材料中提取贡献，登记人确认后提交。</li>
+<li>Historical Registration　第三方根据历史文献或其他材料补录已有贡献。</li>
+</ul>
+<h2 id="s10.2">10.2 登记内容</h2>
+<p>登记人应说明下列事项。</p>
+<ol>
+<li>所登记的知识对象或对应成果。</li>
+<li>具体贡献及所主张的角色。</li>
+<li>登记人及已知的贡献者。</li>
+<li>已知的上游来源和支持材料。</li>
+</ol>
+<p>正式提交时，登记人应逐项填写并确认贡献归属人。本人或团队的贡献应注明姓名、署名或组织名称。补录历史贡献时，原贡献者尚未查明的，应明确标为未知并注明材料出处。</p>
+<p>本人或团队声明贡献时，上游来源暂时无法确定的，允许注明未知。</p>
+<p>登记平台保存原始声明，生成记录标识、登记时间及版本信息。</p>
+<p>登记人应自行表述主要贡献主张，列明具体工作和适用条件。登记人代他人补录时，应分别记录双方的身份。联系方式可选，默认与公开记录分开保存。</p>
+<p>登记人可以单独提出猜想或命题，证明及反例可在以后分别登记。实验结果为阴性、未见改善或未能复现时，应保留实验方法、条件和观测结果。</p>
+<p>AI 辅助登记应保留主张原文，将候选依据定位到具体材料。缺少依据时可注明待补。登记人核对并确认拟提交的内容。</p>
+<h2 id="s10.3">10.3 登记与核查</h2>
+<p>公开登记完成后即可引用该记录。登记不以完成知识差分、自动审核、专家鉴定或原创认证为前提。</p>
+<p>登记人可以补充、更正或撤回声明。其他个人或机构可以提交补充材料或异议。</p>
+<p>核查结果应关联到被核查的具体主张及版本，不得替代登记人原始声明。</p>
+<h2 id="s10.4">10.4 认证</h2>
+<p>登记与认证必须分离。</p>
+<p>认证由提供该项服务的机构按其公开规则实施。认证记录应说明核验对象、范围、证据、核验机构和时间。</p>
+<p>例如，确认某篇论文的某一版本已经记载方法M，认证范围仅限于该项事实。涉及方法M的历史优先权时，应另行审查。</p>
+<h2 id="s10.5">10.5 登记人标识与签名</h2>
+<p>登记人可以使用公钥指纹作为可跨平台核对的标识。推荐对公钥的 SubjectPublicKeyInfo 结构作 DER 编码，计算 SHA-256 摘要，以算法名和十六进制摘要表示指纹。姓名、电子邮箱或电话号码的散列值不用于身份认证。</p>
+<p>签名对象应包括第 13.3 节规定的完整记录标识、版本、登记人、主要贡献主张、贡献人、所引材料、关联关系及登记时间。提交修订时应引用前一版本。签名方案应指明数据规范化规则、字符编码、算法及签名格式。</p>
+<p>一种参考实现采用 RFC 8785 规定的 JSON 规范化方式和 UTF-8 编码，以 ECDSA P-256 和 SHA-256 对带协议标识的记录签名。接收方按相同规则还原签名数据，核对公钥指纹并验证签名。私钥由登记人保管。</p>
+<p>签名核验的范围限于签名密钥与特定版本记录的对应关系。实名、机构身份和贡献事实分别核查。第三方补录的签名仅代表补录人。需要确认签名人身份时，应通过独立渠道核对公钥指纹或查验身份凭证。</p>
+<p>密钥更换时宜由新旧密钥共同签署更换记录。旧密钥遗失或失效时，应保留原指纹、失效时间及恢复依据。身份连续性无法核实时，应标为待核查。</p>
+<h2 id="s10.6">10.6 分布式存证</h2>
+<p>多个登记平台可以各自保存签名记录并相互交换。需要独立核验收录时间和记录完整性时，建议采用公开可验证的日志。区块链可用于定期公布多条记录的汇总摘要。</p>
+<p>一种实现方式是将每条签名记录的规范化数据作为叶节点输入，按照 RFC 9162 第 2.1 节构造 Merkle 树。平台公布树根、树大小和批次标识，向登记人返回包含证明。采用区块链时，存证凭据还应注明网络、交易标识及确认区块。</p>
+<p>核验方先验证记录签名，再由包含证明重算树根，与公开值比对。存证可证明相应记录至迟在该批次确认时已经存在。登记时间、公开发表时间及历史优先权应分别记录和核查。</p>
+<p>联系方式、私钥、未公开材料及可用于推测个人信息的摘要不得上链。更正和撤回应另行登记并引用原记录。使用区块链、开设钱包或支付链上费用均不作为登记条件。</p>
+<hr />
+<h1 id="s11">11. Adjudication　独立公益鉴定</h1>
+<h2 id="s11.1">11.1 组织定位</h2>
+<p>独立公益鉴定机构可以受理有关知识贡献归属的争议。</p>
+<p>鉴定范围包括：</p>
+<ul>
+<li>AI 辅助归属异议。</li>
+<li>原创性争议。</li>
+<li>多人贡献争议。</li>
+<li>独立发现争议。</li>
+<li>历史优先权争议。</li>
+<li>知识继承关系争议。</li>
+</ul>
+<h2 id="s11.2">11.2 申诉流程</h2>
+<ol>
+<li>申请人指明存在争议的记录、版本和具体事项。</li>
+<li>相关各方提交材料。</li>
+<li>鉴定机构选取相关领域专家。</li>
+<li>专家独立审查。</li>
+<li>鉴定机构形成鉴定报告，发布可公开的裁决记录。</li>
+</ol>
+<h2 id="s11.3">11.3 鉴定范围</h2>
+<p>鉴定意见应针对具体归属主张。同一成果中未涉及争议的其他贡献记录不受影响。</p>
+<p>证据不足以判定的事项，允许保留未决状态。</p>
+<h2 id="s11.4">11.4 裁决记录</h2>
+<p>裁决记录应包括鉴定机构、争议事项、证据、适用规则、鉴定意见及日期。</p>
+<p>接入OKAP的其他平台可以验证该裁决。</p>
+<p>裁决允许因新证据而修正，但历史记录必须保留。</p>
+<h2 id="s11.5">11.5 组织独立性</h2>
+<p>标准委员会、知识库运营者、AI 分析服务商和公益鉴定组织应保持组织与利益上的独立。</p>
+<p>标准委员会负责标准的制定和维护，不负责个案裁决。</p>
+<hr />
+<h1 id="s12">12. Public Attribution Obligation　公开成果归属义务</h1>
+<h2 id="s12.1">12.1 责任主体</h2>
+<p>责任主体是正式公开成果或提出排他性权利主张的个人或组织。</p>
+<p>成果是否使用AI生成或辅助完成，不影响归属义务。</p>
+<p>OKAP不要求AI开发者证明训练数据是否包含某项知识，也不要求开放模型权重和内部推理过程。</p>
+<h2 id="s12.2">12.2 触发场景</h2>
+<p><strong>公开发表：</strong></p>
+<ul>
+<li>学术论文。</li>
+<li>正式研究报告。</li>
+<li>公开技术报告。</li>
+<li>协议规定的其他正式知识发布。</li>
+</ul>
+<p><strong>排他性权利主张：</strong></p>
+<ul>
+<li>专利申请。</li>
+<li>其他适用的排他性知识产权申请。</li>
+</ul>
+<p>对于尚未公开的专利申请，可以采用保密提交和授权访问方式，避免提前泄露申请内容。</p>
+<h2 id="s12.3">12.3 归属义务</h2>
+<p>采用本协议的发布者或申请人应当：</p>
+<ol>
+<li>说明成果所包含的已知上游贡献及其来源。</li>
+<li>说明本人或本机构所主张的具体贡献。</li>
+<li>对尚未确定或存在争议的归属作出标记。</li>
+</ol>
+<p>上述工作可以人工完成，也可以使用兼容工具自动完成。</p>
+<p>涉及排他性权利主张时，可逐项列出所涉知识、已有来源及本次主张的范围。归属报告不直接确定权利是否成立及其范围。</p>
+<h2 id="s12.4">12.4 私人使用</h2>
+<p>私人学习、内部研究和内部开发不触发本协议的强制性归属申报义务。</p>
+<h2 id="s12.5">12.5 协议效力</h2>
+<p>OKAP作为开放协议，由个人或组织自行采纳。</p>
+<p>本协议本身不自动产生任何司法管辖区的法律强制力。知识贡献登记不改变原有的许可条件。</p>
+<hr />
+<h1 id="s13">13. Interoperability　兼容性与外部系统</h1>
+<p>OKAP允许复用已有标识、元数据、知识表达规范和检索系统。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>项目或标准</th>
+<th>适用范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenNovelty、NoveltyAgent</td>
+<td>贡献提取与历史先例检索</td>
+</tr>
+<tr>
+<td>ORKG</td>
+<td>结构化研究知识图谱</td>
+</tr>
+<tr>
+<td>Nanopublications</td>
+<td>机器可读的知识陈述及来源</td>
+</tr>
+<tr>
+<td>W3C PROV</td>
+<td>来源、活动和责任主体</td>
+</tr>
+<tr>
+<td>Web Annotation</td>
+<td>原文片段及其他证据位置</td>
+</tr>
+<tr>
+<td>OpenAlex</td>
+<td>学术作品和作者索引</td>
+</tr>
+<tr>
+<td>DataCite</td>
+<td>资源标识及元数据</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s13.1">13.1 互操作原则</h2>
+<ol>
+<li>使用已有稳定标准时优先复用。</li>
+<li>支持外部知识对象ID。</li>
+<li>支持外部贡献者身份。</li>
+<li>支持机器可读的知识关系。</li>
+<li>允许不同AI工具生成统一的OKAP归属报告。</li>
+<li>允许不同登记平台交换知识贡献记录。</li>
+</ol>
+<h2 id="s13.2">13.2 记录交换</h2>
+<p>记录交换应保留：</p>
+<ul>
+<li>原记录标识、版本、来源平台和时间。</li>
+<li>登记人、主张人、贡献者及其角色。</li>
+<li>对应的知识对象、贡献内容及适用条件。</li>
+<li>关系标识、类型、方向、两端引用及适用条件。</li>
+<li>证据、核查状态、异议及修订关系。</li>
+</ul>
+<p>同一条记录经不同平台转发，应保留其原始来源。多个平台引用同一份证据，不能据此认定存在多份独立证据。</p>
+<h2 id="s13.3">13.3 跨平台标识</h2>
+<p>每个登记库建立独立命名空间。建议在建库时生成一个随机 UUID 并持久保存。命名空间随原始记录保留。更换服务器、域名或运营者时，既有记录的标识保持不变。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>规则</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>namespace</td>
+<td>首次登记该记录的登记库命名空间</td>
+</tr>
+<tr>
+<td>kind</td>
+<td>Object、Contribution、Claim 或 Relationship</td>
+</tr>
+<tr>
+<td>id</td>
+<td>在同一命名空间和类型内唯一的本地标识，不得重新分配</td>
+</tr>
+<tr>
+<td>version</td>
+<td>该记录的版本标识。修订产生新版本并引用前一版本，旧版本可追溯</td>
+</tr>
+</tbody>
+</table></div>
+<p>前三项共同标识一条记录。引用具体内容时应同时给出 version。记录版本与协议版本、所引文献的版本分别保存。原始来源地址可随记录提供，供接收方查找。</p>
+<h2 id="s13.4">13.4 跨库引用与交换</h2>
+<ol>
+<li>转发或镜像记录时，保留原标识、版本和原始声明。接收方可另设本地索引。</li>
+<li>标识、版本及原始内容均相同的副本，可复用同一条记录，保留各自的转发来源。</li>
+<li>同一标识及版本对应不同原始内容时，保留各份材料并注明冲突，待核对来源及可用的签名。不得按接收时间覆盖。</li>
+<li>独立登记的记录保留各自标识。判断两个对象等价时，以 Equivalent To 记录等价条件和依据。等价关系不转移贡献归属，也不证明实际借鉴。</li>
+<li>译文应注明语言和原文版本。仅改变显示语言时保留原引用，译文不得覆盖原始声明。</li>
+<li>引用目标尚未收录时，保留完整引用，待取得对应记录后解析。登记库可分别维护索引，无须由同一机构分配全局编号。</li>
+</ol>
+<h2 id="s13.5">13.5 示例</h2>
+<p>以 A、B 代指两个登记库的命名空间。A 库中 (A, Object, parallel, 1) 表示并行计算，B 库中 (B, Object, parallel, 1) 表示 PaLM 的并行层结构。接收方分别保存两条记录。本地标识相同不足以认定对象相同。</p>
+<p>若 B 库引用 A 库记录的第 1 版，引用仍为 (A, Object, parallel, 1)。A 库发布第 2 版后，原引用仍指向第 1 版。B 库新增的关系使用 B 库自己的关系标识。</p>
+<hr />
+<h1 id="s14">14. Extensibility &amp; Governance　扩展与治理</h1>
+<h2 id="s14.1">14.1 四层架构</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>层级</th>
+<th>名称</th>
+<th>职责</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1</td>
+<td>Core Protocol</td>
+<td>核心数据结构和基本规则</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>Ontology Registry</td>
+<td>知识类型和关系类型</td>
+</tr>
+<tr>
+<td>L3</td>
+<td>Domain Extensions</td>
+<td>学科专业扩展</td>
+</tr>
+<tr>
+<td>L4</td>
+<td>Governance &amp; Evolution</td>
+<td>标准治理和版本演进</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s14.2">14.2 扩展机制</h2>
+<p>允许持续增加：</p>
+<ul>
+<li>Knowledge Object Type。</li>
+<li>Contribution Type。</li>
+<li>Relationship Type。</li>
+<li>Domain Profile。</li>
+<li>Validation Extension。</li>
+</ul>
+<p>采用全局唯一命名空间，避免不同领域标识冲突。</p>
+<p>第三方可以建立扩展，但应明确版本和兼容性。</p>
+<h2 id="s14.3">14.3 标准委员会</h2>
+<p>OKAP Standards Committee（标准委员会）拟承担以下职责：</p>
+<ul>
+<li>核心协议维护。</li>
+<li>知识本体管理。</li>
+<li>贡献归属规则。</li>
+<li>AI工具接口规范。</li>
+<li>领域扩展。</li>
+<li>版本兼容性。</li>
+</ul>
+<p>标准采用公开RFC、技术评审、公开讨论和委员会投票机制。</p>
+<p>任何符合协议的机构或个人均可独立运行知识登记服务。</p>
+<h2 id="s14.4">14.4 版本管理</h2>
+<p>采用语义化版本：</p>
+<ul>
+<li>Major：不兼容的核心语义变化。</li>
+<li>Minor：增加兼容的新类型和功能。</li>
+<li>Patch：定义及文档修正。</li>
+</ul>
+<p>已发布的标准应保留历史版本。</p>
+<hr />
+<h1 id="s15">15. Reference Architecture　参考技术架构</h1>
+<p>以下为参考架构。各层可以独立实现，同一平台不要求具备全部功能。</p>
+<h3>Layer 1：Contribution Extraction</h3>
+<p>负责从论文、代码、报告和实验材料中提取知识对象和贡献。</p>
+<p>可以集成OpenNovelty、ORKG及其他AI工具。</p>
+<h3>Layer 2：Knowledge Registry</h3>
+<p>负责知识对象、贡献记录、身份标识、来源和关系的持久化登记。</p>
+<p>可以兼容Nanopublications和W3C PROV。</p>
+<h3>Layer 3：Knowledge Genealogy</h3>
+<p>负责持续维护知识谱系，支持粗细粒度、悬空关系、细化、合并和多方关联。</p>
+<h3>Layer 4：Attribution Engine</h3>
+<p>依据登记记录及所引材料比较贡献差分，列出已有贡献、新增部分和待核查事项。</p>
+<h3>Layer 5：Curation Engine</h3>
+<p>支持社区补充来源、维护关系、记录修订和选择图谱显示范围。</p>
+<h3>Layer 6：Certification &amp; Adjudication</h3>
+<p>对接独立的认证、争议申诉和人工鉴定服务。</p>
+<h3>Layer 7：External Integration</h3>
+<p>负责对接学术出版、专利申请和其他正式知识发布系统。</p>
+<hr />
+<h1 id="s16">16. Implementation Roadmap　实施路线</h1>
+<p>知识谱系建设可以分领域独立开展。以下阶段允许并行实施。</p>
+<h2>Phase 1：Core Specification</h2>
+<p>明确核心实体、标识、关系语义、来源记录及版本管理规则。</p>
+<h2>Phase 2：Domain Knowledge Graph Prototype</h2>
+<p>各领域可以从已有公开文献、代码、数据和实验记录建立初始知识谱系。</p>
+<p>优先整理使用频繁、影响较大或存在归属争议的知识。允许粗粒度登记和来源悬空。</p>
+<h2>Phase 3：AI Attribution Prototype</h2>
+<p>集成现有贡献提取和新颖性分析工具。</p>
+<p>对同一组成果分别进行人工溯源和AI辅助溯源，比较所需时间、遗漏的先例、错误归属及人工复核工作量。</p>
+<h2>Phase 4：Community Curation</h2>
+<p>支持社区维护谱系。AI 可生成初步谱系及候选关系，供社区核对和补充。</p>
+<h2>Phase 5：Certification &amp; Adjudication</h2>
+<p>有需要的机构可以建立独立认证、申诉和公益鉴定服务。</p>
+<h2>Phase 6：External Adoption</h2>
+<p>支持学术出版、科研、软件开发及知识产权相关机构接入和交换归属记录。</p>
+<hr />
+<h1 id="s17">17. Open Issues　待确定事项</h1>
+<p>以下事项由后续RFC及各领域扩展规范确定：</p>
+<ol>
+<li>命名空间迁移、冲突处理及跨库引用的解析服务。</li>
+<li>跨平台记录交换格式及版本兼容规则。</li>
+<li>各领域的知识分类、粒度及等价判定方法。</li>
+<li>历史材料的时间精度及证据表达方式。</li>
+<li>跨领域等价关系的证据要求及适用条件。</li>
+<li>知识谱系覆盖率和归属准确性的评估方法。</li>
+<li>评估 AI 候选关系准确性和遗漏情况的方法。</li>
+<li>未公开成果及专利申请材料的保密处理。</li>
+<li>不同鉴定机构之间的裁决互认机制。</li>
+<li>各类出版及登记机构的实施细则。</li>
+</ol>
+<hr />
+<h1 id="s18">18. Final Statement　协议愿景</h1>
+<p>OKAP的长期目标是建立开放、可验证、持续演进的全球知识贡献关系图谱。</p>
+<p>任何个人或组织均可参与知识谱系建设，登记自己的贡献，补录已有知识的来源，并对现有归属提出补充或修正。</p>
+<p>同一项知识的来源一经查明，其归属记录即可供后续研究、发表和审核时引用。</p></article></div></main><footer>Open Knowledge Attribution Protocol　·　V0.6 工作草案<a href="#top">返回顶部 ↑</a></footer><script src="./language.js"></script></body></html>

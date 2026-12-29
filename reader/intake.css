@@ -1,0 +1,51 @@
+.intake{color:#23454b;font-size:15px;line-height:1.6;min-width:0}
+.intake .composer{background:white;border:1px solid #b7cecb;border-radius:10px;padding:14px}
+.intake .composer:focus-within{border-color:#087566;box-shadow:0 0 0 2px #00796e16}
+.intake .composer>textarea{display:block;border:none;resize:vertical;background:none;outline:none;min-height:137px;font:inherit;color:#1b383f;width:100%;padding:4px}
+.intake-actions,.draft-head,.intake .confirm{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.intake .intake-actions{border-top:1px solid #e4ecea;padding-top:12px}
+.intake small,.filename{font-size:13px;color:#536c71;overflow-wrap:anywhere}
+.intake .privacy{display:block;margin:10px 0}
+.intake .report{font-size:14px;color:#215e56;margin:10px 0}
+.intake button,#local .intake button{background:#006858;color:white;cursor:pointer;font:inherit;border:none;border-radius:6px;padding:7px 15px}
+.intake button:disabled{opacity:.6}
+.intake button:hover{filter:brightness(.9)}
+.intake .analyze,.intake .omit{margin-left:auto}
+.intake .drafts form,#local .intake form{margin:0;padding:0;background:none}
+.intake .proposal,#local .intake .proposal{padding:16px;background:#f3f8f7;border-radius:9px;margin:12px 0;border:1px solid #d7e7e4;overflow-wrap:anywhere}
+.draft-head b{color:#006858}
+.intake .draft-head .omit,#local .intake .omit{background:none;color:#7a4d30;font-size:13px;padding:2px}
+.intake .drafts :is(input,textarea,select),#local .intake .drafts :is(input,textarea,select){font:inherit;display:block;width:100%;min-width:0;padding:8px 10px;margin:8px 0 0;border-radius:5px;border:1px solid #bfd4d0;background:white}
+.intake .drafts .confirm input,#local .intake .drafts .confirm input{flex:1;min-width:130px;margin:0}
+.intake .drafts .draft-title,#local .intake .draft-title{font-weight:600}
+.intake label,.intake summary{margin:8px 0;display:block;font-size:14px}
+.intake summary{cursor:pointer;color:#00685f;display:list-item}
+.intake blockquote{margin:8px 0;padding-left:12px;border-left:2px solid #78a69c}
+.intake output{color:#8e3d14}
+.register{max-width:850px}
+#local .saved-entry{margin:16px 0;padding:15px;background:#edf6f3;overflow-wrap:anywhere}
+.saved-entry summary{font-weight:500}
+#local .saved-entry button{padding:4px 10px;color:#006858;background:none}
+#local .saved-entry h4{margin:4px 0}
+#local .saved-entry p{white-space:pre-wrap}
+.manual-record{margin:18px 0;cursor:pointer;color:#006858}
+@media(max-width:650px){.intake .intake-actions small{order:3;width:100%}.intake .composer{padding:10px}.intake button,#local .intake button{padding:6px 10px}.intake .proposal,#local .intake .proposal{padding:10px}}
+
+.register #local>details>summary{display:none}
+.register h2{margin-bottom:14px}
+.intake .composer .intake-actions small{margin-right:0}
+.intake .composer .upload{margin:0}
+.intake .declaration label,.intake .materials{font-weight:600;margin:0 0 8px}
+.intake .declaration small{font-weight:400}
+.intake .declaration :is(input,textarea){display:block;width:100%;border-radius:7px;border:1px solid #b7cecb;color:#18393d;background:#fff;font:400 15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;margin:5px 0 0;padding:10px 12px}
+.intake .primary-claim{resize:vertical}
+.person-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0 16px;margin:12px 0 8px}
+.intake .composer>textarea{min-height:85px}
+.intake .key-info{margin:8px 0;font-size:14px}
+.intake .key-id,.seal code,.verification{display:block;white-space:normal;overflow-wrap:anywhere;font-size:13px;margin:8px 0}
+.seal summary{cursor:pointer;color:#006858}
+.intake .drafts .unlink,#local .intake .unlink{padding:3px 5px;color:#006858;background:none;text-decoration:underline;font-size:13px}
+.intake .demo-notice{background:#fff5df;border-left:3px solid #b17a2d;padding:10px 14px;color:#694719;font-size:14px;margin:0 0 18px;line-height:1.55}
+.intake .pick,#local .intake .pick{background:transparent;padding:4px 0;color:#006858;font-weight:600;font-size:14px}
+.intake .pick:hover{text-decoration:underline}
+.intake input[hidden]{display:none!important}

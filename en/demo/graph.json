@@ -1,0 +1,2907 @@
+{
+  "snapshot": "83182b366c59d4fcb4c571d0c83729e821cf7ce7a7d15584cc96de10ef8f3581",
+  "cutoff": "2023-06-30",
+  "works": {
+    "align": {
+      "id": "align",
+      "version": "1409.0473v1",
+      "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+      "author": "Bahdanau et al.",
+      "url": "https://arxiv.org/pdf/1409.0473v1",
+      "date": "2014-09-01",
+      "pages": 15
+    },
+    "luong": {
+      "id": "luong",
+      "version": "1508.04025v1",
+      "title": "Effective Approaches to Attention-based Neural Machine Translation",
+      "author": "Luong et al.",
+      "url": "https://arxiv.org/pdf/1508.04025v1",
+      "date": "2015-08-17",
+      "pages": 11
+    },
+    "res": {
+      "id": "res",
+      "version": "1512.03385v1",
+      "title": "Deep Residual Learning for Image Recognition",
+      "author": "He et al.",
+      "url": "https://arxiv.org/pdf/1512.03385v1",
+      "date": "2015-12-10",
+      "pages": 12
+    },
+    "gelu": {
+      "id": "gelu",
+      "version": "1606.08415v1",
+      "title": "Bridging Nonlinearities and Stochastic Regularizers with Gaussian Error Linear Units",
+      "author": "Hendrycks & Gimpel",
+      "url": "https://arxiv.org/pdf/1606.08415v1",
+      "date": "2016-06-27",
+      "pages": 6
+    },
+    "ln": {
+      "id": "ln",
+      "version": "1607.06450v1",
+      "title": "Layer Normalization",
+      "author": "Ba et al.",
+      "url": "https://arxiv.org/pdf/1607.06450v1",
+      "date": "2016-07-21",
+      "pages": 14
+    },
+    "glu": {
+      "id": "glu",
+      "version": "1612.08083v1",
+      "title": "Language Modeling with Gated Convolutional Networks",
+      "author": "Dauphin et al.",
+      "url": "https://arxiv.org/pdf/1612.08083v1",
+      "date": "2016-12-23",
+      "pages": 8
+    },
+    "moe": {
+      "id": "moe",
+      "version": "1701.06538v1",
+      "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+      "author": "Shazeer et al.",
+      "url": "https://arxiv.org/pdf/1701.06538v1",
+      "date": "2017-01-23",
+      "pages": 19
+    },
+    "sil": {
+      "id": "sil",
+      "version": "1702.03118v1",
+      "title": "Sigmoid-Weighted Linear Units for Neural Network Function Approximation in Reinforcement Learning",
+      "author": "Elfwing et al.",
+      "url": "https://arxiv.org/pdf/1702.03118v1",
+      "date": "2017-02-10",
+      "pages": 18
+    },
+    "tr": {
+      "id": "tr",
+      "version": "1706.03762v1",
+      "title": "Attention Is All You Need",
+      "author": "Vaswani et al.",
+      "url": "https://arxiv.org/pdf/1706.03762v1",
+      "date": "2017-06-12",
+      "pages": 15
+    },
+    "rel": {
+      "id": "rel",
+      "version": "1803.02155v1",
+      "title": "Self-Attention with Relative Position Representations",
+      "author": "Shaw et al.",
+      "url": "https://arxiv.org/pdf/1803.02155v1",
+      "date": "2018-03-06",
+      "pages": 5
+    },
+    "bert": {
+      "id": "bert",
+      "version": "1810.04805v1",
+      "title": "BERT",
+      "author": "Devlin et al.",
+      "url": "https://arxiv.org/pdf/1810.04805v1",
+      "date": "2018-10-11",
+      "pages": 14
+    },
+    "xl": {
+      "id": "xl",
+      "version": "1901.02860v1",
+      "title": "Transformer-XL",
+      "author": "Dai et al.",
+      "url": "https://arxiv.org/pdf/1901.02860v1",
+      "date": "2019-01-09",
+      "pages": 18
+    },
+    "sparse": {
+      "id": "sparse",
+      "version": "1904.10509v1",
+      "title": "Generating Long Sequences with Sparse Transformers",
+      "author": "Child et al.",
+      "url": "https://arxiv.org/pdf/1904.10509v1",
+      "date": "2019-04-23",
+      "pages": 10
+    },
+    "mac": {
+      "id": "mac",
+      "version": "1906.02762v1",
+      "title": "Understanding and Improving Transformer From a Multi-Particle Dynamic System Point of View",
+      "author": "Lu et al.",
+      "url": "https://arxiv.org/pdf/1906.02762v1",
+      "date": "2019-06-06",
+      "pages": 15
+    },
+    "rms": {
+      "id": "rms",
+      "version": "1910.07467v1",
+      "title": "Root Mean Square Layer Normalization",
+      "author": "Zhang & Sennrich",
+      "url": "https://arxiv.org/pdf/1910.07467v1",
+      "date": "2019-10-16",
+      "pages": 14
+    },
+    "mqa": {
+      "id": "mqa",
+      "version": "1911.02150v1",
+      "title": "Fast Transformer Decoding: One Write-Head is All You Need",
+      "author": "Shazeer",
+      "url": "https://arxiv.org/pdf/1911.02150v1",
+      "date": "2019-11-06",
+      "pages": 9
+    },
+    "prenorm": {
+      "id": "prenorm",
+      "version": "2002.04745v1",
+      "title": "On Layer Normalization in the Transformer Architecture",
+      "author": "Xiong et al.",
+      "url": "https://arxiv.org/pdf/2002.04745v1",
+      "date": "2020-02-12",
+      "pages": 42
+    },
+    "swiglu": {
+      "id": "swiglu",
+      "version": "2002.05202v1",
+      "title": "GLU Variants Improve Transformer",
+      "author": "Shazeer",
+      "url": "https://arxiv.org/pdf/2002.05202v1",
+      "date": "2020-02-12",
+      "pages": 5
+    },
+    "long": {
+      "id": "long",
+      "version": "2004.05150v1",
+      "title": "Longformer",
+      "author": "Beltagy et al.",
+      "url": "https://arxiv.org/pdf/2004.05150v1",
+      "date": "2020-04-10",
+      "pages": 14
+    },
+    "conf": {
+      "id": "conf",
+      "version": "2005.08100v1",
+      "title": "Conformer",
+      "author": "Gulati et al.",
+      "url": "https://arxiv.org/pdf/2005.08100v1",
+      "date": "2020-05-16",
+      "pages": 5
+    },
+    "vit": {
+      "id": "vit",
+      "version": "2010.11929v1",
+      "title": "An Image Is Worth 16×16 Words",
+      "author": "Dosovitskiy et al.",
+      "url": "https://arxiv.org/pdf/2010.11929v1",
+      "date": "2020-10-22",
+      "pages": 21
+    },
+    "switch": {
+      "id": "switch",
+      "version": "2101.03961v1",
+      "title": "Switch Transformers",
+      "author": "Fedus et al.",
+      "url": "https://arxiv.org/pdf/2101.03961v1",
+      "date": "2021-01-11",
+      "pages": 31
+    },
+    "swin": {
+      "id": "swin",
+      "version": "2103.14030v1",
+      "title": "Swin Transformer",
+      "author": "Liu et al.",
+      "url": "https://arxiv.org/pdf/2103.14030v1",
+      "date": "2021-03-25",
+      "pages": 13
+    },
+    "rope": {
+      "id": "rope",
+      "version": "2104.09864v1",
+      "title": "RoFormer",
+      "author": "Su et al.",
+      "url": "https://arxiv.org/pdf/2104.09864v1",
+      "date": "2021-04-20",
+      "pages": 12
+    },
+    "alibi": {
+      "id": "alibi",
+      "version": "2108.12409v1",
+      "title": "Train Short, Test Long",
+      "author": "Press et al.",
+      "url": "https://arxiv.org/pdf/2108.12409v1",
+      "date": "2021-08-27",
+      "pages": 23
+    },
+    "lora": {
+      "id": "lora",
+      "version": "2106.09685v1",
+      "title": "LoRA",
+      "author": "Hu et al.",
+      "url": "https://arxiv.org/pdf/2106.09685v1",
+      "date": "2021-06-17",
+      "pages": 20
+    },
+    "palm": {
+      "id": "palm",
+      "version": "2204.02311v1",
+      "title": "PaLM",
+      "author": "Chowdhery et al.",
+      "url": "https://arxiv.org/pdf/2204.02311v1",
+      "date": "2022-04-05",
+      "pages": 83
+    },
+    "flash": {
+      "id": "flash",
+      "version": "2205.14135v1",
+      "title": "FlashAttention",
+      "author": "Dao et al.",
+      "url": "https://arxiv.org/pdf/2205.14135v1",
+      "date": "2022-05-27",
+      "pages": 31
+    },
+    "squeeze": {
+      "id": "squeeze",
+      "version": "2206.00888v2",
+      "title": "Squeezeformer",
+      "author": "Kim et al.",
+      "url": "https://arxiv.org/pdf/2206.00888v2",
+      "date": "2022-10-15",
+      "pages": 14
+    },
+    "llama": {
+      "id": "llama",
+      "version": "2302.13971v1",
+      "title": "LLaMA",
+      "author": "Touvron et al.",
+      "url": "https://arxiv.org/pdf/2302.13971v1",
+      "date": "2023-02-27",
+      "pages": 27
+    },
+    "gqa": {
+      "id": "gqa",
+      "version": "2305.13245v1",
+      "title": "GQA",
+      "author": "Ainslie et al.",
+      "url": "https://arxiv.org/pdf/2305.13245v1",
+      "date": "2023-05-22",
+      "pages": 7
+    }
+  },
+  "nodes": {
+    "align": {
+      "id": "align",
+      "group": "Attention",
+      "title": "Soft alignment",
+      "aliases": [
+        "additive attention",
+        "alignment model"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "dot": {
+      "id": "dot",
+      "group": "Attention",
+      "title": "Dot product scoring",
+      "aliases": [
+        "dot product attention",
+        "dot-product attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "local": {
+      "id": "local",
+      "group": "Long sequences",
+      "title": "Local alignment window",
+      "aliases": [
+        "local attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "res": {
+      "id": "res",
+      "group": "Normalization",
+      "title": "Residual connection",
+      "aliases": [
+        "residual connection",
+        "residual connections",
+        "residual learning"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "gelu": {
+      "id": "gelu",
+      "group": "Feed-forward networks",
+      "title": "GELU",
+      "aliases": [
+        "Gaussian error linear unit",
+        "GELU"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "ln": {
+      "id": "ln",
+      "group": "Normalization",
+      "title": "LayerNorm",
+      "aliases": [
+        "layer normalization",
+        "layer norm",
+        "LayerNorm"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "glu": {
+      "id": "glu",
+      "group": "Feed-forward networks",
+      "title": "GLU gating",
+      "aliases": [
+        "gated linear unit",
+        "gated linear units",
+        "GLU"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "moe": {
+      "id": "moe",
+      "group": "Experts and efficiency",
+      "title": "Sparse expert layer",
+      "aliases": [
+        "mixture of experts",
+        "mixture-of-experts",
+        "MoE",
+        "sparse mixture of experts",
+        "SMoE"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "topk": {
+      "id": "topk",
+      "group": "Experts and efficiency",
+      "title": "Noisy top-k gating",
+      "aliases": [
+        "noisy top-k gating",
+        "noisy top k"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "silu": {
+      "id": "silu",
+      "group": "Feed-forward networks",
+      "title": "SiL activation",
+      "aliases": [
+        "sigmoid-weighted linear unit",
+        "SiLU",
+        "SiL",
+        "Swish-1"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "transformer": {
+      "id": "transformer",
+      "group": "Architecture",
+      "title": "Transformer",
+      "aliases": [
+        "Transformer",
+        "encoder-decoder architecture"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "encoder": {
+      "id": "encoder",
+      "group": "Architecture",
+      "title": "Encoder layer",
+      "aliases": [
+        "Transformer encoder",
+        "encoder stack"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "decoder": {
+      "id": "decoder",
+      "group": "Architecture",
+      "title": "Decoder layer",
+      "aliases": [
+        "Transformer decoder",
+        "decoder stack",
+        "decoder-only transformer"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "scaled": {
+      "id": "scaled",
+      "group": "Attention",
+      "title": "Scaled dot product",
+      "aliases": [
+        "scaled dot-product attention",
+        "scaled dot product attention",
+        "SDPA"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "mha": {
+      "id": "mha",
+      "group": "Attention",
+      "title": "Multi-head attention",
+      "aliases": [
+        "multi-head attention",
+        "multi-head self-attention",
+        "multihead attention",
+        "MHA",
+        "multi-headed attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "self": {
+      "id": "self",
+      "group": "Attention",
+      "title": "Self-attention",
+      "aliases": [
+        "self-attention",
+        "self attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "cross": {
+      "id": "cross",
+      "group": "Attention",
+      "title": "Cross-attention",
+      "aliases": [
+        "cross-attention",
+        "encoder-decoder attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "causal": {
+      "id": "causal",
+      "group": "Attention",
+      "title": "Causal masking",
+      "aliases": [
+        "causal attention",
+        "causal masking",
+        "masked self-attention",
+        "causal mask"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "ffn": {
+      "id": "ffn",
+      "group": "Feed-forward networks",
+      "title": "Position-wise FFN",
+      "aliases": [
+        "position-wise feed-forward networks",
+        "position-wise feed-forward network",
+        "FFN",
+        "feed-forward network"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "sin": {
+      "id": "sin",
+      "group": "Position encoding",
+      "title": "Sinusoidal encoding",
+      "aliases": [
+        "sinusoidal positional encoding",
+        "sinusoidal position embeddings",
+        "sine and cosine"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "post": {
+      "id": "post",
+      "group": "Normalization",
+      "title": "Post-LN",
+      "aliases": [
+        "Post-LN",
+        "post-norm",
+        "post normalization"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "rel": {
+      "id": "rel",
+      "group": "Position encoding",
+      "title": "Relative positions",
+      "aliases": [
+        "relative position representations",
+        "relative position embeddings"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "bert": {
+      "id": "bert",
+      "group": "Applications",
+      "title": "BERT encoder",
+      "aliases": [
+        "BERT",
+        "bidirectional transformer encoder"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "mlm": {
+      "id": "mlm",
+      "group": "Applications",
+      "title": "Masked LM",
+      "aliases": [
+        "masked language model",
+        "masked language modeling",
+        "MLM"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "nsp": {
+      "id": "nsp",
+      "group": "Applications",
+      "title": "Next sentence prediction",
+      "aliases": [
+        "next sentence prediction",
+        "NSP"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "rec": {
+      "id": "rec",
+      "group": "Long sequences",
+      "title": "Segment recurrence",
+      "aliases": [
+        "segment-level recurrence",
+        "Transformer-XL"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "xlpos": {
+      "id": "xlpos",
+      "group": "Position encoding",
+      "title": "Cross-segment positions",
+      "aliases": [
+        "relative positional encodings",
+        "relative positional encoding"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "sparse": {
+      "id": "sparse",
+      "group": "Long sequences",
+      "title": "Sparse attention",
+      "aliases": [
+        "factorized self-attention",
+        "sparse transformer"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "stride": {
+      "id": "stride",
+      "group": "Long sequences",
+      "title": "Strided attention",
+      "aliases": [
+        "strided attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "mac": {
+      "id": "mac",
+      "group": "Feed-forward networks",
+      "title": "Macaron FFNs",
+      "aliases": [
+        "Macaron Net",
+        "Macaron",
+        "half-step residual"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "rms": {
+      "id": "rms",
+      "group": "Normalization",
+      "title": "RMSNorm",
+      "aliases": [
+        "RMSNorm",
+        "RMS Norm",
+        "root mean square layer normalization",
+        "root mean square normalization"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "prms": {
+      "id": "prms",
+      "group": "Normalization",
+      "title": "Partial RMSNorm",
+      "aliases": [
+        "pRMSNorm",
+        "partial RMSNorm"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "mqa": {
+      "id": "mqa",
+      "group": "Attention",
+      "title": "Multi-query attention",
+      "aliases": [
+        "multi-query attention",
+        "multi-query",
+        "MQA"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "pre": {
+      "id": "pre",
+      "group": "Normalization",
+      "title": "Pre-LN analysis",
+      "aliases": [
+        "pre-normalization",
+        "pre-norm",
+        "Pre-LN",
+        "pre-layer normalization",
+        "pre-layernorm"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "warmup": {
+      "id": "warmup",
+      "group": "Normalization",
+      "title": "Pre-LN and warmup",
+      "aliases": [
+        "warm-up stage",
+        "learning rate warmup"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "swiglu": {
+      "id": "swiglu",
+      "group": "Feed-forward networks",
+      "title": "SwiGLU",
+      "aliases": [
+        "SwiGLU",
+        "Swish gated linear unit"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "geglu": {
+      "id": "geglu",
+      "group": "Feed-forward networks",
+      "title": "GEGLU",
+      "aliases": [
+        "GEGLU",
+        "GeGLU activation"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "glutest": {
+      "id": "glutest",
+      "group": "Feed-forward networks",
+      "title": "Gated FFN comparison",
+      "aliases": [
+        "GLU variants",
+        "GLU perplexity"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "window": {
+      "id": "window",
+      "group": "Long sequences",
+      "title": "Sliding window attention",
+      "aliases": [
+        "sliding window attention",
+        "sliding-window attention",
+        "sliding window",
+        "SWA"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "dilation": {
+      "id": "dilation",
+      "group": "Long sequences",
+      "title": "Dilated windows",
+      "aliases": [
+        "dilated sliding window",
+        "dilated attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "global": {
+      "id": "global",
+      "group": "Long sequences",
+      "title": "Global attention",
+      "aliases": [
+        "global attention",
+        "Longformer"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "conf": {
+      "id": "conf",
+      "group": "Applications",
+      "title": "Conformer block",
+      "aliases": [
+        "Conformer",
+        "Conformer block"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "conftest": {
+      "id": "conftest",
+      "group": "Applications",
+      "title": "Conformer ablation",
+      "aliases": [
+        "Macaron ablation"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "vit": {
+      "id": "vit",
+      "group": "Applications",
+      "title": "ViT image patches",
+      "aliases": [
+        "Vision Transformer",
+        "ViT",
+        "image patches"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "cls": {
+      "id": "cls",
+      "group": "Applications",
+      "title": "ViT class token",
+      "aliases": [
+        "classification token",
+        "class token"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "switch": {
+      "id": "switch",
+      "group": "Experts and efficiency",
+      "title": "Switch routing",
+      "aliases": [
+        "Switch Transformer",
+        "Switch Transformers",
+        "single expert"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "swin": {
+      "id": "swin",
+      "group": "Applications",
+      "title": "Shifted windows",
+      "aliases": [
+        "Swin Transformer",
+        "shifted windows",
+        "shifted window"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "merge": {
+      "id": "merge",
+      "group": "Applications",
+      "title": "Patch merging",
+      "aliases": [
+        "patch merging"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "rope": {
+      "id": "rope",
+      "group": "Position encoding",
+      "title": "Rotary embeddings",
+      "aliases": [
+        "rotary position embedding",
+        "rotary position embeddings",
+        "rotary positional embeddings",
+        "rotary embeddings",
+        "RoPE",
+        "RoFormer"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "alibi": {
+      "id": "alibi",
+      "group": "Position encoding",
+      "title": "ALiBi linear bias",
+      "aliases": [
+        "ALiBi",
+        "attention with linear biases"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "lora": {
+      "id": "lora",
+      "group": "Experts and efficiency",
+      "title": "LoRA",
+      "aliases": [
+        "LoRA",
+        "low-rank adaptation"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "palm": {
+      "id": "palm",
+      "group": "Model design",
+      "title": "PaLM architecture",
+      "aliases": [
+        "PaLM"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "parallel": {
+      "id": "parallel",
+      "group": "Model design",
+      "title": "PaLM parallel layers",
+      "aliases": [
+        "parallel layers",
+        "parallel formulation"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "flash": {
+      "id": "flash",
+      "group": "Experts and efficiency",
+      "title": "FlashAttention",
+      "aliases": [
+        "FlashAttention",
+        "Flash Attention",
+        "Flash-Attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "recompute": {
+      "id": "recompute",
+      "group": "Experts and efficiency",
+      "title": "Recomputation",
+      "aliases": [
+        "recomputation"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "bflash": {
+      "id": "bflash",
+      "group": "Experts and efficiency",
+      "title": "Block-sparse variant",
+      "aliases": [
+        "block-sparse FlashAttention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "squeeze": {
+      "id": "squeeze",
+      "group": "Applications",
+      "title": "Squeezeformer",
+      "aliases": [
+        "Squeezeformer",
+        "Transformer-style block"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "unet": {
+      "id": "unet",
+      "group": "Applications",
+      "title": "Temporal U-Net",
+      "aliases": [
+        "Temporal U-Net"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "llama": {
+      "id": "llama",
+      "group": "Model design",
+      "title": "LLaMA architecture",
+      "aliases": [
+        "LLaMA"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "gqa": {
+      "id": "gqa",
+      "group": "Attention",
+      "title": "Grouped-query attention",
+      "aliases": [
+        "grouped-query attention",
+        "grouped query attention",
+        "grouped-query",
+        "grouped query",
+        "GQA"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "convert": {
+      "id": "convert",
+      "group": "Attention",
+      "title": "GQA conversion",
+      "aliases": [
+        "GQA checkpoint",
+        "uptraining"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    }
+  },
+  "records": {
+    "align": {
+      "id": "record:align",
+      "object": "align",
+      "role": "Method",
+      "description": "In translation, the decoder assigns weights to source positions at each step and computes a weighted sum to form the context.",
+      "page": "align:3",
+      "anchor": "weighted sum of these annotations"
+    },
+    "dot": {
+      "id": "record:dot",
+      "object": "dot",
+      "role": "Comparison",
+      "description": "The dot product of the target and source states gives an alignment score. The paper compares it with other scoring functions.",
+      "page": "luong:3",
+      "anchor": "dot"
+    },
+    "local": {
+      "id": "record:local",
+      "object": "local",
+      "role": "Method",
+      "description": "Attention is restricted to a window around a selected source position. This paper studies translation alignment. Later causal sliding windows serve a different purpose.",
+      "page": "luong:4",
+      "anchor": "window centered"
+    },
+    "res": {
+      "id": "record:res",
+      "object": "res",
+      "role": "Method",
+      "description": "A shortcut adds the input directly to the learned function, giving F(x) + x and preserving a direct path through the network.",
+      "page": "res:2",
+      "anchor": "F(x) + x"
+    },
+    "gelu": {
+      "id": "record:gelu",
+      "object": "gelu",
+      "role": "Definition",
+      "description": "The Gaussian cumulative distribution function weights the input. A sigmoid gives a different weighting.",
+      "page": "gelu:2",
+      "anchor": "GELU(x)"
+    },
+    "ln": {
+      "id": "record:ln",
+      "object": "ln",
+      "role": "Definition",
+      "description": "Normalization statistics are computed across the hidden units of one layer for a single example.",
+      "page": "ln:2",
+      "anchor": "all the hidden units"
+    },
+    "glu": {
+      "id": "record:glu",
+      "object": "glu",
+      "role": "Definition",
+      "description": "One linear branch is multiplied elementwise by the output of a sigmoid gate.",
+      "page": "glu:2",
+      "anchor": "sigmoid function"
+    },
+    "moe": {
+      "id": "record:moe",
+      "object": "moe",
+      "role": "Method",
+      "description": "A sparse gate selects a small subset of experts for each input. This entry covers the sparse implementation in this paper. Priority for the broader mixture-of-experts model is outside its scope.",
+      "page": "moe:1",
+      "anchor": "Sparsely-Gated"
+    },
+    "topk": {
+      "id": "record:topk",
+      "object": "topk",
+      "role": "Method",
+      "description": "After adding noise, the gate retains the k highest scores and normalizes them. Other top-k schemes may omit the noise.",
+      "page": "moe:4",
+      "anchor": "Noisy Top-K Gating"
+    },
+    "silu": {
+      "id": "record:silu",
+      "object": "silu",
+      "role": "Definition",
+      "description": "Equation 9 multiplies the input by its own sigmoid. This record identifies a documented instance and leaves the earliest public disclosure open.",
+      "page": "sil:4",
+      "anchor": "zk σ(zk )"
+    },
+    "transformer": {
+      "id": "record:transformer",
+      "object": "transformer",
+      "role": "Architecture",
+      "description": "An attention-based sequence transduction architecture dispenses with recurrent and convolutional layers.",
+      "page": "tr:1",
+      "anchor": "attention mechanisms"
+    },
+    "encoder": {
+      "id": "record:encoder",
+      "object": "encoder",
+      "role": "Composition",
+      "description": "Each layer combines multi-head self-attention with a position-wise feed-forward network. Residual connections and normalization surround the sublayers.",
+      "page": "tr:2",
+      "anchor": "Encoder and Decoder Stacks"
+    },
+    "decoder": {
+      "id": "record:decoder",
+      "object": "decoder",
+      "role": "Composition",
+      "description": "The original decoder includes masked self-attention and cross-attention to the encoder. A decoder-only language model may omit the latter.",
+      "page": "tr:3",
+      "anchor": "decoder stack"
+    },
+    "scaled": {
+      "id": "record:scaled",
+      "object": "scaled",
+      "role": "Definition",
+      "description": "Scale the query–key dot product by the inverse square root of the key dimension. Normalize the resulting scores and use them to weight the values.",
+      "page": "tr:3",
+      "anchor": "Scaled Dot-Product Attention"
+    },
+    "mha": {
+      "id": "record:mha",
+      "object": "mha",
+      "role": "Method",
+      "description": "Project queries, keys, and values into separate heads, compute attention independently, and concatenate the outputs.",
+      "page": "tr:4",
+      "anchor": "Multi-head attention allows"
+    },
+    "self": {
+      "id": "record:self",
+      "object": "self",
+      "role": "Application",
+      "description": "The encoder forms queries, keys, and values from the same sequence. This record documents an application and leaves priority for self-attention open.",
+      "page": "tr:5",
+      "anchor": "self-attention layer"
+    },
+    "cross": {
+      "id": "record:cross",
+      "object": "cross",
+      "role": "Application",
+      "description": "Decoder queries attend to keys and values at positions in the input sequence.",
+      "page": "tr:5",
+      "anchor": "encoder-decoder attention mechanisms"
+    },
+    "causal": {
+      "id": "record:causal",
+      "object": "causal",
+      "role": "Constraint",
+      "description": "A position cannot attend to later positions.",
+      "page": "tr:5",
+      "anchor": "masking out"
+    },
+    "ffn": {
+      "id": "record:ffn",
+      "object": "ffn",
+      "role": "Method",
+      "description": "The same two-layer transformation is applied independently at each sequence position.",
+      "page": "tr:5",
+      "anchor": "Position-wise Feed-Forward Networks"
+    },
+    "sin": {
+      "id": "record:sin",
+      "object": "sin",
+      "role": "Method",
+      "description": "Sines and cosines at different frequencies form a position vector that is added to the input.",
+      "page": "tr:5",
+      "anchor": "sine and cosine"
+    },
+    "post": {
+      "id": "record:post",
+      "object": "post",
+      "role": "Structure",
+      "description": "The original paper applies layer normalization after adding the sublayer output to the residual connection.",
+      "page": "tr:2",
+      "anchor": "LayerNorm(x + Sublayer(x))"
+    },
+    "rel": {
+      "id": "record:rel",
+      "object": "rel",
+      "role": "Method",
+      "description": "Clipped relative distances represent the relationships between positions.",
+      "page": "rel:3",
+      "anchor": "Clipping the maximum distance"
+    },
+    "bert": {
+      "id": "record:bert",
+      "object": "bert",
+      "role": "Application",
+      "description": "BERT uses a stack of bidirectional Transformer encoder layers.",
+      "page": "bert:3",
+      "anchor": "bidirectional Transformer encoder"
+    },
+    "mlm": {
+      "id": "record:mlm",
+      "object": "mlm",
+      "role": "Training objective",
+      "description": "The model recovers hidden input tokens. This objective differs from blocking attention to future positions.",
+      "page": "bert:4",
+      "anchor": "Masked LM"
+    },
+    "nsp": {
+      "id": "record:nsp",
+      "object": "nsp",
+      "role": "Training objective",
+      "description": "The model predicts whether one sentence follows another in a pair.",
+      "page": "bert:5",
+      "anchor": "Task #2"
+    },
+    "rec": {
+      "id": "record:rec",
+      "object": "rec",
+      "role": "Method",
+      "description": "Transformer-XL reuses hidden states from a previous segment to extend the available context.",
+      "page": "xl:4",
+      "anchor": "segment-level recurrence"
+    },
+    "xlpos": {
+      "id": "record:xlpos",
+      "object": "xlpos",
+      "role": "Method",
+      "description": "Relative positions are represented while reusing context from earlier segments.",
+      "page": "xl:5",
+      "anchor": "relative positional information"
+    },
+    "sparse": {
+      "id": "record:sparse",
+      "object": "sparse",
+      "role": "Method",
+      "description": "Sparse access patterns replace dense attention connections.",
+      "page": "sparse:2",
+      "anchor": "Factorized Self-Attention"
+    },
+    "stride": {
+      "id": "record:stride",
+      "object": "stride",
+      "role": "Method",
+      "description": "A fixed stride connects positions far apart in the sequence.",
+      "page": "sparse:4",
+      "anchor": "strided attention"
+    },
+    "mac": {
+      "id": "record:mac",
+      "object": "mac",
+      "role": "Structure",
+      "description": "Two feed-forward sublayers, each with a half-step residual connection, flank self-attention.",
+      "page": "mac:2",
+      "anchor": "half-step residual connections"
+    },
+    "rms": {
+      "id": "record:rms",
+      "object": "rms",
+      "role": "Definition",
+      "description": "The method omits recentering and rescales by the root mean square.",
+      "page": "rms:3",
+      "anchor": "removing the re-centering"
+    },
+    "prms": {
+      "id": "record:prms",
+      "object": "prms",
+      "role": "Variant",
+      "description": "A subset of the inputs suffices to estimate the root mean square.",
+      "page": "rms:1",
+      "anchor": "partial RMSNorm"
+    },
+    "mqa": {
+      "id": "record:mqa",
+      "object": "mqa",
+      "role": "Method",
+      "description": "All query heads share one set of keys and values, reducing memory traffic during autoregressive decoding.",
+      "page": "mqa:1",
+      "anchor": "keys and values are shared"
+    },
+    "pre": {
+      "id": "record:pre",
+      "object": "pre",
+      "role": "Analysis",
+      "description": "The paper analyzes existing arrangements of normalization inside and outside the residual branch. The analysis alone does not establish priority for the architecture.",
+      "page": "prenorm:2",
+      "anchor": "Pre-LN Transformer"
+    },
+    "warmup": {
+      "id": "record:warmup",
+      "object": "warmup",
+      "role": "Theoretical analysis",
+      "description": "The analysis relates normalization placement to initial gradients and learning rate warmup.",
+      "page": "prenorm:1",
+      "anchor": "Pre-LN Transformer"
+    },
+    "swiglu": {
+      "id": "record:swiglu",
+      "object": "swiglu",
+      "role": "Definition",
+      "description": "A Swish gate multiplies another linear branch elementwise. With its parameter fixed at one, the gate can be compared with SiL.",
+      "page": "swiglu:2",
+      "anchor": "SwiGLU(x"
+    },
+    "geglu": {
+      "id": "record:geglu",
+      "object": "geglu",
+      "role": "Definition",
+      "description": "GELU acts as the gate. GEGLU and SwiGLU have separate definitions on the same page.",
+      "page": "swiglu:2",
+      "anchor": "GEGLU(x"
+    },
+    "glutest": {
+      "id": "record:glutest",
+      "object": "glutest",
+      "role": "Experiment",
+      "description": "Table 1 compares the perplexity of several gating schemes.",
+      "page": "swiglu:3",
+      "anchor": "GEGLU and SwiGLU"
+    },
+    "window": {
+      "id": "record:window",
+      "object": "window",
+      "role": "Structure",
+      "description": "Each position attends to a limited neighborhood. This earlier example alone cannot establish that a later model adopted the specific Longformer implementation.",
+      "page": "long:3",
+      "anchor": "Sliding window attention"
+    },
+    "dilation": {
+      "id": "record:dilation",
+      "object": "dilation",
+      "role": "Variant",
+      "description": "Sampling at intervals within a window expands the receptive field.",
+      "page": "long:3",
+      "anchor": "dilation d"
+    },
+    "global": {
+      "id": "record:global",
+      "object": "global",
+      "role": "Combination",
+      "description": "Selected positions receive global attention alongside local sliding windows in Longformer.",
+      "page": "long:3",
+      "anchor": "Global Attention"
+    },
+    "conf": {
+      "id": "record:conf",
+      "object": "conf",
+      "role": "Acknowledged influence",
+      "description": "Section 2.4 explicitly credits Macaron as the inspiration for the sandwich structure. Conformer adds a convolution module inside the block.",
+      "page": "conf:2",
+      "anchor": "inspired by Macaron-Net"
+    },
+    "conftest": {
+      "id": "record:conftest",
+      "object": "conftest",
+      "role": "Experiment",
+      "description": "Table 5 compares two feed-forward sublayers with a single sublayer and tests full-step residual connections.",
+      "page": "conf:4",
+      "anchor": "Ablation study of Macaron"
+    },
+    "vit": {
+      "id": "record:vit",
+      "object": "vit",
+      "role": "Application",
+      "description": "An image is divided into fixed-size patches. A linear projection maps the patches to inputs for a Transformer encoder.",
+      "page": "vit:3",
+      "anchor": "linearly embed"
+    },
+    "cls": {
+      "id": "record:cls",
+      "object": "cls",
+      "role": "Design",
+      "description": "A learnable extra token is used for image classification.",
+      "page": "vit:3",
+      "anchor": "classification token"
+    },
+    "switch": {
+      "id": "record:switch",
+      "object": "switch",
+      "role": "Variant",
+      "description": "Routing each token to one expert simplifies routing to multiple experts.",
+      "page": "switch:5",
+      "anchor": "only a single expert"
+    },
+    "swin": {
+      "id": "record:swin",
+      "object": "swin",
+      "role": "Structure",
+      "description": "Shifting the windows between successive layers allows information to cross window boundaries. A window sliding along a sequence is a different arrangement.",
+      "page": "swin:2",
+      "anchor": "shifted windows bridge"
+    },
+    "merge": {
+      "id": "record:merge",
+      "object": "merge",
+      "role": "Structure",
+      "description": "Merging neighboring image patches builds a hierarchy of representations.",
+      "page": "swin:3",
+      "anchor": "patch merging layers"
+    },
+    "rope": {
+      "id": "record:rope",
+      "object": "rope",
+      "role": "Method",
+      "description": "Rotating representations lets the attention inner product encode relative position.",
+      "page": "rope:1",
+      "anchor": "rotation matrix"
+    },
+    "alibi": {
+      "id": "record:alibi",
+      "object": "alibi",
+      "role": "Method",
+      "description": "The attention score receives a linear penalty based on the distance between the query and key.",
+      "page": "alibi:6",
+      "anchor": "penalty increasing"
+    },
+    "lora": {
+      "id": "record:lora",
+      "object": "lora",
+      "role": "Method",
+      "description": "Two low-rank matrices represent a weight update while the original weights remain fixed.",
+      "page": "lora:3",
+      "anchor": "low-rank decomposition"
+    },
+    "palm": {
+      "id": "record:palm",
+      "object": "palm",
+      "role": "Combination",
+      "description": "PaLM combines multi-query attention, rotary position embeddings, and gated activations.",
+      "page": "palm:5",
+      "anchor": "Multi-Query Attention"
+    },
+    "parallel": {
+      "id": "record:parallel",
+      "object": "parallel",
+      "role": "Application",
+      "description": "Attention and the MLP read the same normalized representation in parallel. The authors cite earlier work on this arrangement.",
+      "page": "palm:5",
+      "anchor": "Parallel Layers"
+    },
+    "flash": {
+      "id": "record:flash",
+      "object": "flash",
+      "role": "Algorithm",
+      "description": "Tiling and recomputation reduce memory reads and writes while preserving exact attention.",
+      "page": "flash:4",
+      "anchor": "Tiling and Recomputation"
+    },
+    "recompute": {
+      "id": "record:recompute",
+      "object": "recompute",
+      "role": "Implementation",
+      "description": "Save the necessary statistics and recompute selected intermediate results during the backward pass.",
+      "page": "flash:5",
+      "anchor": "Recomputation"
+    },
+    "bflash": {
+      "id": "record:bflash",
+      "object": "bflash",
+      "role": "Variant",
+      "description": "Block sparsity introduces an approximation to the exact FlashAttention method. Record that distinction separately.",
+      "page": "flash:2",
+      "anchor": "block-sparse FlashAttention"
+    },
+    "squeeze": {
+      "id": "record:squeeze",
+      "object": "squeeze",
+      "role": "Explicit removal",
+      "description": "The authors cite Macaron and explicitly remove its structure. A citation alone cannot establish adoption.",
+      "page": "squeeze:6",
+      "anchor": "drop the Macaron structure"
+    },
+    "unet": {
+      "id": "record:unet",
+      "object": "unet",
+      "role": "Application",
+      "description": "Downsampling and upsampling operate along the time axis. This choice is independent of whether the two half-step sublayers are retained.",
+      "page": "squeeze:3",
+      "anchor": "Temporal U-Net"
+    },
+    "llama": {
+      "id": "record:llama",
+      "object": "llama",
+      "role": "Combination",
+      "description": "Section 2.2 lists pre-normalization, RMSNorm, SwiGLU, and RoPE.",
+      "page": "llama:3",
+      "anchor": "Pre-normalization"
+    },
+    "gqa": {
+      "id": "record:gqa",
+      "object": "gqa",
+      "role": "Method",
+      "description": "Query heads form groups. Each group shares one set of keys and values. A single group gives MQA. One group per head gives MHA.",
+      "page": "gqa:2",
+      "anchor": "groups, each of which shares"
+    },
+    "convert": {
+      "id": "record:convert",
+      "object": "convert",
+      "role": "Method",
+      "description": "Average the key and value projections within each group of existing heads, then continue training. A model using GQA need not have used this conversion procedure.",
+      "page": "gqa:2",
+      "anchor": "converting a multi-head checkpoint"
+    }
+  },
+  "claims": {
+    "align": {
+      "id": "claim:align",
+      "record": "record:align",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Bahdanau et al.",
+      "role": "Method",
+      "evidence": "align:3",
+      "status": "Pending review"
+    },
+    "dot": {
+      "id": "claim:dot",
+      "record": "record:dot",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Luong et al.",
+      "role": "Comparison",
+      "evidence": "luong:3",
+      "status": "Pending review"
+    },
+    "local": {
+      "id": "claim:local",
+      "record": "record:local",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Luong et al.",
+      "role": "Method",
+      "evidence": "luong:4",
+      "status": "Pending review"
+    },
+    "res": {
+      "id": "claim:res",
+      "record": "record:res",
+      "claimant": "The OKAP demo curator",
+      "contributor": "He et al.",
+      "role": "Method",
+      "evidence": "res:2",
+      "status": "Pending review"
+    },
+    "gelu": {
+      "id": "claim:gelu",
+      "record": "record:gelu",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Hendrycks & Gimpel",
+      "role": "Definition",
+      "evidence": "gelu:2",
+      "status": "Pending review"
+    },
+    "ln": {
+      "id": "claim:ln",
+      "record": "record:ln",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Ba et al.",
+      "role": "Definition",
+      "evidence": "ln:2",
+      "status": "Pending review"
+    },
+    "glu": {
+      "id": "claim:glu",
+      "record": "record:glu",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Dauphin et al.",
+      "role": "Definition",
+      "evidence": "glu:2",
+      "status": "Pending review"
+    },
+    "moe": {
+      "id": "claim:moe",
+      "record": "record:moe",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Shazeer et al.",
+      "role": "Method",
+      "evidence": "moe:1",
+      "status": "Pending review"
+    },
+    "topk": {
+      "id": "claim:topk",
+      "record": "record:topk",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Shazeer et al.",
+      "role": "Method",
+      "evidence": "moe:4",
+      "status": "Pending review"
+    },
+    "silu": {
+      "id": "claim:silu",
+      "record": "record:silu",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Elfwing et al.",
+      "role": "Definition",
+      "evidence": "sil:4",
+      "status": "Pending review"
+    },
+    "transformer": {
+      "id": "claim:transformer",
+      "record": "record:transformer",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Vaswani et al.",
+      "role": "Architecture",
+      "evidence": "tr:1",
+      "status": "Pending review"
+    },
+    "encoder": {
+      "id": "claim:encoder",
+      "record": "record:encoder",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Vaswani et al.",
+      "role": "Composition",
+      "evidence": "tr:2",
+      "status": "Pending review"
+    },
+    "decoder": {
+      "id": "claim:decoder",
+      "record": "record:decoder",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Vaswani et al.",
+      "role": "Composition",
+      "evidence": "tr:3",
+      "status": "Pending review"
+    },
+    "scaled": {
+      "id": "claim:scaled",
+      "record": "record:scaled",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Vaswani et al.",
+      "role": "Definition",
+      "evidence": "tr:3",
+      "status": "Pending review"
+    },
+    "mha": {
+      "id": "claim:mha",
+      "record": "record:mha",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Vaswani et al.",
+      "role": "Method",
+      "evidence": "tr:4",
+      "status": "Pending review"
+    },
+    "self": {
+      "id": "claim:self",
+      "record": "record:self",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Vaswani et al.",
+      "role": "Application",
+      "evidence": "tr:5",
+      "status": "Pending review"
+    },
+    "cross": {
+      "id": "claim:cross",
+      "record": "record:cross",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Vaswani et al.",
+      "role": "Application",
+      "evidence": "tr:5",
+      "status": "Pending review"
+    },
+    "causal": {
+      "id": "claim:causal",
+      "record": "record:causal",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Vaswani et al.",
+      "role": "Constraint",
+      "evidence": "tr:5",
+      "status": "Pending review"
+    },
+    "ffn": {
+      "id": "claim:ffn",
+      "record": "record:ffn",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Vaswani et al.",
+      "role": "Method",
+      "evidence": "tr:5",
+      "status": "Pending review"
+    },
+    "sin": {
+      "id": "claim:sin",
+      "record": "record:sin",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Vaswani et al.",
+      "role": "Method",
+      "evidence": "tr:5",
+      "status": "Pending review"
+    },
+    "post": {
+      "id": "claim:post",
+      "record": "record:post",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Vaswani et al.",
+      "role": "Structure",
+      "evidence": "tr:2",
+      "status": "Pending review"
+    },
+    "rel": {
+      "id": "claim:rel",
+      "record": "record:rel",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Shaw et al.",
+      "role": "Method",
+      "evidence": "rel:3",
+      "status": "Pending review"
+    },
+    "bert": {
+      "id": "claim:bert",
+      "record": "record:bert",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Devlin et al.",
+      "role": "Application",
+      "evidence": "bert:3",
+      "status": "Pending review"
+    },
+    "mlm": {
+      "id": "claim:mlm",
+      "record": "record:mlm",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Devlin et al.",
+      "role": "Training objective",
+      "evidence": "bert:4",
+      "status": "Pending review"
+    },
+    "nsp": {
+      "id": "claim:nsp",
+      "record": "record:nsp",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Devlin et al.",
+      "role": "Training objective",
+      "evidence": "bert:5",
+      "status": "Pending review"
+    },
+    "rec": {
+      "id": "claim:rec",
+      "record": "record:rec",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Dai et al.",
+      "role": "Method",
+      "evidence": "xl:4",
+      "status": "Pending review"
+    },
+    "xlpos": {
+      "id": "claim:xlpos",
+      "record": "record:xlpos",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Dai et al.",
+      "role": "Method",
+      "evidence": "xl:5",
+      "status": "Pending review"
+    },
+    "sparse": {
+      "id": "claim:sparse",
+      "record": "record:sparse",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Child et al.",
+      "role": "Method",
+      "evidence": "sparse:2",
+      "status": "Pending review"
+    },
+    "stride": {
+      "id": "claim:stride",
+      "record": "record:stride",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Child et al.",
+      "role": "Method",
+      "evidence": "sparse:4",
+      "status": "Pending review"
+    },
+    "mac": {
+      "id": "claim:mac",
+      "record": "record:mac",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Lu et al.",
+      "role": "Structure",
+      "evidence": "mac:2",
+      "status": "Pending review"
+    },
+    "rms": {
+      "id": "claim:rms",
+      "record": "record:rms",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Zhang & Sennrich",
+      "role": "Definition",
+      "evidence": "rms:3",
+      "status": "Pending review"
+    },
+    "prms": {
+      "id": "claim:prms",
+      "record": "record:prms",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Zhang & Sennrich",
+      "role": "Variant",
+      "evidence": "rms:1",
+      "status": "Pending review"
+    },
+    "mqa": {
+      "id": "claim:mqa",
+      "record": "record:mqa",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Shazeer",
+      "role": "Method",
+      "evidence": "mqa:1",
+      "status": "Pending review"
+    },
+    "pre": {
+      "id": "claim:pre",
+      "record": "record:pre",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Xiong et al.",
+      "role": "Analysis",
+      "evidence": "prenorm:2",
+      "status": "Pending review"
+    },
+    "warmup": {
+      "id": "claim:warmup",
+      "record": "record:warmup",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Xiong et al.",
+      "role": "Theoretical analysis",
+      "evidence": "prenorm:1",
+      "status": "Pending review"
+    },
+    "swiglu": {
+      "id": "claim:swiglu",
+      "record": "record:swiglu",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Shazeer",
+      "role": "Definition",
+      "evidence": "swiglu:2",
+      "status": "Pending review"
+    },
+    "geglu": {
+      "id": "claim:geglu",
+      "record": "record:geglu",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Shazeer",
+      "role": "Definition",
+      "evidence": "swiglu:2",
+      "status": "Pending review"
+    },
+    "glutest": {
+      "id": "claim:glutest",
+      "record": "record:glutest",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Shazeer",
+      "role": "Experiment",
+      "evidence": "swiglu:3",
+      "status": "Pending review"
+    },
+    "window": {
+      "id": "claim:window",
+      "record": "record:window",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Beltagy et al.",
+      "role": "Structure",
+      "evidence": "long:3",
+      "status": "Pending review"
+    },
+    "dilation": {
+      "id": "claim:dilation",
+      "record": "record:dilation",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Beltagy et al.",
+      "role": "Variant",
+      "evidence": "long:3",
+      "status": "Pending review"
+    },
+    "global": {
+      "id": "claim:global",
+      "record": "record:global",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Beltagy et al.",
+      "role": "Combination",
+      "evidence": "long:3",
+      "status": "Pending review"
+    },
+    "conf": {
+      "id": "claim:conf",
+      "record": "record:conf",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Gulati et al.",
+      "role": "Acknowledged influence",
+      "evidence": "conf:2",
+      "status": "Pending review"
+    },
+    "conftest": {
+      "id": "claim:conftest",
+      "record": "record:conftest",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Gulati et al.",
+      "role": "Experiment",
+      "evidence": "conf:4",
+      "status": "Pending review"
+    },
+    "vit": {
+      "id": "claim:vit",
+      "record": "record:vit",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Dosovitskiy et al.",
+      "role": "Application",
+      "evidence": "vit:3",
+      "status": "Pending review"
+    },
+    "cls": {
+      "id": "claim:cls",
+      "record": "record:cls",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Dosovitskiy et al.",
+      "role": "Design",
+      "evidence": "vit:3",
+      "status": "Pending review"
+    },
+    "switch": {
+      "id": "claim:switch",
+      "record": "record:switch",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Fedus et al.",
+      "role": "Variant",
+      "evidence": "switch:5",
+      "status": "Pending review"
+    },
+    "swin": {
+      "id": "claim:swin",
+      "record": "record:swin",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Liu et al.",
+      "role": "Structure",
+      "evidence": "swin:2",
+      "status": "Pending review"
+    },
+    "merge": {
+      "id": "claim:merge",
+      "record": "record:merge",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Liu et al.",
+      "role": "Structure",
+      "evidence": "swin:3",
+      "status": "Pending review"
+    },
+    "rope": {
+      "id": "claim:rope",
+      "record": "record:rope",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Su et al.",
+      "role": "Method",
+      "evidence": "rope:1",
+      "status": "Pending review"
+    },
+    "alibi": {
+      "id": "claim:alibi",
+      "record": "record:alibi",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Press et al.",
+      "role": "Method",
+      "evidence": "alibi:6",
+      "status": "Pending review"
+    },
+    "lora": {
+      "id": "claim:lora",
+      "record": "record:lora",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Hu et al.",
+      "role": "Method",
+      "evidence": "lora:3",
+      "status": "Pending review"
+    },
+    "palm": {
+      "id": "claim:palm",
+      "record": "record:palm",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Chowdhery et al.",
+      "role": "Combination",
+      "evidence": "palm:5",
+      "status": "Pending review"
+    },
+    "parallel": {
+      "id": "claim:parallel",
+      "record": "record:parallel",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Chowdhery et al.",
+      "role": "Application",
+      "evidence": "palm:5",
+      "status": "Pending review"
+    },
+    "flash": {
+      "id": "claim:flash",
+      "record": "record:flash",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Dao et al.",
+      "role": "Algorithm",
+      "evidence": "flash:4",
+      "status": "Pending review"
+    },
+    "recompute": {
+      "id": "claim:recompute",
+      "record": "record:recompute",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Dao et al.",
+      "role": "Implementation",
+      "evidence": "flash:5",
+      "status": "Pending review"
+    },
+    "bflash": {
+      "id": "claim:bflash",
+      "record": "record:bflash",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Dao et al.",
+      "role": "Variant",
+      "evidence": "flash:2",
+      "status": "Pending review"
+    },
+    "squeeze": {
+      "id": "claim:squeeze",
+      "record": "record:squeeze",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Kim et al.",
+      "role": "Explicit removal",
+      "evidence": "squeeze:6",
+      "status": "Pending review"
+    },
+    "unet": {
+      "id": "claim:unet",
+      "record": "record:unet",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Kim et al.",
+      "role": "Application",
+      "evidence": "squeeze:3",
+      "status": "Pending review"
+    },
+    "llama": {
+      "id": "claim:llama",
+      "record": "record:llama",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Touvron et al.",
+      "role": "Combination",
+      "evidence": "llama:3",
+      "status": "Pending review"
+    },
+    "gqa": {
+      "id": "claim:gqa",
+      "record": "record:gqa",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Ainslie et al.",
+      "role": "Method",
+      "evidence": "gqa:2",
+      "status": "Pending review"
+    },
+    "convert": {
+      "id": "claim:convert",
+      "record": "record:convert",
+      "claimant": "The OKAP demo curator",
+      "contributor": "Ainslie et al.",
+      "role": "Method",
+      "evidence": "gqa:2",
+      "status": "Pending review"
+    }
+  },
+  "edges": [
+    {
+      "id": "dot-align",
+      "source": "dot",
+      "target": "align",
+      "kind": "compares with",
+      "evidence": "luong:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "local-align",
+      "source": "local",
+      "target": "align",
+      "kind": "variant of",
+      "evidence": "luong:4",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "topk-moe",
+      "source": "topk",
+      "target": "moe",
+      "kind": "part of",
+      "evidence": "moe:4",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "transformer-encoder",
+      "source": "transformer",
+      "target": "encoder",
+      "kind": "includes",
+      "evidence": "tr:1",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "transformer-decoder",
+      "source": "transformer",
+      "target": "decoder",
+      "kind": "includes",
+      "evidence": "tr:1",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "transformer-sin",
+      "source": "transformer",
+      "target": "sin",
+      "kind": "includes",
+      "evidence": "tr:1",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "encoder-mha",
+      "source": "encoder",
+      "target": "mha",
+      "kind": "uses",
+      "evidence": "tr:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "encoder-self",
+      "source": "encoder",
+      "target": "self",
+      "kind": "uses",
+      "evidence": "tr:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "encoder-ffn",
+      "source": "encoder",
+      "target": "ffn",
+      "kind": "uses",
+      "evidence": "tr:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "encoder-post",
+      "source": "encoder",
+      "target": "post",
+      "kind": "uses",
+      "evidence": "tr:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "decoder-causal",
+      "source": "decoder",
+      "target": "causal",
+      "kind": "uses",
+      "evidence": "tr:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "decoder-cross",
+      "source": "decoder",
+      "target": "cross",
+      "kind": "uses",
+      "evidence": "tr:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "decoder-ffn",
+      "source": "decoder",
+      "target": "ffn",
+      "kind": "uses",
+      "evidence": "tr:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "scaled-dot",
+      "source": "scaled",
+      "target": "dot",
+      "kind": "variant of",
+      "evidence": "tr:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "mha-scaled",
+      "source": "mha",
+      "target": "scaled",
+      "kind": "uses",
+      "evidence": "tr:4",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "self-mha",
+      "source": "self",
+      "target": "mha",
+      "kind": "related to",
+      "evidence": "tr:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "cross-align",
+      "source": "cross",
+      "target": "align",
+      "kind": "related to",
+      "evidence": "tr:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "cross-mha",
+      "source": "cross",
+      "target": "mha",
+      "kind": "uses",
+      "evidence": "tr:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "causal-self",
+      "source": "causal",
+      "target": "self",
+      "kind": "variant of",
+      "evidence": "tr:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "post-ln",
+      "source": "post",
+      "target": "ln",
+      "kind": "uses",
+      "evidence": "tr:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "post-res",
+      "source": "post",
+      "target": "res",
+      "kind": "uses",
+      "evidence": "tr:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "rel-self",
+      "source": "rel",
+      "target": "self",
+      "kind": "extends",
+      "evidence": "rel:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "rel-sin",
+      "source": "rel",
+      "target": "sin",
+      "kind": "compares with",
+      "evidence": "rel:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "bert-encoder",
+      "source": "bert",
+      "target": "encoder",
+      "kind": "uses",
+      "evidence": "bert:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "mlm-bert",
+      "source": "mlm",
+      "target": "bert",
+      "kind": "part of",
+      "evidence": "bert:4",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "mlm-causal",
+      "source": "mlm",
+      "target": "causal",
+      "kind": "compares with",
+      "evidence": "bert:4",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "nsp-bert",
+      "source": "nsp",
+      "target": "bert",
+      "kind": "part of",
+      "evidence": "bert:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "rec-self",
+      "source": "rec",
+      "target": "self",
+      "kind": "extends",
+      "evidence": "xl:4",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "rec-xlpos",
+      "source": "rec",
+      "target": "xlpos",
+      "kind": "uses",
+      "evidence": "xl:4",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "xlpos-rel",
+      "source": "xlpos",
+      "target": "rel",
+      "kind": "related to",
+      "evidence": "xl:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "sparse-self",
+      "source": "sparse",
+      "target": "self",
+      "kind": "variant of",
+      "evidence": "sparse:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "stride-sparse",
+      "source": "stride",
+      "target": "sparse",
+      "kind": "variant of",
+      "evidence": "sparse:4",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "mac-encoder",
+      "source": "mac",
+      "target": "encoder",
+      "kind": "variant of",
+      "evidence": "mac:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "mac-ffn",
+      "source": "mac",
+      "target": "ffn",
+      "kind": "uses",
+      "evidence": "mac:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "rms-ln",
+      "source": "rms",
+      "target": "ln",
+      "kind": "variant of",
+      "evidence": "rms:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "prms-rms",
+      "source": "prms",
+      "target": "rms",
+      "kind": "variant of",
+      "evidence": "rms:1",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "mqa-mha",
+      "source": "mqa",
+      "target": "mha",
+      "kind": "variant of",
+      "evidence": "mqa:1",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "pre-post",
+      "source": "pre",
+      "target": "post",
+      "kind": "compares with",
+      "evidence": "prenorm:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "pre-ln",
+      "source": "pre",
+      "target": "ln",
+      "kind": "uses",
+      "evidence": "prenorm:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "warmup-pre",
+      "source": "warmup",
+      "target": "pre",
+      "kind": "analyzes",
+      "evidence": "prenorm:1",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "warmup-post",
+      "source": "warmup",
+      "target": "post",
+      "kind": "compares with",
+      "evidence": "prenorm:1",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "swiglu-glu",
+      "source": "swiglu",
+      "target": "glu",
+      "kind": "variant of",
+      "evidence": "swiglu:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "swiglu-silu",
+      "source": "swiglu",
+      "target": "silu",
+      "kind": "related to",
+      "evidence": "swiglu:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "swiglu-ffn",
+      "source": "swiglu",
+      "target": "ffn",
+      "kind": "variant of",
+      "evidence": "swiglu:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "geglu-glu",
+      "source": "geglu",
+      "target": "glu",
+      "kind": "variant of",
+      "evidence": "swiglu:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "geglu-gelu",
+      "source": "geglu",
+      "target": "gelu",
+      "kind": "uses",
+      "evidence": "swiglu:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "geglu-ffn",
+      "source": "geglu",
+      "target": "ffn",
+      "kind": "variant of",
+      "evidence": "swiglu:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "glutest-geglu",
+      "source": "glutest",
+      "target": "geglu",
+      "kind": "tests",
+      "evidence": "swiglu:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator",
+      "type": "Tests"
+    },
+    {
+      "id": "glutest-swiglu",
+      "source": "glutest",
+      "target": "swiglu",
+      "kind": "tests",
+      "evidence": "swiglu:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator",
+      "type": "Tests"
+    },
+    {
+      "id": "window-sparse",
+      "source": "window",
+      "target": "sparse",
+      "kind": "variant of",
+      "evidence": "long:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "window-local",
+      "source": "window",
+      "target": "local",
+      "kind": "related to",
+      "evidence": "long:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "dilation-window",
+      "source": "dilation",
+      "target": "window",
+      "kind": "variant of",
+      "evidence": "long:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "global-window",
+      "source": "global",
+      "target": "window",
+      "kind": "combines",
+      "evidence": "long:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "conf-mac",
+      "source": "conf",
+      "target": "mac",
+      "kind": "draws on",
+      "evidence": "conf:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "conf-mha",
+      "source": "conf",
+      "target": "mha",
+      "kind": "uses",
+      "evidence": "conf:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "conftest-conf",
+      "source": "conftest",
+      "target": "conf",
+      "kind": "tests",
+      "evidence": "conf:4",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator",
+      "type": "Tests"
+    },
+    {
+      "id": "vit-encoder",
+      "source": "vit",
+      "target": "encoder",
+      "kind": "uses",
+      "evidence": "vit:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "cls-vit",
+      "source": "cls",
+      "target": "vit",
+      "kind": "part of",
+      "evidence": "vit:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "cls-bert",
+      "source": "cls",
+      "target": "bert",
+      "kind": "related to",
+      "evidence": "vit:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "switch-moe",
+      "source": "switch",
+      "target": "moe",
+      "kind": "variant of",
+      "evidence": "switch:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "switch-topk",
+      "source": "switch",
+      "target": "topk",
+      "kind": "compares with",
+      "evidence": "switch:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "swin-vit",
+      "source": "swin",
+      "target": "vit",
+      "kind": "related to",
+      "evidence": "swin:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "swin-window",
+      "source": "swin",
+      "target": "window",
+      "kind": "compares with",
+      "evidence": "swin:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "merge-swin",
+      "source": "merge",
+      "target": "swin",
+      "kind": "part of",
+      "evidence": "swin:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "rope-rel",
+      "source": "rope",
+      "target": "rel",
+      "kind": "related to",
+      "evidence": "rope:1",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "rope-sin",
+      "source": "rope",
+      "target": "sin",
+      "kind": "compares with",
+      "evidence": "rope:1",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "alibi-sin",
+      "source": "alibi",
+      "target": "sin",
+      "kind": "compares with",
+      "evidence": "alibi:6",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "alibi-rel",
+      "source": "alibi",
+      "target": "rel",
+      "kind": "related to",
+      "evidence": "alibi:6",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "lora-transformer",
+      "source": "lora",
+      "target": "transformer",
+      "kind": "applied to",
+      "evidence": "lora:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "palm-mqa",
+      "source": "palm",
+      "target": "mqa",
+      "kind": "uses",
+      "evidence": "palm:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "palm-rope",
+      "source": "palm",
+      "target": "rope",
+      "kind": "uses",
+      "evidence": "palm:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "palm-swiglu",
+      "source": "palm",
+      "target": "swiglu",
+      "kind": "uses",
+      "evidence": "palm:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "palm-parallel",
+      "source": "palm",
+      "target": "parallel",
+      "kind": "uses",
+      "evidence": "palm:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "parallel-ffn",
+      "source": "parallel",
+      "target": "ffn",
+      "kind": "related to",
+      "evidence": "palm:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "parallel-encoder",
+      "source": "parallel",
+      "target": "encoder",
+      "kind": "compares with",
+      "evidence": "palm:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "flash-scaled",
+      "source": "flash",
+      "target": "scaled",
+      "kind": "implements",
+      "evidence": "flash:4",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "recompute-flash",
+      "source": "recompute",
+      "target": "flash",
+      "kind": "part of",
+      "evidence": "flash:5",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "bflash-flash",
+      "source": "bflash",
+      "target": "flash",
+      "kind": "variant of",
+      "evidence": "flash:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "bflash-sparse",
+      "source": "bflash",
+      "target": "sparse",
+      "kind": "related to",
+      "evidence": "flash:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "squeeze-conf",
+      "source": "squeeze",
+      "target": "conf",
+      "kind": "reorders",
+      "evidence": "squeeze:6",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "squeeze-mac",
+      "source": "squeeze",
+      "target": "mac",
+      "kind": "removes",
+      "evidence": "squeeze:6",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "unet-squeeze",
+      "source": "unet",
+      "target": "squeeze",
+      "kind": "part of",
+      "evidence": "squeeze:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "llama-pre",
+      "source": "llama",
+      "target": "pre",
+      "kind": "uses",
+      "evidence": "llama:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "llama-rms",
+      "source": "llama",
+      "target": "rms",
+      "kind": "uses",
+      "evidence": "llama:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "llama-swiglu",
+      "source": "llama",
+      "target": "swiglu",
+      "kind": "uses",
+      "evidence": "llama:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "llama-rope",
+      "source": "llama",
+      "target": "rope",
+      "kind": "uses",
+      "evidence": "llama:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "llama-decoder",
+      "source": "llama",
+      "target": "decoder",
+      "kind": "related to",
+      "evidence": "llama:3",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "gqa-mqa",
+      "source": "gqa",
+      "target": "mqa",
+      "kind": "generalizes",
+      "evidence": "gqa:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "gqa-mha",
+      "source": "gqa",
+      "target": "mha",
+      "kind": "variant of",
+      "evidence": "gqa:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    },
+    {
+      "id": "convert-gqa",
+      "source": "convert",
+      "target": "gqa",
+      "kind": "applied to",
+      "evidence": "gqa:2",
+      "status": "Curatorial inference",
+      "claimant": "The OKAP demo curator"
+    }
+  ],
+  "namespace": "e53da1d8-b373-493a-9479-4cdc801b572a"
+}

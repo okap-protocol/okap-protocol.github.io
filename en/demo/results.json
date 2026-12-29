@@ -1,0 +1,762 @@
+{
+  "snapshot": "83182b366c59d4fcb4c571d0c83729e821cf7ce7a7d15584cc96de10ef8f3581",
+  "incoming": {
+    "llama2": {
+      "id": "llama2",
+      "version": "2307.09288v1",
+      "title": "Llama 2",
+      "author": "Touvron et al.",
+      "url": "https://arxiv.org/pdf/2307.09288v1",
+      "date": "2023-07-18",
+      "pages": 76
+    },
+    "mistral": {
+      "id": "mistral",
+      "version": "2310.06825v1",
+      "title": "Mistral 7B",
+      "author": "Jiang et al.",
+      "url": "https://arxiv.org/pdf/2310.06825v1",
+      "date": "2023-10-10",
+      "pages": 9
+    },
+    "mixtral": {
+      "id": "mixtral",
+      "version": "2401.04088v1",
+      "title": "Mixtral of Experts",
+      "author": "Jiang et al.",
+      "url": "https://arxiv.org/pdf/2401.04088v1",
+      "date": "2024-01-08",
+      "pages": 13
+    },
+    "olmo": {
+      "id": "olmo",
+      "version": "2402.00838v1",
+      "title": "OLMo",
+      "author": "Groeneveld et al.",
+      "url": "https://arxiv.org/pdf/2402.00838v1",
+      "date": "2024-02-01",
+      "pages": 21
+    },
+    "gemma": {
+      "id": "gemma",
+      "version": "2403.08295v1",
+      "title": "Gemma",
+      "author": "Gemma Team",
+      "url": "https://arxiv.org/pdf/2403.08295v1",
+      "date": "2024-03-13",
+      "pages": 16
+    },
+    "qwen": {
+      "id": "qwen",
+      "version": "2407.10671v1",
+      "title": "Qwen2",
+      "author": "Yang et al.",
+      "url": "https://arxiv.org/pdf/2407.10671v1",
+      "date": "2024-07-15",
+      "pages": 25
+    }
+  },
+  "cases": [
+    {
+      "id": "paired",
+      "page": "mistral:1",
+      "title": "Inference and long sequences",
+      "query": "Our model leverages grouped-query attention (GQA) for faster inference, coupled with sliding window attention (SWA) to effectively handle sequences of arbitrary length with a reduced inference cost.",
+      "targets": [
+        "gqa",
+        "window"
+      ],
+      "evidence": [
+        "gqa:2",
+        "long:3"
+      ],
+      "note": "The paper combines GQA with sliding window attention. Longformer supplies an earlier description of the window mechanism. That alone cannot establish which parts of its implementation Mistral used.",
+      "hits": {
+        "gqa": "grouped-query attention",
+        "window": "sliding window attention"
+      },
+      "top": {
+        "bm25": [
+          "gqa:1",
+          "alibi:11",
+          "gqa:2",
+          "gqa:4",
+          "alibi:13"
+        ],
+        "hybrid": [
+          "gqa:1",
+          "gqa:4",
+          "alibi:13",
+          "gqa:2",
+          "alibi:1"
+        ],
+        "registry": [
+          "gqa:2",
+          "long:3",
+          "gqa:1",
+          "gqa:4",
+          "alibi:13"
+        ]
+      }
+    },
+    {
+      "id": "depth",
+      "page": "mistral:2",
+      "title": "Propagation across layers",
+      "query": "Note that tokens outside the sliding window still influence next word prediction. At each attention layer, information can move forward by W tokens. Hence, after k attention layers, information can move forward by up to k × W tokens.",
+      "targets": [
+        "window"
+      ],
+      "evidence": [
+        "long:3"
+      ],
+      "note": "The window limits attention within one layer. Information can travel farther through successive layers. Check the Mistral paper for the precise bound.",
+      "hits": {
+        "window": "sliding window"
+      },
+      "top": {
+        "bm25": [
+          "alibi:12",
+          "alibi:11",
+          "long:3",
+          "long:4",
+          "swin:2"
+        ],
+        "hybrid": [
+          "long:3",
+          "long:4",
+          "tr:5",
+          "alibi:4",
+          "rope:3"
+        ],
+        "registry": [
+          "long:3",
+          "long:4",
+          "tr:5",
+          "alibi:4",
+          "rope:3"
+        ]
+      }
+    },
+    {
+      "id": "size",
+      "page": "llama2:6",
+      "title": "Model sizes",
+      "query": "Bigger models — 34B and 70B — use Grouped-Query Attention (GQA) for improved inference scalability.",
+      "targets": [
+        "gqa"
+      ],
+      "evidence": [
+        "gqa:2"
+      ],
+      "note": "The note below the table specifies GQA for the 34B and 70B models. The finding cannot be extended to every size.",
+      "hits": {
+        "gqa": "Grouped-Query Attention"
+      },
+      "top": {
+        "bm25": [
+          "gqa:2",
+          "gqa:1",
+          "gqa:3",
+          "gqa:4",
+          "gqa:7"
+        ],
+        "hybrid": [
+          "gqa:1",
+          "gqa:2",
+          "gqa:4",
+          "gqa:3",
+          "gqa:7"
+        ],
+        "registry": [
+          "gqa:2",
+          "gqa:1",
+          "gqa:4",
+          "gqa:3",
+          "gqa:7"
+        ]
+      }
+    },
+    {
+      "id": "stack",
+      "page": "llama2:5",
+      "title": "Inherited components",
+      "query": "apply pre-normalization using RMSNorm (Zhang and Sennrich, 2019), use the SwiGLU activation function (Shazeer, 2020), and rotary positional embeddings (RoPE, Su et al. 2022).",
+      "targets": [
+        "pre",
+        "rms",
+        "swiglu",
+        "rope"
+      ],
+      "evidence": [
+        "prenorm:2",
+        "rms:3",
+        "swiglu:2",
+        "rope:1"
+      ],
+      "note": "Normalization placement and the normalization function are separate choices. Four reference pages are needed here. Three results can cover at most three of them.",
+      "hits": {
+        "pre": "pre-normalization",
+        "rms": "RMSNorm",
+        "swiglu": "SwiGLU",
+        "rope": "rotary positional embeddings"
+      },
+      "top": {
+        "bm25": [
+          "llama:3",
+          "palm:5",
+          "llama:16",
+          "alibi:4",
+          "vit:3"
+        ],
+        "hybrid": [
+          "llama:3",
+          "alibi:4",
+          "llama:16",
+          "rope:1",
+          "prenorm:5"
+        ],
+        "registry": [
+          "prenorm:2",
+          "rms:3",
+          "swiglu:2",
+          "rope:1",
+          "llama:3"
+        ]
+      }
+    },
+    {
+      "id": "change",
+      "page": "llama2:5",
+      "title": "Changes from Llama 1",
+      "query": "The primary architectural differences from Llama 1 include increased context length and grouped-query attention (GQA).",
+      "targets": [
+        "gqa"
+      ],
+      "evidence": [
+        "gqa:2"
+      ],
+      "note": "Llama 2 adds GQA and increases context length relative to its predecessor. A change between versions cannot establish priority for GQA.",
+      "hits": {
+        "llama": "Llama",
+        "gqa": "grouped-query attention"
+      },
+      "top": {
+        "bm25": [
+          "gqa:2",
+          "gqa:1",
+          "gqa:4",
+          "mqa:1",
+          "gqa:7"
+        ],
+        "hybrid": [
+          "gqa:2",
+          "gqa:4",
+          "gqa:1",
+          "gqa:3",
+          "mqa:1"
+        ],
+        "registry": [
+          "llama:3",
+          "gqa:2",
+          "gqa:4",
+          "gqa:1",
+          "gqa:3"
+        ]
+      }
+    },
+    {
+      "id": "expert",
+      "page": "mixtral:3",
+      "title": "Inside an expert",
+      "query": "For Mixtral we use the same SwiGLU architecture as the expert function Ei (x) and set K = 2. This means each token is routed to two SwiGLU sub-blocks with different sets of weights.",
+      "targets": [
+        "swiglu"
+      ],
+      "evidence": [
+        "swiglu:2"
+      ],
+      "note": "Each token is routed to two SwiGLU sub-blocks with different weights. The value of K is a configuration choice for this model.",
+      "hits": {
+        "swiglu": "SwiGLU"
+      },
+      "top": {
+        "bm25": [
+          "switch:5",
+          "llama:3",
+          "switch:4",
+          "switch:25",
+          "moe:17"
+        ],
+        "hybrid": [
+          "switch:4",
+          "switch:5",
+          "switch:30",
+          "moe:19",
+          "switch:25"
+        ],
+        "registry": [
+          "swiglu:2",
+          "switch:4",
+          "switch:5",
+          "switch:30",
+          "moe:19"
+        ]
+      }
+    },
+    {
+      "id": "routing",
+      "page": "mixtral:2",
+      "title": "Routing without a name",
+      "query": "Each input vector is assigned to 2 of the 8 experts by a router. The layer’s output is the weighted sum of the outputs of the two selected experts.",
+      "targets": [
+        "moe"
+      ],
+      "evidence": [
+        "moe:1"
+      ],
+      "note": "The passage describes selecting two of eight experts and weighting their outputs. The sparse expert layer is a relevant precedent. Whether the gate adds noise remains open.",
+      "hits": {},
+      "top": {
+        "bm25": [
+          "tr:3",
+          "sparse:4",
+          "switch:29",
+          "switch:4",
+          "switch:5"
+        ],
+        "hybrid": [
+          "sparse:4",
+          "switch:5",
+          "switch:29",
+          "switch:4",
+          "moe:3"
+        ],
+        "registry": [
+          "sparse:4",
+          "switch:5",
+          "switch:29",
+          "switch:4",
+          "moe:3"
+        ]
+      }
+    },
+    {
+      "id": "replace",
+      "page": "mixtral:3",
+      "title": "Replacing the FFN",
+      "query": "In a Transformer model, the MoE layer is applied independently per token and replaces the feed-forward (FFN) sub-block of the transformer block.",
+      "targets": [
+        "moe",
+        "ffn"
+      ],
+      "evidence": [
+        "moe:1",
+        "tr:5"
+      ],
+      "note": "Check both the feed-forward sublayer being replaced and the expert layer that replaces it. The word Transformer also retrieves the broader architecture.",
+      "hits": {
+        "transformer": "Transformer",
+        "moe": "MoE",
+        "ffn": "FFN"
+      },
+      "top": {
+        "bm25": [
+          "switch:4",
+          "mac:3",
+          "conf:2",
+          "prenorm:3",
+          "mac:1"
+        ],
+        "hybrid": [
+          "prenorm:3",
+          "conf:2",
+          "mac:1",
+          "switch:25",
+          "mac:2"
+        ],
+        "registry": [
+          "tr:1",
+          "moe:1",
+          "tr:5",
+          "prenorm:3",
+          "conf:2"
+        ]
+      }
+    },
+    {
+      "id": "compare",
+      "page": "olmo:3",
+      "title": "Comparison or adoption?",
+      "query": "We use the non-parametric formulation of layer norm (Ba et al., 2016) in which there is no affine transformation within the norm, i.e. no “adaptive gain” (or bias). We believe this was the safest option and it was also the fastest compared to the other variants we considered: parametric layer norm and RMSNorm (Zhang and Sennrich, 2019).",
+      "targets": [
+        "ln",
+        "rms"
+      ],
+      "evidence": [
+        "ln:2",
+        "rms:3"
+      ],
+      "note": "OLMo uses LayerNorm without an affine transformation. RMSNorm appears only as a comparison. Retrieving the definition of RMSNorm does not establish that OLMo uses it.",
+      "hits": {
+        "ln": "layer norm",
+        "rms": "RMSNorm"
+      },
+      "top": {
+        "bm25": [
+          "ln:1",
+          "llama:3",
+          "rms:1",
+          "rms:3",
+          "ln:8"
+        ],
+        "hybrid": [
+          "rms:3",
+          "rms:1",
+          "llama:3",
+          "sparse:6",
+          "rms:6"
+        ],
+        "registry": [
+          "ln:2",
+          "rms:3",
+          "rms:1",
+          "llama:3",
+          "sparse:6"
+        ]
+      }
+    },
+    {
+      "id": "activation",
+      "page": "olmo:3",
+      "title": "Activation function",
+      "query": "Like LLaMA, PaLM, and others we use the SwiGLU activation function (Shazeer, 2020) instead of ReLU",
+      "targets": [
+        "swiglu"
+      ],
+      "evidence": [
+        "swiglu:2"
+      ],
+      "note": "LLaMA and PaLM are points of comparison. This question asks only for the page defining SwiGLU.",
+      "hits": {
+        "llama": "LLaMA",
+        "palm": "PaLM",
+        "swiglu": "SwiGLU"
+      },
+      "top": {
+        "bm25": [
+          "llama:3",
+          "palm:5",
+          "sil:2",
+          "moe:17",
+          "sil:4"
+        ],
+        "hybrid": [
+          "palm:5",
+          "swiglu:1",
+          "gelu:1",
+          "llama:3",
+          "llama:7"
+        ],
+        "registry": [
+          "llama:3",
+          "palm:5",
+          "swiglu:2",
+          "swiglu:1",
+          "gelu:1"
+        ]
+      }
+    },
+    {
+      "id": "pos",
+      "page": "olmo:3",
+      "title": "Position representation",
+      "query": "we replace absolute positional embeddings with rotary positional embeddings (RoPE; Su et al., 2021).",
+      "targets": [
+        "rope"
+      ],
+      "evidence": [
+        "rope:1"
+      ],
+      "note": "Rotary position embeddings replace absolute position embeddings. Implementation parameters still require separate verification.",
+      "hits": {
+        "rope": "rotary positional embeddings"
+      },
+      "top": {
+        "bm25": [
+          "llama:3",
+          "palm:5",
+          "rope:1",
+          "alibi:4",
+          "xl:5"
+        ],
+        "hybrid": [
+          "palm:5",
+          "rope:1",
+          "rope:6",
+          "llama:3",
+          "alibi:4"
+        ],
+        "registry": [
+          "rope:1",
+          "palm:5",
+          "rope:6",
+          "llama:3",
+          "alibi:4"
+        ]
+      }
+    },
+    {
+      "id": "sizes",
+      "page": "gemma:2",
+      "title": "Two sizes, two choices",
+      "query": "Notably, the 7B model uses multi-head attention while the 2B checkpoints use multi-query attention (with num_kv_heads = 1)",
+      "targets": [
+        "mha",
+        "mqa"
+      ],
+      "evidence": [
+        "tr:4",
+        "mqa:1"
+      ],
+      "note": "The 7B model uses multi-head attention. The 2B model uses multi-query attention. Each relationship applies to a specific model size.",
+      "hits": {
+        "mha": "multi-head attention",
+        "mqa": "multi-query attention"
+      },
+      "top": {
+        "bm25": [
+          "gqa:1",
+          "gqa:4",
+          "mqa:8",
+          "gqa:2",
+          "palm:5"
+        ],
+        "hybrid": [
+          "gqa:1",
+          "palm:5",
+          "gqa:2",
+          "gqa:4",
+          "mqa:8"
+        ],
+        "registry": [
+          "tr:4",
+          "mqa:1",
+          "gqa:1",
+          "palm:5",
+          "gqa:2"
+        ]
+      }
+    },
+    {
+      "id": "gate",
+      "page": "gemma:3",
+      "title": "Changing the gate",
+      "query": "The standard ReLU non-linearity is replaced by the GeGLU activation function.",
+      "targets": [
+        "geglu"
+      ],
+      "evidence": [
+        "swiglu:2"
+      ],
+      "note": "GEGLU and SwiGLU are defined on the same page. Even a correct page match leaves the choice of function to be checked.",
+      "hits": {
+        "geglu": "GeGLU activation"
+      },
+      "top": {
+        "bm25": [
+          "llama:3",
+          "ln:5",
+          "rms:3",
+          "gelu:1",
+          "prenorm:3"
+        ],
+        "hybrid": [
+          "gelu:1",
+          "rms:3",
+          "swiglu:1",
+          "gelu:2",
+          "sil:4"
+        ],
+        "registry": [
+          "swiglu:2",
+          "gelu:1",
+          "rms:3",
+          "swiglu:1",
+          "gelu:2"
+        ]
+      }
+    },
+    {
+      "id": "norm",
+      "page": "gemma:3",
+      "title": "Sublayer normalization",
+      "query": "We normalize the input of each transformer sub-layer, the attention layer and the feedforward layer, with RMSNorm (Zhang and Sennrich, 2019)",
+      "targets": [
+        "rms"
+      ],
+      "evidence": [
+        "rms:3"
+      ],
+      "note": "Locate the definition of RMSNorm. Applying it to the input of a sublayer is a separate architectural choice.",
+      "hits": {
+        "transformer": "transformer",
+        "rms": "RMSNorm"
+      },
+      "top": {
+        "bm25": [
+          "llama:3",
+          "prenorm:3",
+          "mac:13",
+          "prenorm:36",
+          "switch:25"
+        ],
+        "hybrid": [
+          "prenorm:3",
+          "llama:3",
+          "mac:3",
+          "prenorm:36",
+          "mac:1"
+        ],
+        "registry": [
+          "tr:1",
+          "rms:3",
+          "prenorm:3",
+          "llama:3",
+          "mac:3"
+        ]
+      }
+    },
+    {
+      "id": "switch",
+      "page": "qwen:4",
+      "title": "Dense model attention",
+      "query": "We adopt Grouped Query Attention (GQA, Ainslie et al., 2023) instead of conventional multi-head attention (MHA).",
+      "targets": [
+        "gqa",
+        "mha"
+      ],
+      "evidence": [
+        "gqa:2",
+        "tr:4"
+      ],
+      "note": "The dense model uses GQA in place of MHA. Both pages matter, but the methods play different roles.",
+      "hits": {
+        "gqa": "Grouped Query Attention",
+        "mha": "multi-head attention"
+      },
+      "top": {
+        "bm25": [
+          "gqa:1",
+          "gqa:2",
+          "gqa:4",
+          "mqa:5",
+          "gqa:7"
+        ],
+        "hybrid": [
+          "gqa:2",
+          "gqa:1",
+          "gqa:4",
+          "mqa:5",
+          "gqa:7"
+        ],
+        "registry": [
+          "gqa:2",
+          "tr:4",
+          "gqa:1",
+          "gqa:4",
+          "mqa:5"
+        ]
+      }
+    },
+    {
+      "id": "base",
+      "page": "qwen:6",
+      "title": "Changing the base",
+      "query": "we modified the base frequency of RoPE from 10,000 to 1,000,000 to optimize performance in long-context scenarios",
+      "targets": [
+        "rope"
+      ],
+      "evidence": [
+        "rope:1"
+      ],
+      "note": "Qwen2 retains RoPE and changes the base frequency from 10,000 to 1,000,000. This configuration record cannot establish who first proposed the change.",
+      "hits": {
+        "rope": "RoPE"
+      },
+      "top": {
+        "bm25": [
+          "palm:40",
+          "sparse:8",
+          "palm:5",
+          "alibi:2",
+          "rope:2"
+        ],
+        "hybrid": [
+          "rope:2",
+          "palm:5",
+          "rope:5",
+          "rope:12",
+          "long:7"
+        ],
+        "registry": [
+          "rope:1",
+          "rope:2",
+          "palm:5",
+          "rope:5",
+          "rope:12"
+        ]
+      }
+    },
+    {
+      "id": "gap",
+      "page": "qwen:6",
+      "title": "Outside the graph",
+      "query": "we adopted the YARN mechanism (Peng et al., 2023) and the Dual Chunk Attention mechanism (An et al., 2024).",
+      "targets": [],
+      "evidence": [],
+      "note": "The graph does not yet cover YaRN or Dual Chunk Attention. Leave their sources unresolved. The most similar paper may be unrelated. This case is excluded from the score.",
+      "hits": {},
+      "top": {
+        "bm25": [
+          "gqa:4",
+          "gqa:1",
+          "luong:2",
+          "xl:6",
+          "ln:9"
+        ],
+        "hybrid": [
+          "luong:5",
+          "long:8",
+          "long:6",
+          "tr:2",
+          "luong:4"
+        ],
+        "registry": [
+          "luong:5",
+          "long:8",
+          "long:6",
+          "tr:2",
+          "luong:4"
+        ]
+      }
+    }
+  ],
+  "scored": 16,
+  "pages": 551,
+  "total": 24,
+  "metrics": {
+    "bm25": {
+      "found": 6,
+      "complete": 4
+    },
+    "hybrid": {
+      "found": 6,
+      "complete": 4
+    },
+    "registry": {
+      "found": 22,
+      "complete": 14
+    }
+  }
+}

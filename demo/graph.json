@@ -1,0 +1,2907 @@
+{
+  "snapshot": "83182b366c59d4fcb4c571d0c83729e821cf7ce7a7d15584cc96de10ef8f3581",
+  "cutoff": "2023-06-30",
+  "works": {
+    "align": {
+      "id": "align",
+      "version": "1409.0473v1",
+      "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+      "author": "Bahdanau 等",
+      "url": "https://arxiv.org/pdf/1409.0473v1",
+      "date": "2014-09-01",
+      "pages": 15
+    },
+    "luong": {
+      "id": "luong",
+      "version": "1508.04025v1",
+      "title": "Effective Approaches to Attention-based Neural Machine Translation",
+      "author": "Luong 等",
+      "url": "https://arxiv.org/pdf/1508.04025v1",
+      "date": "2015-08-17",
+      "pages": 11
+    },
+    "res": {
+      "id": "res",
+      "version": "1512.03385v1",
+      "title": "Deep Residual Learning for Image Recognition",
+      "author": "He 等",
+      "url": "https://arxiv.org/pdf/1512.03385v1",
+      "date": "2015-12-10",
+      "pages": 12
+    },
+    "gelu": {
+      "id": "gelu",
+      "version": "1606.08415v1",
+      "title": "Bridging Nonlinearities and Stochastic Regularizers with Gaussian Error Linear Units",
+      "author": "Hendrycks & Gimpel",
+      "url": "https://arxiv.org/pdf/1606.08415v1",
+      "date": "2016-06-27",
+      "pages": 6
+    },
+    "ln": {
+      "id": "ln",
+      "version": "1607.06450v1",
+      "title": "Layer Normalization",
+      "author": "Ba 等",
+      "url": "https://arxiv.org/pdf/1607.06450v1",
+      "date": "2016-07-21",
+      "pages": 14
+    },
+    "glu": {
+      "id": "glu",
+      "version": "1612.08083v1",
+      "title": "Language Modeling with Gated Convolutional Networks",
+      "author": "Dauphin 等",
+      "url": "https://arxiv.org/pdf/1612.08083v1",
+      "date": "2016-12-23",
+      "pages": 8
+    },
+    "moe": {
+      "id": "moe",
+      "version": "1701.06538v1",
+      "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+      "author": "Shazeer 等",
+      "url": "https://arxiv.org/pdf/1701.06538v1",
+      "date": "2017-01-23",
+      "pages": 19
+    },
+    "sil": {
+      "id": "sil",
+      "version": "1702.03118v1",
+      "title": "Sigmoid-Weighted Linear Units for Neural Network Function Approximation in Reinforcement Learning",
+      "author": "Elfwing 等",
+      "url": "https://arxiv.org/pdf/1702.03118v1",
+      "date": "2017-02-10",
+      "pages": 18
+    },
+    "tr": {
+      "id": "tr",
+      "version": "1706.03762v1",
+      "title": "Attention Is All You Need",
+      "author": "Vaswani 等",
+      "url": "https://arxiv.org/pdf/1706.03762v1",
+      "date": "2017-06-12",
+      "pages": 15
+    },
+    "rel": {
+      "id": "rel",
+      "version": "1803.02155v1",
+      "title": "Self-Attention with Relative Position Representations",
+      "author": "Shaw 等",
+      "url": "https://arxiv.org/pdf/1803.02155v1",
+      "date": "2018-03-06",
+      "pages": 5
+    },
+    "bert": {
+      "id": "bert",
+      "version": "1810.04805v1",
+      "title": "BERT",
+      "author": "Devlin 等",
+      "url": "https://arxiv.org/pdf/1810.04805v1",
+      "date": "2018-10-11",
+      "pages": 14
+    },
+    "xl": {
+      "id": "xl",
+      "version": "1901.02860v1",
+      "title": "Transformer-XL",
+      "author": "Dai 等",
+      "url": "https://arxiv.org/pdf/1901.02860v1",
+      "date": "2019-01-09",
+      "pages": 18
+    },
+    "sparse": {
+      "id": "sparse",
+      "version": "1904.10509v1",
+      "title": "Generating Long Sequences with Sparse Transformers",
+      "author": "Child 等",
+      "url": "https://arxiv.org/pdf/1904.10509v1",
+      "date": "2019-04-23",
+      "pages": 10
+    },
+    "mac": {
+      "id": "mac",
+      "version": "1906.02762v1",
+      "title": "Understanding and Improving Transformer From a Multi-Particle Dynamic System Point of View",
+      "author": "Lu 等",
+      "url": "https://arxiv.org/pdf/1906.02762v1",
+      "date": "2019-06-06",
+      "pages": 15
+    },
+    "rms": {
+      "id": "rms",
+      "version": "1910.07467v1",
+      "title": "Root Mean Square Layer Normalization",
+      "author": "Zhang & Sennrich",
+      "url": "https://arxiv.org/pdf/1910.07467v1",
+      "date": "2019-10-16",
+      "pages": 14
+    },
+    "mqa": {
+      "id": "mqa",
+      "version": "1911.02150v1",
+      "title": "Fast Transformer Decoding: One Write-Head is All You Need",
+      "author": "Shazeer",
+      "url": "https://arxiv.org/pdf/1911.02150v1",
+      "date": "2019-11-06",
+      "pages": 9
+    },
+    "prenorm": {
+      "id": "prenorm",
+      "version": "2002.04745v1",
+      "title": "On Layer Normalization in the Transformer Architecture",
+      "author": "Xiong 等",
+      "url": "https://arxiv.org/pdf/2002.04745v1",
+      "date": "2020-02-12",
+      "pages": 42
+    },
+    "swiglu": {
+      "id": "swiglu",
+      "version": "2002.05202v1",
+      "title": "GLU Variants Improve Transformer",
+      "author": "Shazeer",
+      "url": "https://arxiv.org/pdf/2002.05202v1",
+      "date": "2020-02-12",
+      "pages": 5
+    },
+    "long": {
+      "id": "long",
+      "version": "2004.05150v1",
+      "title": "Longformer",
+      "author": "Beltagy 等",
+      "url": "https://arxiv.org/pdf/2004.05150v1",
+      "date": "2020-04-10",
+      "pages": 14
+    },
+    "conf": {
+      "id": "conf",
+      "version": "2005.08100v1",
+      "title": "Conformer",
+      "author": "Gulati 等",
+      "url": "https://arxiv.org/pdf/2005.08100v1",
+      "date": "2020-05-16",
+      "pages": 5
+    },
+    "vit": {
+      "id": "vit",
+      "version": "2010.11929v1",
+      "title": "An Image Is Worth 16×16 Words",
+      "author": "Dosovitskiy 等",
+      "url": "https://arxiv.org/pdf/2010.11929v1",
+      "date": "2020-10-22",
+      "pages": 21
+    },
+    "switch": {
+      "id": "switch",
+      "version": "2101.03961v1",
+      "title": "Switch Transformers",
+      "author": "Fedus 等",
+      "url": "https://arxiv.org/pdf/2101.03961v1",
+      "date": "2021-01-11",
+      "pages": 31
+    },
+    "swin": {
+      "id": "swin",
+      "version": "2103.14030v1",
+      "title": "Swin Transformer",
+      "author": "Liu 等",
+      "url": "https://arxiv.org/pdf/2103.14030v1",
+      "date": "2021-03-25",
+      "pages": 13
+    },
+    "rope": {
+      "id": "rope",
+      "version": "2104.09864v1",
+      "title": "RoFormer",
+      "author": "Su 等",
+      "url": "https://arxiv.org/pdf/2104.09864v1",
+      "date": "2021-04-20",
+      "pages": 12
+    },
+    "alibi": {
+      "id": "alibi",
+      "version": "2108.12409v1",
+      "title": "Train Short, Test Long",
+      "author": "Press 等",
+      "url": "https://arxiv.org/pdf/2108.12409v1",
+      "date": "2021-08-27",
+      "pages": 23
+    },
+    "lora": {
+      "id": "lora",
+      "version": "2106.09685v1",
+      "title": "LoRA",
+      "author": "Hu 等",
+      "url": "https://arxiv.org/pdf/2106.09685v1",
+      "date": "2021-06-17",
+      "pages": 20
+    },
+    "palm": {
+      "id": "palm",
+      "version": "2204.02311v1",
+      "title": "PaLM",
+      "author": "Chowdhery 等",
+      "url": "https://arxiv.org/pdf/2204.02311v1",
+      "date": "2022-04-05",
+      "pages": 83
+    },
+    "flash": {
+      "id": "flash",
+      "version": "2205.14135v1",
+      "title": "FlashAttention",
+      "author": "Dao 等",
+      "url": "https://arxiv.org/pdf/2205.14135v1",
+      "date": "2022-05-27",
+      "pages": 31
+    },
+    "squeeze": {
+      "id": "squeeze",
+      "version": "2206.00888v2",
+      "title": "Squeezeformer",
+      "author": "Kim 等",
+      "url": "https://arxiv.org/pdf/2206.00888v2",
+      "date": "2022-10-15",
+      "pages": 14
+    },
+    "llama": {
+      "id": "llama",
+      "version": "2302.13971v1",
+      "title": "LLaMA",
+      "author": "Touvron 等",
+      "url": "https://arxiv.org/pdf/2302.13971v1",
+      "date": "2023-02-27",
+      "pages": 27
+    },
+    "gqa": {
+      "id": "gqa",
+      "version": "2305.13245v1",
+      "title": "GQA",
+      "author": "Ainslie 等",
+      "url": "https://arxiv.org/pdf/2305.13245v1",
+      "date": "2023-05-22",
+      "pages": 7
+    }
+  },
+  "nodes": {
+    "align": {
+      "id": "align",
+      "group": "注意力",
+      "title": "软对齐注意力",
+      "aliases": [
+        "additive attention",
+        "alignment model"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "dot": {
+      "id": "dot",
+      "group": "注意力",
+      "title": "点积评分",
+      "aliases": [
+        "dot product attention",
+        "dot-product attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "local": {
+      "id": "local",
+      "group": "长序列",
+      "title": "局部对齐窗口",
+      "aliases": [
+        "local attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "res": {
+      "id": "res",
+      "group": "归一化",
+      "title": "残差连接",
+      "aliases": [
+        "residual connection",
+        "residual connections",
+        "residual learning"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "gelu": {
+      "id": "gelu",
+      "group": "前馈网络",
+      "title": "GELU",
+      "aliases": [
+        "Gaussian error linear unit",
+        "GELU"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "ln": {
+      "id": "ln",
+      "group": "归一化",
+      "title": "LayerNorm",
+      "aliases": [
+        "layer normalization",
+        "layer norm",
+        "LayerNorm"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "glu": {
+      "id": "glu",
+      "group": "前馈网络",
+      "title": "GLU 门控",
+      "aliases": [
+        "gated linear unit",
+        "gated linear units",
+        "GLU"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "moe": {
+      "id": "moe",
+      "group": "专家与效率",
+      "title": "稀疏专家层",
+      "aliases": [
+        "mixture of experts",
+        "mixture-of-experts",
+        "MoE",
+        "sparse mixture of experts",
+        "SMoE"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "topk": {
+      "id": "topk",
+      "group": "专家与效率",
+      "title": "带噪 Top-k 路由",
+      "aliases": [
+        "noisy top-k gating",
+        "noisy top k"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "silu": {
+      "id": "silu",
+      "group": "前馈网络",
+      "title": "SiL 激活",
+      "aliases": [
+        "sigmoid-weighted linear unit",
+        "SiLU",
+        "SiL",
+        "Swish-1"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "transformer": {
+      "id": "transformer",
+      "group": "基础结构",
+      "title": "Transformer",
+      "aliases": [
+        "Transformer",
+        "encoder-decoder architecture"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "encoder": {
+      "id": "encoder",
+      "group": "基础结构",
+      "title": "编码器层",
+      "aliases": [
+        "Transformer encoder",
+        "encoder stack"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "decoder": {
+      "id": "decoder",
+      "group": "基础结构",
+      "title": "解码器层",
+      "aliases": [
+        "Transformer decoder",
+        "decoder stack",
+        "decoder-only transformer"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "scaled": {
+      "id": "scaled",
+      "group": "注意力",
+      "title": "缩放点积注意力",
+      "aliases": [
+        "scaled dot-product attention",
+        "scaled dot product attention",
+        "SDPA"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "mha": {
+      "id": "mha",
+      "group": "注意力",
+      "title": "多头注意力",
+      "aliases": [
+        "multi-head attention",
+        "multi-head self-attention",
+        "multihead attention",
+        "MHA",
+        "multi-headed attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "self": {
+      "id": "self",
+      "group": "注意力",
+      "title": "自注意力",
+      "aliases": [
+        "self-attention",
+        "self attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "cross": {
+      "id": "cross",
+      "group": "注意力",
+      "title": "交叉注意力",
+      "aliases": [
+        "cross-attention",
+        "encoder-decoder attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "causal": {
+      "id": "causal",
+      "group": "注意力",
+      "title": "因果遮蔽",
+      "aliases": [
+        "causal attention",
+        "causal masking",
+        "masked self-attention",
+        "causal mask"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "ffn": {
+      "id": "ffn",
+      "group": "前馈网络",
+      "title": "逐位置前馈网络",
+      "aliases": [
+        "position-wise feed-forward networks",
+        "position-wise feed-forward network",
+        "FFN",
+        "feed-forward network"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "sin": {
+      "id": "sin",
+      "group": "位置编码",
+      "title": "正弦位置编码",
+      "aliases": [
+        "sinusoidal positional encoding",
+        "sinusoidal position embeddings",
+        "sine and cosine"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "post": {
+      "id": "post",
+      "group": "归一化",
+      "title": "Post-LN",
+      "aliases": [
+        "Post-LN",
+        "post-norm",
+        "post normalization"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "rel": {
+      "id": "rel",
+      "group": "位置编码",
+      "title": "相对位置表示",
+      "aliases": [
+        "relative position representations",
+        "relative position embeddings"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "bert": {
+      "id": "bert",
+      "group": "跨域应用",
+      "title": "BERT 双向编码器",
+      "aliases": [
+        "BERT",
+        "bidirectional transformer encoder"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "mlm": {
+      "id": "mlm",
+      "group": "跨域应用",
+      "title": "遮蔽语言建模",
+      "aliases": [
+        "masked language model",
+        "masked language modeling",
+        "MLM"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "nsp": {
+      "id": "nsp",
+      "group": "跨域应用",
+      "title": "下一句预测",
+      "aliases": [
+        "next sentence prediction",
+        "NSP"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "rec": {
+      "id": "rec",
+      "group": "长序列",
+      "title": "Transformer-XL 片段递归",
+      "aliases": [
+        "segment-level recurrence",
+        "Transformer-XL"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "xlpos": {
+      "id": "xlpos",
+      "group": "位置编码",
+      "title": "片段间相对位置",
+      "aliases": [
+        "relative positional encodings",
+        "relative positional encoding"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "sparse": {
+      "id": "sparse",
+      "group": "长序列",
+      "title": "稀疏注意力分解",
+      "aliases": [
+        "factorized self-attention",
+        "sparse transformer"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "stride": {
+      "id": "stride",
+      "group": "长序列",
+      "title": "跨步注意力",
+      "aliases": [
+        "strided attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "mac": {
+      "id": "mac",
+      "group": "前馈网络",
+      "title": "Macaron 双半步 FFN",
+      "aliases": [
+        "Macaron Net",
+        "Macaron",
+        "half-step residual"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "rms": {
+      "id": "rms",
+      "group": "归一化",
+      "title": "RMSNorm",
+      "aliases": [
+        "RMSNorm",
+        "RMS Norm",
+        "root mean square layer normalization",
+        "root mean square normalization"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "prms": {
+      "id": "prms",
+      "group": "归一化",
+      "title": "部分 RMSNorm",
+      "aliases": [
+        "pRMSNorm",
+        "partial RMSNorm"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "mqa": {
+      "id": "mqa",
+      "group": "注意力",
+      "title": "多查询注意力",
+      "aliases": [
+        "multi-query attention",
+        "multi-query",
+        "MQA"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "pre": {
+      "id": "pre",
+      "group": "归一化",
+      "title": "Pre-LN 分析",
+      "aliases": [
+        "pre-normalization",
+        "pre-norm",
+        "Pre-LN",
+        "pre-layer normalization",
+        "pre-layernorm"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "warmup": {
+      "id": "warmup",
+      "group": "归一化",
+      "title": "归一化与预热学习率",
+      "aliases": [
+        "warm-up stage",
+        "learning rate warmup"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "swiglu": {
+      "id": "swiglu",
+      "group": "前馈网络",
+      "title": "SwiGLU",
+      "aliases": [
+        "SwiGLU",
+        "Swish gated linear unit"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "geglu": {
+      "id": "geglu",
+      "group": "前馈网络",
+      "title": "GEGLU",
+      "aliases": [
+        "GEGLU",
+        "GeGLU activation"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "glutest": {
+      "id": "glutest",
+      "group": "前馈网络",
+      "title": "门控前馈层对照",
+      "aliases": [
+        "GLU variants",
+        "GLU perplexity"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "window": {
+      "id": "window",
+      "group": "长序列",
+      "title": "滑动窗口注意力",
+      "aliases": [
+        "sliding window attention",
+        "sliding-window attention",
+        "sliding window",
+        "SWA"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "dilation": {
+      "id": "dilation",
+      "group": "长序列",
+      "title": "扩张滑窗",
+      "aliases": [
+        "dilated sliding window",
+        "dilated attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "global": {
+      "id": "global",
+      "group": "长序列",
+      "title": "Longformer 全局注意力",
+      "aliases": [
+        "global attention",
+        "Longformer"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "conf": {
+      "id": "conf",
+      "group": "跨域应用",
+      "title": "Conformer 卷积组合",
+      "aliases": [
+        "Conformer",
+        "Conformer block"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "conftest": {
+      "id": "conftest",
+      "group": "跨域应用",
+      "title": "Conformer 消融",
+      "aliases": [
+        "Macaron ablation"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "vit": {
+      "id": "vit",
+      "group": "跨域应用",
+      "title": "ViT 图像分块",
+      "aliases": [
+        "Vision Transformer",
+        "ViT",
+        "image patches"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "cls": {
+      "id": "cls",
+      "group": "跨域应用",
+      "title": "ViT 分类令牌",
+      "aliases": [
+        "classification token",
+        "class token"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "switch": {
+      "id": "switch",
+      "group": "专家与效率",
+      "title": "Switch 单专家路由",
+      "aliases": [
+        "Switch Transformer",
+        "Switch Transformers",
+        "single expert"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "swin": {
+      "id": "swin",
+      "group": "跨域应用",
+      "title": "Swin 移位窗口",
+      "aliases": [
+        "Swin Transformer",
+        "shifted windows",
+        "shifted window"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "merge": {
+      "id": "merge",
+      "group": "跨域应用",
+      "title": "Swin 分块合并",
+      "aliases": [
+        "patch merging"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "rope": {
+      "id": "rope",
+      "group": "位置编码",
+      "title": "旋转位置编码",
+      "aliases": [
+        "rotary position embedding",
+        "rotary position embeddings",
+        "rotary positional embeddings",
+        "rotary embeddings",
+        "RoPE",
+        "RoFormer"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "alibi": {
+      "id": "alibi",
+      "group": "位置编码",
+      "title": "ALiBi 线性偏置",
+      "aliases": [
+        "ALiBi",
+        "attention with linear biases"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "lora": {
+      "id": "lora",
+      "group": "专家与效率",
+      "title": "LoRA 低秩适配",
+      "aliases": [
+        "LoRA",
+        "low-rank adaptation"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "palm": {
+      "id": "palm",
+      "group": "模型组合",
+      "title": "PaLM 架构",
+      "aliases": [
+        "PaLM"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "parallel": {
+      "id": "parallel",
+      "group": "模型组合",
+      "title": "PaLM 并行子层",
+      "aliases": [
+        "parallel layers",
+        "parallel formulation"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "flash": {
+      "id": "flash",
+      "group": "专家与效率",
+      "title": "FlashAttention",
+      "aliases": [
+        "FlashAttention",
+        "Flash Attention",
+        "Flash-Attention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "recompute": {
+      "id": "recompute",
+      "group": "专家与效率",
+      "title": "反向重计算",
+      "aliases": [
+        "recomputation"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "bflash": {
+      "id": "bflash",
+      "group": "专家与效率",
+      "title": "块稀疏 FlashAttention",
+      "aliases": [
+        "block-sparse FlashAttention"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "squeeze": {
+      "id": "squeeze",
+      "group": "跨域应用",
+      "title": "Squeezeformer 重排",
+      "aliases": [
+        "Squeezeformer",
+        "Transformer-style block"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "unet": {
+      "id": "unet",
+      "group": "跨域应用",
+      "title": "时间维 U-Net",
+      "aliases": [
+        "Temporal U-Net"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "llama": {
+      "id": "llama",
+      "group": "模型组合",
+      "title": "LLaMA 架构",
+      "aliases": [
+        "LLaMA"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "gqa": {
+      "id": "gqa",
+      "group": "注意力",
+      "title": "分组查询注意力",
+      "aliases": [
+        "grouped-query attention",
+        "grouped query attention",
+        "grouped-query",
+        "grouped query",
+        "GQA"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    },
+    "convert": {
+      "id": "convert",
+      "group": "注意力",
+      "title": "GQA 检查点转换",
+      "aliases": [
+        "GQA checkpoint",
+        "uptraining"
+      ],
+      "resolution": "Partially Resolved",
+      "kind": "Object",
+      "version": 1
+    }
+  },
+  "records": {
+    "align": {
+      "id": "record:align",
+      "object": "align",
+      "role": "方法",
+      "description": "翻译时根据解码状态给源端各位置分配权重，以加权和生成上下文。",
+      "page": "align:3",
+      "anchor": "weighted sum of these annotations"
+    },
+    "dot": {
+      "id": "record:dot",
+      "object": "dot",
+      "role": "比较",
+      "description": "把目标状态和源状态的点积作为对齐评分，文中与其他评分形式并列。",
+      "page": "luong:3",
+      "anchor": "dot"
+    },
+    "local": {
+      "id": "record:local",
+      "object": "local",
+      "role": "方法",
+      "description": "在选定源位置附近取窗口。这里处理的是翻译对齐，不是后来的因果滑窗。",
+      "page": "luong:4",
+      "anchor": "window centered"
+    },
+    "res": {
+      "id": "record:res",
+      "object": "res",
+      "role": "方法",
+      "description": "用捷径连接表示 F(x) + x，给后续网络保留直接路径。",
+      "page": "res:2",
+      "anchor": "F(x) + x"
+    },
+    "gelu": {
+      "id": "record:gelu",
+      "object": "gelu",
+      "role": "定义",
+      "description": "用高斯累积分布函数对输入加权。与用 sigmoid 加权的形式不同。",
+      "page": "gelu:2",
+      "anchor": "GELU(x)"
+    },
+    "ln": {
+      "id": "record:ln",
+      "object": "ln",
+      "role": "定义",
+      "description": "使用同一样本同一层内的隐藏单元计算统计量。",
+      "page": "ln:2",
+      "anchor": "all the hidden units"
+    },
+    "glu": {
+      "id": "record:glu",
+      "object": "glu",
+      "role": "定义",
+      "description": "一条线性分支与经 sigmoid 的门分支逐元素相乘。",
+      "page": "glu:2",
+      "anchor": "sigmoid function"
+    },
+    "moe": {
+      "id": "record:moe",
+      "object": "moe",
+      "role": "方法",
+      "description": "稀疏门控根据输入选择少量专家。本页记录该论文的稀疏实现，不主张发明了整个专家模型。",
+      "page": "moe:1",
+      "anchor": "Sparsely-Gated"
+    },
+    "topk": {
+      "id": "record:topk",
+      "object": "topk",
+      "role": "方法",
+      "description": "加入噪声，保留前 k 个分数再归一化。并非所有 Top-k 都使用噪声。",
+      "page": "moe:4",
+      "anchor": "Noisy Top-K Gating"
+    },
+    "silu": {
+      "id": "record:silu",
+      "object": "silu",
+      "role": "定义",
+      "description": "式 9 将输入乘以自身的 sigmoid。此处是可核查实例，不判定最早公开者。",
+      "page": "sil:4",
+      "anchor": "zk σ(zk )"
+    },
+    "transformer": {
+      "id": "record:transformer",
+      "object": "transformer",
+      "role": "架构",
+      "description": "以注意力为核心构造序列转换架构，省去循环与卷积。",
+      "page": "tr:1",
+      "anchor": "attention mechanisms"
+    },
+    "encoder": {
+      "id": "record:encoder",
+      "object": "encoder",
+      "role": "组装",
+      "description": "每层组合多头自注意力和逐位置前馈网络，子层外接残差与归一化。",
+      "page": "tr:2",
+      "anchor": "Encoder and Decoder Stacks"
+    },
+    "decoder": {
+      "id": "record:decoder",
+      "object": "decoder",
+      "role": "组装",
+      "description": "原始解码器包含遮蔽自注意力与编码器交叉注意力。仅解码器语言模型不必保留后者。",
+      "page": "tr:3",
+      "anchor": "decoder stack"
+    },
+    "scaled": {
+      "id": "record:scaled",
+      "object": "scaled",
+      "role": "定义",
+      "description": "查询与键做点积并按键维度平方根缩放，再归一化权重聚合值。",
+      "page": "tr:3",
+      "anchor": "Scaled Dot-Product Attention"
+    },
+    "mha": {
+      "id": "record:mha",
+      "object": "mha",
+      "role": "方法",
+      "description": "将 Q、K、V 分头投影，分别计算注意力并拼接输出。",
+      "page": "tr:4",
+      "anchor": "Multi-head attention allows"
+    },
+    "self": {
+      "id": "record:self",
+      "object": "self",
+      "role": "应用",
+      "description": "在编码器内部从同一序列形成查询、键和值。该记录不主张首创自注意力。",
+      "page": "tr:5",
+      "anchor": "self-attention layer"
+    },
+    "cross": {
+      "id": "record:cross",
+      "object": "cross",
+      "role": "应用",
+      "description": "解码端查询访问输入序列各位置的键和值。",
+      "page": "tr:5",
+      "anchor": "encoder-decoder attention mechanisms"
+    },
+    "causal": {
+      "id": "record:causal",
+      "object": "causal",
+      "role": "约束",
+      "description": "阻止当前位置访问后续位置。",
+      "page": "tr:5",
+      "anchor": "masking out"
+    },
+    "ffn": {
+      "id": "record:ffn",
+      "object": "ffn",
+      "role": "方法",
+      "description": "对序列各位置独立应用相同的两层映射。",
+      "page": "tr:5",
+      "anchor": "Position-wise Feed-Forward Networks"
+    },
+    "sin": {
+      "id": "record:sin",
+      "object": "sin",
+      "role": "方法",
+      "description": "按不同频率构造正弦与余弦位置向量，加入输入表示。",
+      "page": "tr:5",
+      "anchor": "sine and cosine"
+    },
+    "post": {
+      "id": "record:post",
+      "object": "post",
+      "role": "结构",
+      "description": "原论文在子层输出与残差相加后进行层归一化。",
+      "page": "tr:2",
+      "anchor": "LayerNorm(x + Sublayer(x))"
+    },
+    "rel": {
+      "id": "record:rel",
+      "object": "rel",
+      "role": "方法",
+      "description": "用裁剪后的相对距离表示位置关系。",
+      "page": "rel:3",
+      "anchor": "Clipping the maximum distance"
+    },
+    "bert": {
+      "id": "record:bert",
+      "object": "bert",
+      "role": "应用",
+      "description": "使用多层双向 Transformer 编码器。",
+      "page": "bert:3",
+      "anchor": "bidirectional Transformer encoder"
+    },
+    "mlm": {
+      "id": "record:mlm",
+      "object": "mlm",
+      "role": "训练目标",
+      "description": "部分输入被遮蔽，训练模型恢复原词。不同于屏蔽未来位置。",
+      "page": "bert:4",
+      "anchor": "Masked LM"
+    },
+    "nsp": {
+      "id": "record:nsp",
+      "object": "nsp",
+      "role": "训练目标",
+      "description": "以句对为输入判断下一句关系。",
+      "page": "bert:5",
+      "anchor": "Task #2"
+    },
+    "rec": {
+      "id": "record:rec",
+      "object": "rec",
+      "role": "方法",
+      "description": "复用上一片段的隐状态以扩展可用上下文。",
+      "page": "xl:4",
+      "anchor": "segment-level recurrence"
+    },
+    "xlpos": {
+      "id": "record:xlpos",
+      "object": "xlpos",
+      "role": "方法",
+      "description": "在复用上文的条件下表达相对位置信息。",
+      "page": "xl:5",
+      "anchor": "relative positional information"
+    },
+    "sparse": {
+      "id": "record:sparse",
+      "object": "sparse",
+      "role": "方法",
+      "description": "将密集自注意力分解为稀疏访问模式。",
+      "page": "sparse:2",
+      "anchor": "Factorized Self-Attention"
+    },
+    "stride": {
+      "id": "record:stride",
+      "object": "stride",
+      "role": "方法",
+      "description": "通过特定步长连接远距离位置。",
+      "page": "sparse:4",
+      "anchor": "strided attention"
+    },
+    "mac": {
+      "id": "record:mac",
+      "object": "mac",
+      "role": "结构",
+      "description": "将自注意力放在两个带半步残差的前馈子层之间。",
+      "page": "mac:2",
+      "anchor": "half-step residual connections"
+    },
+    "rms": {
+      "id": "record:rms",
+      "object": "rms",
+      "role": "定义",
+      "description": "去除中心化操作，按均方根缩放。",
+      "page": "rms:3",
+      "anchor": "removing the re-centering"
+    },
+    "prms": {
+      "id": "record:prms",
+      "object": "prms",
+      "role": "变体",
+      "description": "仅用一部分输入估计均方根。",
+      "page": "rms:1",
+      "anchor": "partial RMSNorm"
+    },
+    "mqa": {
+      "id": "record:mqa",
+      "object": "mqa",
+      "role": "方法",
+      "description": "所有查询头共享一套键和值，降低自回归解码的访存需求。",
+      "page": "mqa:1",
+      "anchor": "keys and values are shared"
+    },
+    "pre": {
+      "id": "record:pre",
+      "object": "pre",
+      "role": "分析",
+      "description": "比较归一化放在残差分支内外的差别。该论文分析已有结构，不据此认定首创。",
+      "page": "prenorm:2",
+      "anchor": "Pre-LN Transformer"
+    },
+    "warmup": {
+      "id": "record:warmup",
+      "object": "warmup",
+      "role": "理论分析",
+      "description": "分析归一化位置与初始梯度及学习率预热的关系。",
+      "page": "prenorm:1",
+      "anchor": "Pre-LN Transformer"
+    },
+    "swiglu": {
+      "id": "record:swiglu",
+      "object": "swiglu",
+      "role": "定义",
+      "description": "用 Swish 作为门控分支，与另一线性分支相乘。固定为单位参数时可与 SiL 比较。",
+      "page": "swiglu:2",
+      "anchor": "SwiGLU(x"
+    },
+    "geglu": {
+      "id": "record:geglu",
+      "object": "geglu",
+      "role": "定义",
+      "description": "以 GELU 作为门函数。与 SwiGLU 同页出现，仍需区分两个对象。",
+      "page": "swiglu:2",
+      "anchor": "GEGLU(x"
+    },
+    "glutest": {
+      "id": "record:glutest",
+      "object": "glutest",
+      "role": "实验",
+      "description": "表 1 比较不同门控方案的困惑度。",
+      "page": "swiglu:3",
+      "anchor": "GEGLU and SwiGLU"
+    },
+    "window": {
+      "id": "record:window",
+      "object": "window",
+      "role": "结构",
+      "description": "限制每个位置访问的局部范围。该早期实例不能单独证明下游采用了 Longformer 的具体实现。",
+      "page": "long:3",
+      "anchor": "Sliding window attention"
+    },
+    "dilation": {
+      "id": "record:dilation",
+      "object": "dilation",
+      "role": "变体",
+      "description": "窗口内按间隔采样，扩大感受范围。",
+      "page": "long:3",
+      "anchor": "dilation d"
+    },
+    "global": {
+      "id": "record:global",
+      "object": "global",
+      "role": "组合",
+      "description": "对选定位置使用全局访问，配合局部滑窗。",
+      "page": "long:3",
+      "anchor": "Global Attention"
+    },
+    "conf": {
+      "id": "record:conf",
+      "object": "conf",
+      "role": "明确借鉴",
+      "description": "论文第 2.4 节说明夹层设计受 Macaron 启发，内部增加卷积模块。",
+      "page": "conf:2",
+      "anchor": "inspired by Macaron-Net"
+    },
+    "conftest": {
+      "id": "record:conftest",
+      "object": "conftest",
+      "role": "实验",
+      "description": "表 5 比较双前馈层、单前馈层和全步残差。",
+      "page": "conf:4",
+      "anchor": "Ablation study of Macaron"
+    },
+    "vit": {
+      "id": "record:vit",
+      "object": "vit",
+      "role": "应用",
+      "description": "将图像切成固定大小的块，线性投影后交给 Transformer 编码器。",
+      "page": "vit:3",
+      "anchor": "linearly embed"
+    },
+    "cls": {
+      "id": "record:cls",
+      "object": "cls",
+      "role": "设计",
+      "description": "为图像分类引入可学习的额外令牌。",
+      "page": "vit:3",
+      "anchor": "classification token"
+    },
+    "switch": {
+      "id": "record:switch",
+      "object": "switch",
+      "role": "变体",
+      "description": "为每个令牌选择一个专家，简化多专家路由。",
+      "page": "switch:5",
+      "anchor": "only a single expert"
+    },
+    "swin": {
+      "id": "record:swin",
+      "object": "swin",
+      "role": "结构",
+      "description": "相邻层移动窗口，实现跨窗口的信息交换。与沿序列平移的滑窗不同。",
+      "page": "swin:2",
+      "anchor": "shifted windows bridge"
+    },
+    "merge": {
+      "id": "record:merge",
+      "object": "merge",
+      "role": "结构",
+      "description": "通过合并相邻图像块构造层级表示。",
+      "page": "swin:3",
+      "anchor": "patch merging layers"
+    },
+    "rope": {
+      "id": "record:rope",
+      "object": "rope",
+      "role": "方法",
+      "description": "对表示施加旋转，使注意力中的内积表达相对位置关系。",
+      "page": "rope:1",
+      "anchor": "rotation matrix"
+    },
+    "alibi": {
+      "id": "record:alibi",
+      "object": "alibi",
+      "role": "方法",
+      "description": "按查询和键的距离施加线性惩罚项。",
+      "page": "alibi:6",
+      "anchor": "penalty increasing"
+    },
+    "lora": {
+      "id": "record:lora",
+      "object": "lora",
+      "role": "方法",
+      "description": "保持原权重不变，用两个低秩矩阵表示权重增量。",
+      "page": "lora:3",
+      "anchor": "low-rank decomposition"
+    },
+    "palm": {
+      "id": "record:palm",
+      "object": "palm",
+      "role": "组合",
+      "description": "记录 PaLM 同时使用的多查询注意力、旋转位置编码和门控激活。",
+      "page": "palm:5",
+      "anchor": "Multi-Query Attention"
+    },
+    "parallel": {
+      "id": "record:parallel",
+      "object": "parallel",
+      "role": "应用",
+      "description": "注意力与 MLP 并行读取归一化后的表示，论文注明前人方案。",
+      "page": "palm:5",
+      "anchor": "Parallel Layers"
+    },
+    "flash": {
+      "id": "record:flash",
+      "object": "flash",
+      "role": "算法",
+      "description": "用分块和重计算实现精确注意力，降低存储器读写。",
+      "page": "flash:4",
+      "anchor": "Tiling and Recomputation"
+    },
+    "recompute": {
+      "id": "record:recompute",
+      "object": "recompute",
+      "role": "实现",
+      "description": "保存必要统计量，反向传播时重新计算部分中间结果。",
+      "page": "flash:5",
+      "anchor": "Recomputation"
+    },
+    "bflash": {
+      "id": "record:bflash",
+      "object": "bflash",
+      "role": "变体",
+      "description": "在精确版本的基础上加入块稀疏模式，需单独记录近似性质。",
+      "page": "flash:2",
+      "anchor": "block-sparse FlashAttention"
+    },
+    "squeeze": {
+      "id": "record:squeeze",
+      "object": "squeeze",
+      "role": "明确移除",
+      "description": "文章引用 Macaron 并明确移除这种结构。引用不能自动转化为采用。",
+      "page": "squeeze:6",
+      "anchor": "drop the Macaron structure"
+    },
+    "unet": {
+      "id": "record:unet",
+      "object": "unet",
+      "role": "应用",
+      "description": "沿时间维下采样和上采样，独立于是否保留双半步结构。",
+      "page": "squeeze:3",
+      "anchor": "Temporal U-Net"
+    },
+    "llama": {
+      "id": "record:llama",
+      "object": "llama",
+      "role": "组合",
+      "description": "第 2.2 节列出前置归一化、RMSNorm、SwiGLU 和 RoPE。",
+      "page": "llama:3",
+      "anchor": "Pre-normalization"
+    },
+    "gqa": {
+      "id": "record:gqa",
+      "object": "gqa",
+      "role": "方法",
+      "description": "查询头分组，每组共享一套键和值。组数为 1 时对应 MQA，每头一组时对应 MHA。",
+      "page": "gqa:2",
+      "anchor": "groups, each of which shares"
+    },
+    "convert": {
+      "id": "record:convert",
+      "object": "convert",
+      "role": "方法",
+      "description": "按组对已有头的键和值投影求平均，再继续训练。采用 GQA 不等于使用该转换流程。",
+      "page": "gqa:2",
+      "anchor": "converting a multi-head checkpoint"
+    }
+  },
+  "claims": {
+    "align": {
+      "id": "claim:align",
+      "record": "record:align",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Bahdanau 等",
+      "role": "方法",
+      "evidence": "align:3",
+      "status": "待复核"
+    },
+    "dot": {
+      "id": "claim:dot",
+      "record": "record:dot",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Luong 等",
+      "role": "比较",
+      "evidence": "luong:3",
+      "status": "待复核"
+    },
+    "local": {
+      "id": "claim:local",
+      "record": "record:local",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Luong 等",
+      "role": "方法",
+      "evidence": "luong:4",
+      "status": "待复核"
+    },
+    "res": {
+      "id": "claim:res",
+      "record": "record:res",
+      "claimant": "OKAP 示例编录",
+      "contributor": "He 等",
+      "role": "方法",
+      "evidence": "res:2",
+      "status": "待复核"
+    },
+    "gelu": {
+      "id": "claim:gelu",
+      "record": "record:gelu",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Hendrycks & Gimpel",
+      "role": "定义",
+      "evidence": "gelu:2",
+      "status": "待复核"
+    },
+    "ln": {
+      "id": "claim:ln",
+      "record": "record:ln",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Ba 等",
+      "role": "定义",
+      "evidence": "ln:2",
+      "status": "待复核"
+    },
+    "glu": {
+      "id": "claim:glu",
+      "record": "record:glu",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Dauphin 等",
+      "role": "定义",
+      "evidence": "glu:2",
+      "status": "待复核"
+    },
+    "moe": {
+      "id": "claim:moe",
+      "record": "record:moe",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Shazeer 等",
+      "role": "方法",
+      "evidence": "moe:1",
+      "status": "待复核"
+    },
+    "topk": {
+      "id": "claim:topk",
+      "record": "record:topk",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Shazeer 等",
+      "role": "方法",
+      "evidence": "moe:4",
+      "status": "待复核"
+    },
+    "silu": {
+      "id": "claim:silu",
+      "record": "record:silu",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Elfwing 等",
+      "role": "定义",
+      "evidence": "sil:4",
+      "status": "待复核"
+    },
+    "transformer": {
+      "id": "claim:transformer",
+      "record": "record:transformer",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Vaswani 等",
+      "role": "架构",
+      "evidence": "tr:1",
+      "status": "待复核"
+    },
+    "encoder": {
+      "id": "claim:encoder",
+      "record": "record:encoder",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Vaswani 等",
+      "role": "组装",
+      "evidence": "tr:2",
+      "status": "待复核"
+    },
+    "decoder": {
+      "id": "claim:decoder",
+      "record": "record:decoder",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Vaswani 等",
+      "role": "组装",
+      "evidence": "tr:3",
+      "status": "待复核"
+    },
+    "scaled": {
+      "id": "claim:scaled",
+      "record": "record:scaled",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Vaswani 等",
+      "role": "定义",
+      "evidence": "tr:3",
+      "status": "待复核"
+    },
+    "mha": {
+      "id": "claim:mha",
+      "record": "record:mha",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Vaswani 等",
+      "role": "方法",
+      "evidence": "tr:4",
+      "status": "待复核"
+    },
+    "self": {
+      "id": "claim:self",
+      "record": "record:self",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Vaswani 等",
+      "role": "应用",
+      "evidence": "tr:5",
+      "status": "待复核"
+    },
+    "cross": {
+      "id": "claim:cross",
+      "record": "record:cross",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Vaswani 等",
+      "role": "应用",
+      "evidence": "tr:5",
+      "status": "待复核"
+    },
+    "causal": {
+      "id": "claim:causal",
+      "record": "record:causal",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Vaswani 等",
+      "role": "约束",
+      "evidence": "tr:5",
+      "status": "待复核"
+    },
+    "ffn": {
+      "id": "claim:ffn",
+      "record": "record:ffn",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Vaswani 等",
+      "role": "方法",
+      "evidence": "tr:5",
+      "status": "待复核"
+    },
+    "sin": {
+      "id": "claim:sin",
+      "record": "record:sin",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Vaswani 等",
+      "role": "方法",
+      "evidence": "tr:5",
+      "status": "待复核"
+    },
+    "post": {
+      "id": "claim:post",
+      "record": "record:post",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Vaswani 等",
+      "role": "结构",
+      "evidence": "tr:2",
+      "status": "待复核"
+    },
+    "rel": {
+      "id": "claim:rel",
+      "record": "record:rel",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Shaw 等",
+      "role": "方法",
+      "evidence": "rel:3",
+      "status": "待复核"
+    },
+    "bert": {
+      "id": "claim:bert",
+      "record": "record:bert",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Devlin 等",
+      "role": "应用",
+      "evidence": "bert:3",
+      "status": "待复核"
+    },
+    "mlm": {
+      "id": "claim:mlm",
+      "record": "record:mlm",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Devlin 等",
+      "role": "训练目标",
+      "evidence": "bert:4",
+      "status": "待复核"
+    },
+    "nsp": {
+      "id": "claim:nsp",
+      "record": "record:nsp",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Devlin 等",
+      "role": "训练目标",
+      "evidence": "bert:5",
+      "status": "待复核"
+    },
+    "rec": {
+      "id": "claim:rec",
+      "record": "record:rec",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Dai 等",
+      "role": "方法",
+      "evidence": "xl:4",
+      "status": "待复核"
+    },
+    "xlpos": {
+      "id": "claim:xlpos",
+      "record": "record:xlpos",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Dai 等",
+      "role": "方法",
+      "evidence": "xl:5",
+      "status": "待复核"
+    },
+    "sparse": {
+      "id": "claim:sparse",
+      "record": "record:sparse",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Child 等",
+      "role": "方法",
+      "evidence": "sparse:2",
+      "status": "待复核"
+    },
+    "stride": {
+      "id": "claim:stride",
+      "record": "record:stride",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Child 等",
+      "role": "方法",
+      "evidence": "sparse:4",
+      "status": "待复核"
+    },
+    "mac": {
+      "id": "claim:mac",
+      "record": "record:mac",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Lu 等",
+      "role": "结构",
+      "evidence": "mac:2",
+      "status": "待复核"
+    },
+    "rms": {
+      "id": "claim:rms",
+      "record": "record:rms",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Zhang & Sennrich",
+      "role": "定义",
+      "evidence": "rms:3",
+      "status": "待复核"
+    },
+    "prms": {
+      "id": "claim:prms",
+      "record": "record:prms",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Zhang & Sennrich",
+      "role": "变体",
+      "evidence": "rms:1",
+      "status": "待复核"
+    },
+    "mqa": {
+      "id": "claim:mqa",
+      "record": "record:mqa",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Shazeer",
+      "role": "方法",
+      "evidence": "mqa:1",
+      "status": "待复核"
+    },
+    "pre": {
+      "id": "claim:pre",
+      "record": "record:pre",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Xiong 等",
+      "role": "分析",
+      "evidence": "prenorm:2",
+      "status": "待复核"
+    },
+    "warmup": {
+      "id": "claim:warmup",
+      "record": "record:warmup",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Xiong 等",
+      "role": "理论分析",
+      "evidence": "prenorm:1",
+      "status": "待复核"
+    },
+    "swiglu": {
+      "id": "claim:swiglu",
+      "record": "record:swiglu",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Shazeer",
+      "role": "定义",
+      "evidence": "swiglu:2",
+      "status": "待复核"
+    },
+    "geglu": {
+      "id": "claim:geglu",
+      "record": "record:geglu",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Shazeer",
+      "role": "定义",
+      "evidence": "swiglu:2",
+      "status": "待复核"
+    },
+    "glutest": {
+      "id": "claim:glutest",
+      "record": "record:glutest",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Shazeer",
+      "role": "实验",
+      "evidence": "swiglu:3",
+      "status": "待复核"
+    },
+    "window": {
+      "id": "claim:window",
+      "record": "record:window",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Beltagy 等",
+      "role": "结构",
+      "evidence": "long:3",
+      "status": "待复核"
+    },
+    "dilation": {
+      "id": "claim:dilation",
+      "record": "record:dilation",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Beltagy 等",
+      "role": "变体",
+      "evidence": "long:3",
+      "status": "待复核"
+    },
+    "global": {
+      "id": "claim:global",
+      "record": "record:global",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Beltagy 等",
+      "role": "组合",
+      "evidence": "long:3",
+      "status": "待复核"
+    },
+    "conf": {
+      "id": "claim:conf",
+      "record": "record:conf",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Gulati 等",
+      "role": "明确借鉴",
+      "evidence": "conf:2",
+      "status": "待复核"
+    },
+    "conftest": {
+      "id": "claim:conftest",
+      "record": "record:conftest",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Gulati 等",
+      "role": "实验",
+      "evidence": "conf:4",
+      "status": "待复核"
+    },
+    "vit": {
+      "id": "claim:vit",
+      "record": "record:vit",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Dosovitskiy 等",
+      "role": "应用",
+      "evidence": "vit:3",
+      "status": "待复核"
+    },
+    "cls": {
+      "id": "claim:cls",
+      "record": "record:cls",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Dosovitskiy 等",
+      "role": "设计",
+      "evidence": "vit:3",
+      "status": "待复核"
+    },
+    "switch": {
+      "id": "claim:switch",
+      "record": "record:switch",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Fedus 等",
+      "role": "变体",
+      "evidence": "switch:5",
+      "status": "待复核"
+    },
+    "swin": {
+      "id": "claim:swin",
+      "record": "record:swin",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Liu 等",
+      "role": "结构",
+      "evidence": "swin:2",
+      "status": "待复核"
+    },
+    "merge": {
+      "id": "claim:merge",
+      "record": "record:merge",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Liu 等",
+      "role": "结构",
+      "evidence": "swin:3",
+      "status": "待复核"
+    },
+    "rope": {
+      "id": "claim:rope",
+      "record": "record:rope",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Su 等",
+      "role": "方法",
+      "evidence": "rope:1",
+      "status": "待复核"
+    },
+    "alibi": {
+      "id": "claim:alibi",
+      "record": "record:alibi",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Press 等",
+      "role": "方法",
+      "evidence": "alibi:6",
+      "status": "待复核"
+    },
+    "lora": {
+      "id": "claim:lora",
+      "record": "record:lora",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Hu 等",
+      "role": "方法",
+      "evidence": "lora:3",
+      "status": "待复核"
+    },
+    "palm": {
+      "id": "claim:palm",
+      "record": "record:palm",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Chowdhery 等",
+      "role": "组合",
+      "evidence": "palm:5",
+      "status": "待复核"
+    },
+    "parallel": {
+      "id": "claim:parallel",
+      "record": "record:parallel",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Chowdhery 等",
+      "role": "应用",
+      "evidence": "palm:5",
+      "status": "待复核"
+    },
+    "flash": {
+      "id": "claim:flash",
+      "record": "record:flash",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Dao 等",
+      "role": "算法",
+      "evidence": "flash:4",
+      "status": "待复核"
+    },
+    "recompute": {
+      "id": "claim:recompute",
+      "record": "record:recompute",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Dao 等",
+      "role": "实现",
+      "evidence": "flash:5",
+      "status": "待复核"
+    },
+    "bflash": {
+      "id": "claim:bflash",
+      "record": "record:bflash",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Dao 等",
+      "role": "变体",
+      "evidence": "flash:2",
+      "status": "待复核"
+    },
+    "squeeze": {
+      "id": "claim:squeeze",
+      "record": "record:squeeze",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Kim 等",
+      "role": "明确移除",
+      "evidence": "squeeze:6",
+      "status": "待复核"
+    },
+    "unet": {
+      "id": "claim:unet",
+      "record": "record:unet",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Kim 等",
+      "role": "应用",
+      "evidence": "squeeze:3",
+      "status": "待复核"
+    },
+    "llama": {
+      "id": "claim:llama",
+      "record": "record:llama",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Touvron 等",
+      "role": "组合",
+      "evidence": "llama:3",
+      "status": "待复核"
+    },
+    "gqa": {
+      "id": "claim:gqa",
+      "record": "record:gqa",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Ainslie 等",
+      "role": "方法",
+      "evidence": "gqa:2",
+      "status": "待复核"
+    },
+    "convert": {
+      "id": "claim:convert",
+      "record": "record:convert",
+      "claimant": "OKAP 示例编录",
+      "contributor": "Ainslie 等",
+      "role": "方法",
+      "evidence": "gqa:2",
+      "status": "待复核"
+    }
+  },
+  "edges": [
+    {
+      "id": "dot-align",
+      "source": "dot",
+      "target": "align",
+      "kind": "比较",
+      "evidence": "luong:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "local-align",
+      "source": "local",
+      "target": "align",
+      "kind": "变体",
+      "evidence": "luong:4",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "topk-moe",
+      "source": "topk",
+      "target": "moe",
+      "kind": "属于",
+      "evidence": "moe:4",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "transformer-encoder",
+      "source": "transformer",
+      "target": "encoder",
+      "kind": "包含",
+      "evidence": "tr:1",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "transformer-decoder",
+      "source": "transformer",
+      "target": "decoder",
+      "kind": "包含",
+      "evidence": "tr:1",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "transformer-sin",
+      "source": "transformer",
+      "target": "sin",
+      "kind": "包含",
+      "evidence": "tr:1",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "encoder-mha",
+      "source": "encoder",
+      "target": "mha",
+      "kind": "采用",
+      "evidence": "tr:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "encoder-self",
+      "source": "encoder",
+      "target": "self",
+      "kind": "采用",
+      "evidence": "tr:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "encoder-ffn",
+      "source": "encoder",
+      "target": "ffn",
+      "kind": "采用",
+      "evidence": "tr:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "encoder-post",
+      "source": "encoder",
+      "target": "post",
+      "kind": "采用",
+      "evidence": "tr:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "decoder-causal",
+      "source": "decoder",
+      "target": "causal",
+      "kind": "采用",
+      "evidence": "tr:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "decoder-cross",
+      "source": "decoder",
+      "target": "cross",
+      "kind": "采用",
+      "evidence": "tr:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "decoder-ffn",
+      "source": "decoder",
+      "target": "ffn",
+      "kind": "采用",
+      "evidence": "tr:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "scaled-dot",
+      "source": "scaled",
+      "target": "dot",
+      "kind": "变体",
+      "evidence": "tr:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "mha-scaled",
+      "source": "mha",
+      "target": "scaled",
+      "kind": "采用",
+      "evidence": "tr:4",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "self-mha",
+      "source": "self",
+      "target": "mha",
+      "kind": "相关",
+      "evidence": "tr:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "cross-align",
+      "source": "cross",
+      "target": "align",
+      "kind": "相关",
+      "evidence": "tr:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "cross-mha",
+      "source": "cross",
+      "target": "mha",
+      "kind": "采用",
+      "evidence": "tr:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "causal-self",
+      "source": "causal",
+      "target": "self",
+      "kind": "变体",
+      "evidence": "tr:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "post-ln",
+      "source": "post",
+      "target": "ln",
+      "kind": "采用",
+      "evidence": "tr:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "post-res",
+      "source": "post",
+      "target": "res",
+      "kind": "采用",
+      "evidence": "tr:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "rel-self",
+      "source": "rel",
+      "target": "self",
+      "kind": "扩展",
+      "evidence": "rel:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "rel-sin",
+      "source": "rel",
+      "target": "sin",
+      "kind": "比较",
+      "evidence": "rel:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "bert-encoder",
+      "source": "bert",
+      "target": "encoder",
+      "kind": "采用",
+      "evidence": "bert:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "mlm-bert",
+      "source": "mlm",
+      "target": "bert",
+      "kind": "属于",
+      "evidence": "bert:4",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "mlm-causal",
+      "source": "mlm",
+      "target": "causal",
+      "kind": "比较",
+      "evidence": "bert:4",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "nsp-bert",
+      "source": "nsp",
+      "target": "bert",
+      "kind": "属于",
+      "evidence": "bert:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "rec-self",
+      "source": "rec",
+      "target": "self",
+      "kind": "扩展",
+      "evidence": "xl:4",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "rec-xlpos",
+      "source": "rec",
+      "target": "xlpos",
+      "kind": "采用",
+      "evidence": "xl:4",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "xlpos-rel",
+      "source": "xlpos",
+      "target": "rel",
+      "kind": "相关",
+      "evidence": "xl:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "sparse-self",
+      "source": "sparse",
+      "target": "self",
+      "kind": "变体",
+      "evidence": "sparse:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "stride-sparse",
+      "source": "stride",
+      "target": "sparse",
+      "kind": "变体",
+      "evidence": "sparse:4",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "mac-encoder",
+      "source": "mac",
+      "target": "encoder",
+      "kind": "变体",
+      "evidence": "mac:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "mac-ffn",
+      "source": "mac",
+      "target": "ffn",
+      "kind": "采用",
+      "evidence": "mac:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "rms-ln",
+      "source": "rms",
+      "target": "ln",
+      "kind": "变体",
+      "evidence": "rms:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "prms-rms",
+      "source": "prms",
+      "target": "rms",
+      "kind": "变体",
+      "evidence": "rms:1",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "mqa-mha",
+      "source": "mqa",
+      "target": "mha",
+      "kind": "变体",
+      "evidence": "mqa:1",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "pre-post",
+      "source": "pre",
+      "target": "post",
+      "kind": "比较",
+      "evidence": "prenorm:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "pre-ln",
+      "source": "pre",
+      "target": "ln",
+      "kind": "采用",
+      "evidence": "prenorm:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "warmup-pre",
+      "source": "warmup",
+      "target": "pre",
+      "kind": "分析",
+      "evidence": "prenorm:1",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "warmup-post",
+      "source": "warmup",
+      "target": "post",
+      "kind": "比较",
+      "evidence": "prenorm:1",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "swiglu-glu",
+      "source": "swiglu",
+      "target": "glu",
+      "kind": "变体",
+      "evidence": "swiglu:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "swiglu-silu",
+      "source": "swiglu",
+      "target": "silu",
+      "kind": "相关",
+      "evidence": "swiglu:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "swiglu-ffn",
+      "source": "swiglu",
+      "target": "ffn",
+      "kind": "变体",
+      "evidence": "swiglu:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "geglu-glu",
+      "source": "geglu",
+      "target": "glu",
+      "kind": "变体",
+      "evidence": "swiglu:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "geglu-gelu",
+      "source": "geglu",
+      "target": "gelu",
+      "kind": "采用",
+      "evidence": "swiglu:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "geglu-ffn",
+      "source": "geglu",
+      "target": "ffn",
+      "kind": "变体",
+      "evidence": "swiglu:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "glutest-geglu",
+      "source": "glutest",
+      "target": "geglu",
+      "kind": "检验",
+      "evidence": "swiglu:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录",
+      "type": "Tests"
+    },
+    {
+      "id": "glutest-swiglu",
+      "source": "glutest",
+      "target": "swiglu",
+      "kind": "检验",
+      "evidence": "swiglu:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录",
+      "type": "Tests"
+    },
+    {
+      "id": "window-sparse",
+      "source": "window",
+      "target": "sparse",
+      "kind": "变体",
+      "evidence": "long:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "window-local",
+      "source": "window",
+      "target": "local",
+      "kind": "相关",
+      "evidence": "long:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "dilation-window",
+      "source": "dilation",
+      "target": "window",
+      "kind": "变体",
+      "evidence": "long:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "global-window",
+      "source": "global",
+      "target": "window",
+      "kind": "组合",
+      "evidence": "long:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "conf-mac",
+      "source": "conf",
+      "target": "mac",
+      "kind": "借鉴",
+      "evidence": "conf:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "conf-mha",
+      "source": "conf",
+      "target": "mha",
+      "kind": "采用",
+      "evidence": "conf:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "conftest-conf",
+      "source": "conftest",
+      "target": "conf",
+      "kind": "检验",
+      "evidence": "conf:4",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录",
+      "type": "Tests"
+    },
+    {
+      "id": "vit-encoder",
+      "source": "vit",
+      "target": "encoder",
+      "kind": "采用",
+      "evidence": "vit:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "cls-vit",
+      "source": "cls",
+      "target": "vit",
+      "kind": "属于",
+      "evidence": "vit:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "cls-bert",
+      "source": "cls",
+      "target": "bert",
+      "kind": "相关",
+      "evidence": "vit:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "switch-moe",
+      "source": "switch",
+      "target": "moe",
+      "kind": "变体",
+      "evidence": "switch:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "switch-topk",
+      "source": "switch",
+      "target": "topk",
+      "kind": "比较",
+      "evidence": "switch:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "swin-vit",
+      "source": "swin",
+      "target": "vit",
+      "kind": "相关",
+      "evidence": "swin:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "swin-window",
+      "source": "swin",
+      "target": "window",
+      "kind": "比较",
+      "evidence": "swin:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "merge-swin",
+      "source": "merge",
+      "target": "swin",
+      "kind": "属于",
+      "evidence": "swin:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "rope-rel",
+      "source": "rope",
+      "target": "rel",
+      "kind": "相关",
+      "evidence": "rope:1",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "rope-sin",
+      "source": "rope",
+      "target": "sin",
+      "kind": "比较",
+      "evidence": "rope:1",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "alibi-sin",
+      "source": "alibi",
+      "target": "sin",
+      "kind": "比较",
+      "evidence": "alibi:6",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "alibi-rel",
+      "source": "alibi",
+      "target": "rel",
+      "kind": "相关",
+      "evidence": "alibi:6",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "lora-transformer",
+      "source": "lora",
+      "target": "transformer",
+      "kind": "应用",
+      "evidence": "lora:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "palm-mqa",
+      "source": "palm",
+      "target": "mqa",
+      "kind": "采用",
+      "evidence": "palm:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "palm-rope",
+      "source": "palm",
+      "target": "rope",
+      "kind": "采用",
+      "evidence": "palm:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "palm-swiglu",
+      "source": "palm",
+      "target": "swiglu",
+      "kind": "采用",
+      "evidence": "palm:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "palm-parallel",
+      "source": "palm",
+      "target": "parallel",
+      "kind": "采用",
+      "evidence": "palm:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "parallel-ffn",
+      "source": "parallel",
+      "target": "ffn",
+      "kind": "相关",
+      "evidence": "palm:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "parallel-encoder",
+      "source": "parallel",
+      "target": "encoder",
+      "kind": "比较",
+      "evidence": "palm:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "flash-scaled",
+      "source": "flash",
+      "target": "scaled",
+      "kind": "实现",
+      "evidence": "flash:4",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "recompute-flash",
+      "source": "recompute",
+      "target": "flash",
+      "kind": "属于",
+      "evidence": "flash:5",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "bflash-flash",
+      "source": "bflash",
+      "target": "flash",
+      "kind": "变体",
+      "evidence": "flash:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "bflash-sparse",
+      "source": "bflash",
+      "target": "sparse",
+      "kind": "相关",
+      "evidence": "flash:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "squeeze-conf",
+      "source": "squeeze",
+      "target": "conf",
+      "kind": "重排",
+      "evidence": "squeeze:6",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "squeeze-mac",
+      "source": "squeeze",
+      "target": "mac",
+      "kind": "移除",
+      "evidence": "squeeze:6",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "unet-squeeze",
+      "source": "unet",
+      "target": "squeeze",
+      "kind": "属于",
+      "evidence": "squeeze:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "llama-pre",
+      "source": "llama",
+      "target": "pre",
+      "kind": "采用",
+      "evidence": "llama:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "llama-rms",
+      "source": "llama",
+      "target": "rms",
+      "kind": "采用",
+      "evidence": "llama:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "llama-swiglu",
+      "source": "llama",
+      "target": "swiglu",
+      "kind": "采用",
+      "evidence": "llama:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "llama-rope",
+      "source": "llama",
+      "target": "rope",
+      "kind": "采用",
+      "evidence": "llama:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "llama-decoder",
+      "source": "llama",
+      "target": "decoder",
+      "kind": "相关",
+      "evidence": "llama:3",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "gqa-mqa",
+      "source": "gqa",
+      "target": "mqa",
+      "kind": "推广",
+      "evidence": "gqa:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "gqa-mha",
+      "source": "gqa",
+      "target": "mha",
+      "kind": "变体",
+      "evidence": "gqa:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    },
+    {
+      "id": "convert-gqa",
+      "source": "convert",
+      "target": "gqa",
+      "kind": "应用",
+      "evidence": "gqa:2",
+      "status": "编录推定",
+      "claimant": "OKAP 示例编录"
+    }
+  ],
+  "namespace": "e53da1d8-b373-493a-9479-4cdc801b572a"
+}

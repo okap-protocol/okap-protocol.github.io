@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Knowledge Attribution Protocol · OKAP</title><link rel="stylesheet" href="./site.css"></head>
+<body id="top"><header><nav><a class="logo" href="./">OKAP</a>
+<a href="./whitepaper.html">White paper</a><a href="./case.html">Case study</a><a href="./foundations.html">Graph ↗</a><a class="language" hreflang="zh-CN" lang="zh-CN" href="../whitepaper.html">中文</a></nav></header>
+<main><div class="reading"><aside><strong>Contents</strong><a href="#s1">1. Introduction</a><a href="#s2">2. Fundamental Principles</a><a href="#s3">3. Core Data Model</a><a href="#s4">4. Formal Representation</a><a href="#s5">5. Knowledge Genealogy</a><a href="#s6">6. Contribution Extraction</a><a href="#s7">7. Knowledge Attribution Engine</a><a href="#s8">8. Attribution and Historical Disputes</a><a href="#s9">9. Maintaining the Knowledge Genealogy</a><a href="#s10">10. Registration and Certification</a><a href="#s11">11. Adjudication</a><a href="#s12">12. Public Attribution Obligation</a><a href="#s13">13. Interoperability</a><a href="#s14">14. Extensibility &amp; Governance</a><a href="#s15">15. Reference Architecture</a><a href="#s16">16. Implementation Roadmap</a><a href="#s17">17. Open Issues</a><a href="#s18">18. Final Statement</a><hr><a href="./whitepaper.pdf">PDF ↗</a><a href="./whitepaper.docx" download>Word ↓</a><a href="./whitepaper.md" download>Markdown ↓</a></aside><article><h1>OKAP White Paper V0.6</h1>
+<h2>Open Knowledge Attribution Protocol</h2>
+<p><strong>Jingyang Liu</strong> · <a href="mailto:academicjyliu@gmail.com">academicjyliu@gmail.com</a></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Protocol</td>
+<td>Open Knowledge Attribution Protocol</td>
+</tr>
+<tr>
+<td>Abbreviation</td>
+<td>OKAP</td>
+</tr>
+<tr>
+<td>Version</td>
+<td>0.6.0</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Working Draft</td>
+</tr>
+<tr>
+<td>Type</td>
+<td>An open, non-exclusive, extensible protocol for attributing contributions to knowledge</td>
+</tr>
+<tr>
+<td>Scope</td>
+<td>Academic research, technological innovation, engineering design, software, scientific data, and related fields</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h1 id="s1">1. Introduction</h1>
+<h2 id="s1.1">1.1 Background</h2>
+<p>Generative AI has substantially reduced the cost of producing, combining, and disseminating knowledge. AI systems can reorganize existing knowledge, draw inferences, and express the results in papers, research reports, technical designs, algorithms, and other works.</p>
+<p>As people and systems restate and circulate ideas, references to the original sources can disappear. To identify what was already known, who contributed each part, and what the current authors added, a reader may have to consult an extensive historical record.</p>
+<p>Earlier results may then be presented again as original work. When contributors repeatedly go unacknowledged, they have less incentive to continue their research and make it public.</p>
+<p>Even when a researcher has traced the sources of a result, others often have little means of reusing that work.</p>
+<h2 id="s1.2">1.2 Objective</h2>
+<p>OKAP aims to reduce the cost of tracing sources and attributing contributions by building an open, machine-readable graph of contributions to human knowledge that can evolve over time.</p>
+<p>For any given work, a reader should be able to query the graph to answer five questions.</p>
+<ol>
+<li>What prior knowledge does the work incorporate?</li>
+<li>Who proposed, proved, validated, or implemented each part?</li>
+<li>What does this work add?</li>
+<li>Which primary sources support each attribution?</li>
+<li>Which relationships remain uncertain or disputed?</li>
+</ol>
+<h2 id="s1.3">1.3 Scope</h2>
+<p>OKAP specifies how to represent, register, query, and exchange knowledge objects, contribution records, attribution claims, and attribution relationships.</p>
+<p>The allocation of credit falls outside OKAP. Other networks or protocols may provide that function.</p>
+<hr />
+<h1 id="s2">2. Fundamental Principles</h1>
+<h2 id="s2.1">2.1 Open Knowledge</h2>
+<p>In principle, anyone should be free to study, use, share, combine, and build on knowledge. Registering a contribution does not in itself confer exclusive control over the underlying knowledge.</p>
+<h2 id="s2.2">2.2 Contribution Declaration</h2>
+<p>Registrants declare their own contributions, choose what to register and at what level of detail, and take responsibility for their declarations. Registration imposes no uniform minimum level of detail or degree of novelty.</p>
+<h2 id="s2.3">2.3 Contribution-Level Attribution</h2>
+<p>The unit of attribution is a specific contribution. A single work may contain several distinct contributions by different individuals or organizations.</p>
+<h2 id="s2.4">2.4 Automated Attribution</h2>
+<p>AI systems may extract knowledge objects, search for precedents, compare registered contributions and suggest attributions and relationships based on the evidence. The same attribution rules apply to manual and AI-assisted registration.</p>
+<h2 id="s2.5">2.5 Non-exclusive Attribution</h2>
+<p>Attribution confers no ownership of knowledge. Identifying the original contributor leaves others free to use, validate, extend, and reimplement the knowledge in question.</p>
+<h2 id="s2.6">2.6 Public Attribution</h2>
+<p>Private study, internal research, and internal development carry no mandatory reporting obligations under OKAP. Individuals and organizations that adopt OKAP should meet the applicable attribution obligations when they formally publish a work or apply for exclusive intellectual property rights.</p>
+<h2 id="s2.7">2.7 Open-World Assumption</h2>
+<p>Knowledge may exist even if the registry has no record of it. Uncertainty about one object or relationship does not prevent registration or attribution of others that have been identified.</p>
+<h2 id="s2.8">2.8 Multi-party Attribution</h2>
+<p>A knowledge object may have several independent contributors and discovery events. Different parties may have historical priority in different respects. A complex object need not have a single designated originator.</p>
+<h2 id="s2.9">2.9 Progressive Evolution</h2>
+<p>A knowledge genealogy may begin as a coarse, incomplete account. Participants can add detail, fill gaps, and correct errors over time.</p>
+<h2 id="s2.10">2.10 Extensibility</h2>
+<p>A modular architecture allows the protocol to accommodate new types of knowledge, contributions, and relationships, as well as new domain specifications and validation mechanisms.</p>
+<hr />
+<h1 id="s3">3. Core Data Model</h1>
+<p>OKAP defines three core entities and a relationship layer.</p>
+<h2 id="s3.1">3.1 Knowledge Object</h2>
+<p>A knowledge object describes an idea, result, or other unit of knowledge. Its description alone does not determine who contributed it.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Type identifier</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concept</td>
+<td>A new concept or abstract object</td>
+</tr>
+<tr>
+<td>Definition</td>
+<td>A precise definition of a concept</td>
+</tr>
+<tr>
+<td>Proposition</td>
+<td>A statement that can be true or false</td>
+</tr>
+<tr>
+<td>Theorem</td>
+<td>A mathematical result with a proof</td>
+</tr>
+<tr>
+<td>Principle</td>
+<td>A general regularity or law</td>
+</tr>
+<tr>
+<td>Hypothesis</td>
+<td>A scientific hypothesis awaiting testing</td>
+</tr>
+<tr>
+<td>Model</td>
+<td>A theoretical or computational model</td>
+</tr>
+<tr>
+<td>Method</td>
+<td>A research or engineering method</td>
+</tr>
+<tr>
+<td>Algorithm</td>
+<td>An executable computational procedure</td>
+</tr>
+<tr>
+<td>Finding</td>
+<td>An experimental or observational finding</td>
+</tr>
+<tr>
+<td>Dataset</td>
+<td>A data resource of independent value</td>
+</tr>
+<tr>
+<td>Implementation</td>
+<td>An engineering implementation of independent value</td>
+</tr>
+</tbody>
+</table></div>
+<p>An object may have multiple type labels. The set of types is extensible.</p>
+<h2 id="s3.2">3.2 Contribution Record</h2>
+<p>A contribution record describes a specific piece of work on a knowledge object. Several records may refer to the same object.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Types of contribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Knowledge Creation</td>
+<td>Proposing, discovering, defining, constructing, proving, deriving, generalizing, specializing, extending, improving, optimizing, or combining</td>
+</tr>
+<tr>
+<td>Knowledge Validation</td>
+<td>Validation, independent reproduction, formal verification, measurement, cross-validation, falsification, testing the limits of applicability, or robustness testing</td>
+</tr>
+<tr>
+<td>Knowledge Application</td>
+<td>Implementation, application, systems integration, technology transfer, benchmarking, or engineering for practical use</td>
+</tr>
+</tbody>
+</table></div>
+<p>Validation and application may each be registered independently.</p>
+<p>Suppose A states a proposition P, B supplies proof M1, C supplies a different proof M2, and D formally verifies M2. Each of these four contributions may have its own record.</p>
+<h2 id="s3.3">3.3 Attribution Claim</h2>
+<p>An attribution claim identifies who made a contribution. The claimant and the contributor may be different parties.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claim ID</td>
+<td>Identifier of the attribution claim</td>
+</tr>
+<tr>
+<td>Claimant</td>
+<td>Individual or organization making the claim</td>
+</tr>
+<tr>
+<td>Contributor</td>
+<td>Party to whom the claim attributes the contribution. Mark an unidentified historical contributor as unknown</td>
+</tr>
+<tr>
+<td>Contribution ID</td>
+<td>Reference to the corresponding contribution record</td>
+</tr>
+<tr>
+<td>Claimed Role</td>
+<td>Role attributed to the contributor</td>
+</tr>
+<tr>
+<td>Supporting Evidence</td>
+<td>Source materials and specific locations within them</td>
+</tr>
+<tr>
+<td>Priority Evidence</td>
+<td>Dates, records, and materials supporting a claim of priority, where applicable</td>
+</tr>
+<tr>
+<td>Attribution Status</td>
+<td>State of review or dispute for this claim</td>
+</tr>
+</tbody>
+</table></div>
+<p>A contribution record may have several associated attribution claims.</p>
+<h2 id="s3.4">3.4 Attribution Relationship</h2>
+<p>Relationships connect knowledge objects and contribution records within or across these categories. Evidence about attribution may refer directly to the attribution claim in question. Each relationship runs from source to target. Record both endpoints, the type and the known evidence. Cite specific versions as described in Section 13.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Relationship</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Uses</td>
+<td>Uses the target</td>
+</tr>
+<tr>
+<td>Derived From</td>
+<td>Follows from a derivation based on the target</td>
+</tr>
+<tr>
+<td>Extends</td>
+<td>Extends the target</td>
+</tr>
+<tr>
+<td>Generalizes</td>
+<td>Gives a more general form of the target</td>
+</tr>
+<tr>
+<td>Specializes</td>
+<td>Gives a special case of the target</td>
+</tr>
+<tr>
+<td>Combines</td>
+<td>Incorporates the target in a combination</td>
+</tr>
+<tr>
+<td>Tests</td>
+<td>Examines a method, configuration or proposition</td>
+</tr>
+<tr>
+<td>Supports</td>
+<td>Provides evidence for the stated claim under specified conditions</td>
+</tr>
+<tr>
+<td>Contradicts</td>
+<td>Reports an observation inconsistent with a prediction of the claim under the stated conditions</td>
+</tr>
+<tr>
+<td>Refutes</td>
+<td>Provides grounds sufficient to disprove a specific proposition</td>
+</tr>
+<tr>
+<td>Reproduces</td>
+<td>Independently reproduces the target result under stated criteria</td>
+</tr>
+<tr>
+<td>Implements</td>
+<td>Implements the target</td>
+</tr>
+<tr>
+<td>Applied To</td>
+<td>Is applied to the target</td>
+</tr>
+<tr>
+<td>Independently Rediscovered</td>
+<td>Records an independent rediscovery of the target</td>
+</tr>
+<tr>
+<td>Equivalent To</td>
+<td>Is equivalent to the target under stated conditions</td>
+</tr>
+<tr>
+<td>Refines</td>
+<td>Gives a more precise account of the target</td>
+</tr>
+<tr>
+<td>Decomposes Into</td>
+<td>Has the target as a constituent part</td>
+</tr>
+<tr>
+<td>Overlaps With</td>
+<td>Shares some content with the target</td>
+</tr>
+<tr>
+<td>Consolidates</td>
+<td>Brings the target into a unified account</td>
+</tr>
+</tbody>
+</table></div>
+<p>Similarity, intellectual lineage, and evidence of actual reliance on a source must be distinguished.</p>
+<h2 id="s3.5">3.5 Experiments and Conclusions</h2>
+<p>Use Tests to link an experiment to each item examined. Record the method, conditions, controls, metrics and observations. Negative results, lack of improvement and unsuccessful replication attempts are all eligible for registration. Tests carries no implication about the outcome.</p>
+<p>An interpretation of the results should identify the particular proposition, conditions and evidence. A failed replication alone does not establish that the proposition is false. A record may contain only the test and its observations.</p>
+<p>For example, model B runs faster than model A on the same test set but has lower accuracy. Link the experiment to both models. Assess time and accuracy separately. Neither observation establishes an overall ranking.</p>
+<p>Preserve the original wording when importing a legacy Validates relationship. Where the material documents only a test, a separate Tests link may be added. Do not infer support for a claim from the legacy label alone.</p>
+<hr />
+<h1 id="s4">4. Formal Representation</h1>
+<p>Knowledge objects should support multiple machine-readable representations.</p>
+<h2 id="s4.1">4.1 Forms of Representation</h2>
+<ul>
+<li><strong>Natural Language</strong> covers descriptions in ordinary language.</li>
+<li><strong>Mathematical</strong> covers mathematical expressions and formal proofs.</li>
+<li><strong>Computational</strong> covers algorithms, pseudocode, and source code.</li>
+<li><strong>Structured Data</strong> covers data organized according to a defined structure.</li>
+<li><strong>Empirical Record</strong> covers experiments and observations.</li>
+</ul>
+<h2 id="s4.2">4.2 Levels of Representation</h2>
+<p><strong>Level 1 — Fully Formalized</strong></p>
+<p>A machine can check the representation by evaluating a mathematical proof, executing code, or performing formal verification.</p>
+<p><strong>Level 2 — Structured</strong></p>
+<p>The representation uses standard fields, variables, conditions, and structured natural language.</p>
+<p><strong>Level 3 — Semantic</strong></p>
+<p>A natural language description allows AI systems to interpret and compare meanings.</p>
+<p>Knowledge remains eligible for registration even when full formalization is currently impractical.</p>
+<h2 id="s4.3">4.3 Multiple Representations of One Object</h2>
+<p>A knowledge object may have several names, notations, and representations. Each representation may point to its original source.</p>
+<p>When different representations are confirmed to refer to the same object, retain the source, date, and associated contribution records of each.</p>
+<h2 id="s4.4">4.4 Conditions of Applicability</h2>
+<p>A representation should preserve assumptions, parameters, scope, and limitations that affect its meaning.</p>
+<p>For example, if algorithms A and B produce identical outputs for a given class of inputs, their functional equivalence may be recorded for that class. Their computational steps, complexity, and implementations require separate comparisons.</p>
+<h2 id="s4.5">4.5 Locating Evidence</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Examples of source locators</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paper or report</td>
+<td>Document identifier, version, section, equation number, or table number</td>
+</tr>
+<tr>
+<td>Software</td>
+<td>Repository, commit, file, and function</td>
+</tr>
+<tr>
+<td>Dataset</td>
+<td>Dataset identifier, version, subset, or record number</td>
+</tr>
+<tr>
+<td>Experiment</td>
+<td>Experiment identifier, run conditions, and measurement record</td>
+</tr>
+<tr>
+<td>Historical document</td>
+<td>Holding institution, archival reference, volume and page, or location of a facsimile</td>
+</tr>
+</tbody>
+</table></div>
+<p>If only the work can be identified, a reference to the work as a whole is sufficient for initial registration. A precise location may be added later.</p>
+<hr />
+<h1 id="s5">5. Knowledge Genealogy</h1>
+<h2 id="s5.1">5.1 Definition</h2>
+<p>Knowledge objects, contribution records, attribution claims, and attribution relationships together form the Knowledge Contribution Graph, also called the knowledge genealogy.</p>
+<h2 id="s5.2">5.2 Completeness</h2>
+<p>OKAP permits incomplete genealogies. Sources may be missing, contributors unknown, and relationships unresolved. Several accounts of the same history may coexist.</p>
+<p>A work may be cited before it has been registered. Third parties may add historical contributions without the participation of the original contributors.</p>
+<h2 id="s5.3">5.3 Granularity</h2>
+<p>The following levels illustrate possible units of description.</p>
+<ul>
+<li>G0 — Field</li>
+<li>G1 — Topic</li>
+<li>G2 — Family of related knowledge objects</li>
+<li>G3 — Individual knowledge object</li>
+<li>G4 — Specific contribution in fine detail</li>
+</ul>
+<p>Each discipline may use a hierarchy suited to its subject matter.</p>
+<h2 id="s5.4">5.4 Resolution Status</h2>
+<p>Resolution status is independent of granularity.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identified</td>
+<td>The knowledge object has been clearly identified</td>
+</tr>
+<tr>
+<td>Partially Resolved</td>
+<td>Some content or relationships have been established</td>
+</tr>
+<tr>
+<td>Unresolved</td>
+<td>The object cannot yet be identified with confidence</td>
+</tr>
+<tr>
+<td>Contested</td>
+<td>Interpretations differ or attribution is disputed</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s5.5">5.5 Progressive Refinement</h2>
+<p>When dividing a broad object into finer units, a registry should follow these principles.</p>
+<ol>
+<li>Retain the original object.</li>
+<li>Establish parent–child relationships.</li>
+<li>Preserve the history of refinements.</li>
+<li>Prevent automatic inheritance of unconfirmed attributions.</li>
+<li>Allow further decomposition, merging, and correction.</li>
+</ol>
+<h2 id="s5.6">5.6 Non-destructive Evolution</h2>
+<p>The knowledge genealogy is versioned. Refinements, mergers, corrections, and withdrawals should preserve the original identifiers, versions, changes, and dates. Historical records must never be overwritten without a trace.</p>
+<hr />
+<h1 id="s6">6. Contribution Extraction</h1>
+<h2 id="s6.1">6.1 Objective</h2>
+<p>Identify distinct contributions in papers, research reports, patent materials, algorithm specifications, source code, experimental records, and other sources.</p>
+<p>Extraction should distinguish prior knowledge, additions claimed by the authors, validation work, and applications. Flag uncertain items separately.</p>
+<h2 id="s6.2">6.2 Methods</h2>
+<p>Contributions may be extracted manually, with AI assistance, or through automated batch processing.</p>
+<p>Indicate whether an item comes from an explicit statement by the original author, a third party’s reconstruction from historical sources, or an AI inference.</p>
+<h2 id="s6.3">6.3 Output</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Knowledge Objects</td>
+<td>Objects involved in the work</td>
+</tr>
+<tr>
+<td>Contribution Records</td>
+<td>Specific contributions extracted</td>
+</tr>
+<tr>
+<td>Prior Work</td>
+<td>Known sources and candidate precedents</td>
+</tr>
+<tr>
+<td>Attribution Relationships</td>
+<td>Established relationships and those awaiting review</td>
+</tr>
+<tr>
+<td>Supporting Evidence</td>
+<td>Primary materials and locations within them</td>
+</tr>
+<tr>
+<td>Uncertainty</td>
+<td>Unresolved objects or relationships and reasons for uncertainty</td>
+</tr>
+</tbody>
+</table></div>
+<p>If the evidence does not establish individual roles, the record may retain the author list and team information for the work.</p>
+<h2 id="s6.4">6.4 Example</h2>
+<p>Paper B uses method M from paper A. The authors of B modify one step of M and conduct a controlled experiment on dataset D.</p>
+<p>The following items can be extracted separately from paper B.</p>
+<ol>
+<li>Method M and its source, paper A.</li>
+<li>The specific modification to M.</li>
+<li>Dataset D and its source.</li>
+<li>The conditions and results of the controlled experiment.</li>
+</ol>
+<p>The authors of B may declare the methodological improvement and the experimental work separately.</p>
+<hr />
+<h1 id="s7">7. Knowledge Attribution Engine</h1>
+<h2 id="s7.1">7.1 Objective</h2>
+<p>Compare each registered contribution with the selected precedents using the original declarations, cited versions and supporting materials. A node’s position, size and visibility have no bearing on attribution.</p>
+<p>A contribution difference describes a change relative to a specified precedent. Compare methods, conditions, proofs, implementations, experiments and data separately. An independent experiment can be a new contribution even when the method is unchanged.</p>
+<h2 id="s7.2">7.2 Automated Procedure</h2>
+<ol>
+<li>Extract knowledge objects and claims of contribution.</li>
+<li>Search the existing knowledge genealogy and external literature.</li>
+<li>Compare the current work with prior knowledge.</li>
+<li>Distinguish prior contributions, new contributions, validation, and application.</li>
+<li>Record attributions, sources, and unresolved questions.</li>
+<li>Generate an Attribution Report.</li>
+</ol>
+<h2 id="s7.3">7.3 Match Types</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exact Match</td>
+<td>The content is identical</td>
+</tr>
+<tr>
+<td>Semantic Equivalence</td>
+<td>The meanings are equivalent under stated conditions</td>
+</tr>
+<tr>
+<td>Logical Entailment</td>
+<td>One statement follows from another</td>
+</tr>
+<tr>
+<td>Partial Overlap</td>
+<td>Part of the content is shared</td>
+</tr>
+</tbody>
+</table></div>
+<p>Determining actual sources and independent discovery requires a separate assessment of the evidence.</p>
+<h2 id="s7.4">7.4 Attribution Report</h2>
+<p>For each contribution, the report lists four items.</p>
+<ul>
+<li><strong>Attribution</strong> identifies prior contributions and their contributors.</li>
+<li><strong>Increment</strong> describes the reference work, the current work, and the specific difference.</li>
+<li><strong>Evidence</strong> specifies materials, versions, locations, and the scope of the search.</li>
+<li><strong>Uncertainty</strong> records open questions and conflicting evidence.</li>
+</ul>
+<h2 id="s7.5">7.5 Automated Assessment Status</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attributed</td>
+<td>A prior contribution and its source have been identified</td>
+</tr>
+<tr>
+<td>Increment Identified</td>
+<td>An addition has been identified relative to the listed precedents</td>
+</tr>
+<tr>
+<td>No Increment Detected</td>
+<td>This comparison found no addition</td>
+</tr>
+<tr>
+<td>Uncertain</td>
+<td>The available evidence is insufficient for a determination</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s7.6">7.6 Basis for Assessment</h2>
+<p>AI systems should state their reasons and cite supporting evidence. A similarity score alone cannot establish actual reliance on a source.</p>
+<p>Failure to find a precedent within the scope of a search cannot establish that a work was the first of its kind.</p>
+<hr />
+<h1 id="s8">8. Attribution and Historical Disputes</h1>
+<h2 id="s8.1">8.1 Multi-party Attribution</h2>
+<p>A knowledge object may have several independent contributors and several types of contribution records. There is no requirement to designate a sole originator.</p>
+<h2 id="s8.2">8.2 Historical Dates</h2>
+<p>An attribution claim may record several events in the history of a contribution.</p>
+<ul>
+<li><strong>Discovery Time</strong> — when the discovery was made.</li>
+<li><strong>Documentation Time</strong> — when it was recorded in a document.</li>
+<li><strong>Communication Time</strong> — when it was communicated to others.</li>
+<li><strong>Publication Time</strong> — when it was made public.</li>
+<li><strong>Registration Time</strong> — when it was registered under the protocol.</li>
+</ul>
+<p>Each entry may give a precise date, a time range, or an unknown value, together with supporting evidence.</p>
+<h2 id="s8.3">8.3 Distinct Questions of Attribution</h2>
+<p>Three questions must be kept separate.</p>
+<ul>
+<li><strong>Knowledge Priority</strong> — who has priority for a result?</li>
+<li><strong>Contribution Attribution</strong> — who did the specific work?</li>
+<li><strong>Knowledge Influence</strong> — how did one contribution influence another?</li>
+</ul>
+<p>The registration date establishes only when the entry was made. It cannot stand in for the date of discovery or publication.</p>
+<h2 id="s8.4">8.4 Independent Discovery</h2>
+<p>Suppose B independently rediscovers a proposition that A had already proposed.</p>
+<ul>
+<li>Retain A’s existing contribution and priority records.</li>
+<li>B may record the independent rediscovery.</li>
+<li>If B develops a new proof, record the proof separately.</li>
+<li>If B formally verifies the result, record the verification separately.</li>
+</ul>
+<p>Independent rediscovery neither automatically establishes priority for the original result nor rules out other new contributions.</p>
+<h2 id="s8.5">8.5 Dispute Status</h2>
+<ul>
+<li><strong>Established</strong> — sufficient evidence supports the claim.</li>
+<li><strong>Supported</strong> — substantial evidence favors the claim.</li>
+<li><strong>Contested</strong> — the claim is subject to substantive dispute.</li>
+<li><strong>Unresolved</strong> — a determination cannot yet be made.</li>
+<li><strong>Superseded</strong> — later evidence or a decision has revised the earlier assessment.</li>
+</ul>
+<h2 id="s8.6">8.6 Correcting the Historical Record</h2>
+<p>A paper published by A in 2000 describes a method. A report that B made public in 1995 is subsequently found to contain an explicit account of the same method.</p>
+<p>The registry may add B’s contribution and revise the earliest known public record. Whether A consulted B’s report still requires separate evidence. Retain A’s subsequent experiments, proofs, and implementations as distinct contributions.</p>
+<hr />
+<h1 id="s9">9. Maintaining the Knowledge Genealogy</h1>
+<h2 id="s9.1">9.1 Public Records</h2>
+<p>All registrations in the knowledge genealogy are public. Sections 10 and 12 govern contact details and confidential materials. Every public record remains individually retrievable, citable and exchangeable regardless of the extent of the change, search ranking or graph display. Registrants may issue corrections or withdrawals under Section 10.3.</p>
+<h2 id="s9.2">9.2 Community Maintenance</h2>
+<p>Community members may add sources, link records, refine objects or propose corrections based on registrations and original materials. Each edit should identify who made it, when, the records and versions involved, what changed and the known evidence.</p>
+<p>Different interpretations of the same relationship may coexist with their respective evidence. Later assessments should cite the relevant records and must preserve other parties’ declarations.</p>
+<h2 id="s9.3">9.3 AI-Assisted Analysis</h2>
+<p>AI systems may identify knowledge objects, construct a draft genealogy and suggest matches and precedents from registrations and public materials. Label candidate relationships with their origin and evidence for community review. A suggested relationship must not be attributed to a registrant who did not declare it.</p>
+<h2 id="s9.4">9.4 Contribution Differences and Graph Display</h2>
+<p>The graph presents individual registrations and their relationships. A summary must not replace individual declarations. Compare registrations under Section 7 and list the precedents, versions and specific differences. An outstanding comparison must not be treated as a finding of zero difference.</p>
+<p>For readability, a view may temporarily hide records showing small changes relative to specified precedents. State the filter, show the number of hidden records and provide a way to expand them all. Identifier lookup, unfiltered search and full exports must include these records.</p>
+<p>Suppose A registers a method, B changes one parameter and C repeats the experiment on a new dataset. A view of the method’s evolution may temporarily collapse B’s record. If C used B’s configuration, C must still cite the specific version registered by B.</p>
+<p>Preserve the original links when collapsing records. Hiding B must not turn C’s reference to B into a direct reference to A.</p>
+<h2 id="s9.5">9.5 Curation History</h2>
+<p>By default, additions, refinements and corrections leave an edit history. Curators may separately register their work as a contribution. Curation does not change the attribution of the knowledge described.</p>
+<hr />
+<h1 id="s10">10. Registration and Certification</h1>
+<h2 id="s10.1">10.1 Registration Methods</h2>
+<ul>
+<li><strong>Manual Registration</strong> — the registrant writes the contribution declaration directly.</li>
+<li><strong>AI-assisted Registration</strong> — an AI system extracts contributions from the supplied materials. The registrant confirms the declaration before submission.</li>
+<li><strong>Historical Registration</strong> — a third party records a prior contribution from historical documents or other materials.</li>
+</ul>
+<h2 id="s10.2">10.2 Registration Contents</h2>
+<p>A registrant should specify the following items.</p>
+<ol>
+<li>The knowledge object or work being registered.</li>
+<li>The specific contribution and the role claimed.</li>
+<li>The registrant and any known contributors.</li>
+<li>Known upstream sources and supporting materials.</li>
+</ol>
+<p>At submission, the registrant must explicitly identify and confirm the contributor for each item. For personal or team declarations, give a name, alias or organization. A historical entry must cite its source and explicitly mark the contributor as unknown if the evidence does not identify one.</p>
+<p>Individuals and teams declaring their own contributions may mark an unidentified upstream source as unknown.</p>
+<p>The registry preserves the original declaration and assigns a record identifier, a registration time, and version information.</p>
+<p>The registrant states the primary contribution and the conditions under which it applies. When filing on behalf of another person, the registrant identifies both parties separately. Contact details are optional and kept apart from public records by default.</p>
+<p>A conjecture or proposition may be registered on its own. Proofs and counterexamples may follow as separate records. Experiments with negative, null or unsuccessful replication results should retain their methods, conditions and observations.</p>
+<p>AI-assisted registration preserves the original claim and locates candidate evidence in the supplied materials. Missing evidence may be added later. The registrant reviews and confirms the submission.</p>
+<h2 id="s10.3">10.3 Registration and Review</h2>
+<p>A public record may be cited as soon as it is registered. Registration requires no prior comparison with earlier work, automated review, expert assessment, or certification of originality.</p>
+<p>Registrants may supplement, correct, or withdraw their declarations. Others may submit additional evidence or objections.</p>
+<p>Review findings should refer to the particular claim and version examined. They must never replace the registrant’s original declaration.</p>
+<h2 id="s10.4">10.4 Certification</h2>
+<p>Registration and certification must remain separate.</p>
+<p>An organization offering certification follows its published rules. A certificate should identify the subject, scope, evidence, certifying organization, and date.</p>
+<p>For example, a certificate may confirm that a particular version of a paper describes method M. The certificate covers that fact alone. Historical priority for M requires a separate review.</p>
+<h2 id="s10.5">10.5 Registrant Identifiers and Signatures</h2>
+<p>A public key fingerprint can identify a signing key across registries. The recommended fingerprint uses SHA-256 over the DER encoding of the public key’s SubjectPublicKeyInfo structure. It includes the algorithm name and hexadecimal digest. Hashes of names, email addresses or telephone numbers do not authenticate identity.</p>
+<p>The signed payload should cover the full identifier in Section 13.3, version, registrant, primary claim, contributor, sources, relationships and registration time. Revisions should reference the preceding version. The signing profile should specify canonicalization, character encoding, algorithms and signature format.</p>
+<p>One implementation uses RFC 8785 JSON canonicalization and UTF-8 encoding. It signs the protocol identifier and record with ECDSA P-256 and SHA-256. The recipient reconstructs the signed bytes, checks the public key fingerprint and verifies the signature. The registrant retains the private key.</p>
+<p>A signature binds a particular record version to a signing key. Personal identity, institutional affiliation and the contribution itself require separate checks. A third party signs for its own act of filing. To identify a signer, check the fingerprint through an independent channel or verify an identity credential.</p>
+<p>When rotating keys, sign the transition with both keys where possible. If the old key is lost or revoked, retain its fingerprint, the effective time and the basis for recovery. Mark continuity as unresolved if it cannot be verified.</p>
+<h2 id="s10.6">10.6 Distributed Evidence of Registration</h2>
+<p>Independent registries can store and exchange signed records. A publicly verifiable log is recommended when third parties need to check inclusion and timing. A blockchain can periodically publish a commitment to a batch of records.</p>
+<p>One implementation uses canonicalized signed records as leaf inputs to a Merkle tree constructed under RFC 9162, Section 2.1. The registry publishes the root, tree size and batch identifier and returns an inclusion proof. For blockchain publication, the receipt also identifies the network, transaction and confirming block.</p>
+<p>The verifier checks the signature, reconstructs the root from the inclusion proof and compares it with the published value. This establishes that the record existed by the time the batch was confirmed. Registration, publication and historical priority require separate evidence.</p>
+<p>Contact details, private keys, unpublished materials and digests that permit inference of personal information must stay off chain. Corrections and withdrawals reference the original record. Registration requires neither a blockchain wallet nor an on-chain transaction or fee.</p>
+<hr />
+<h1 id="s11">11. Adjudication</h1>
+<h2 id="s11.1">11.1 Role of Independent Bodies</h2>
+<p>Independent bodies acting in the public interest may hear disputes over the attribution of contributions to knowledge.</p>
+<p>Their remit may include disputes concerning the following matters.</p>
+<ul>
+<li>Automated attribution by AI systems.</li>
+<li>Originality.</li>
+<li>The respective contributions of several parties.</li>
+<li>Independent discovery.</li>
+<li>Historical priority.</li>
+<li>Relationships of intellectual lineage.</li>
+</ul>
+<h2 id="s11.2">11.2 Review Procedure</h2>
+<ol>
+<li>The applicant identifies the disputed record, its version, and the specific issue.</li>
+<li>The parties submit their materials.</li>
+<li>The adjudicating body selects experts in the relevant field.</li>
+<li>The experts conduct independent reviews.</li>
+<li>The body prepares an assessment report and publishes the portions of the decision that may be disclosed.</li>
+</ol>
+<h2 id="s11.3">11.3 Scope of a Decision</h2>
+<p>The assessment should address a specific attribution claim. Other contribution records in the same work remain unaffected if they fall outside the dispute.</p>
+<p>An issue may remain unresolved when the evidence is insufficient.</p>
+<h2 id="s11.4">11.4 Decision Record</h2>
+<p>The record should identify the adjudicating body, disputed issue, evidence, applicable rules, findings, and date.</p>
+<p>Other platforms implementing OKAP may verify the decision. New evidence may justify a revision. The historical record must be retained.</p>
+<h2 id="s11.5">11.5 Institutional Independence</h2>
+<p>The standards committee, registry operators, AI analysis providers, and public-interest adjudicators should maintain organizational independence and keep their interests separate.</p>
+<p>The standards committee develops and maintains the standard. Individual cases fall outside its remit.</p>
+<hr />
+<h1 id="s12">12. Public Attribution Obligation</h1>
+<h2 id="s12.1">12.1 Responsible Parties</h2>
+<p>The individual or organization formally publishing a work or claiming exclusive rights bears the attribution obligation. The obligation applies equally to work produced with or without AI assistance, including AI-generated work.</p>
+<p>OKAP does not require AI developers to establish whether their training data contained particular knowledge or to disclose model weights or internal reasoning processes.</p>
+<h2 id="s12.2">12.2 Triggering Events</h2>
+<p><strong>Formal publication</strong></p>
+<ul>
+<li>Academic papers.</li>
+<li>Formal research reports.</li>
+<li>Public technical reports.</li>
+<li>Other forms of formal publication specified by the protocol.</li>
+</ul>
+<p><strong>Claims of exclusive rights</strong></p>
+<ul>
+<li>Patent applications.</li>
+<li>Other applicable applications for exclusive intellectual property rights.</li>
+</ul>
+<p>Confidential submissions and restricted access may be used for unpublished patent applications to prevent premature disclosure.</p>
+<h2 id="s12.3">12.3 Attribution Requirements</h2>
+<p>Publishers and applicants who adopt OKAP should perform the following tasks.</p>
+<ol>
+<li>Identify known upstream contributions incorporated in the work and cite their sources.</li>
+<li>Describe the specific contributions claimed by the individual or organization.</li>
+<li>Flag unresolved or disputed attributions.</li>
+</ol>
+<p>These tasks may be performed manually or automated using compatible tools.</p>
+<p>For claims of exclusive rights, an itemized account may list the knowledge involved, prior sources, and the scope of each claim. The attribution report does not determine the existence or scope of any rights.</p>
+<h2 id="s12.4">12.4 Private Use</h2>
+<p>Private study, internal research, and internal development carry no mandatory attribution reporting obligation under OKAP.</p>
+<h2 id="s12.5">12.5 Effect of the Protocol</h2>
+<p>Individuals and organizations adopt OKAP voluntarily. The protocol has no automatic legal force in any jurisdiction. Registering a contribution leaves existing license terms unchanged.</p>
+<hr />
+<h1 id="s13">13. Interoperability</h1>
+<p>OKAP allows reuse of existing identifiers, metadata, knowledge representation standards, and retrieval systems.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Project or standard</th>
+<th>Potential use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenNovelty, NoveltyAgent</td>
+<td>Contribution extraction and searches for precedents</td>
+</tr>
+<tr>
+<td>ORKG</td>
+<td>Structured research knowledge graphs</td>
+</tr>
+<tr>
+<td>Nanopublications</td>
+<td>Machine-readable statements and their provenance</td>
+</tr>
+<tr>
+<td>W3C PROV</td>
+<td>Provenance, activities, and responsible agents</td>
+</tr>
+<tr>
+<td>Web Annotation</td>
+<td>Locating text passages and other evidence</td>
+</tr>
+<tr>
+<td>OpenAlex</td>
+<td>Indexing scholarly works and authors</td>
+</tr>
+<tr>
+<td>DataCite</td>
+<td>Resource identifiers and metadata</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s13.1">13.1 Principles</h2>
+<ol>
+<li>Give preference to established, stable standards where available.</li>
+<li>Support external identifiers for knowledge objects.</li>
+<li>Support external contributor identities.</li>
+<li>Support machine-readable relationships.</li>
+<li>Allow different AI tools to generate reports in a common OKAP format.</li>
+<li>Allow registries to exchange contribution records.</li>
+</ol>
+<h2 id="s13.2">13.2 Record Exchange</h2>
+<p>When exchanging records, preserve the following information.</p>
+<ul>
+<li>Original record identifier, version, originating platform, and timestamp.</li>
+<li>Registrant, claimant, contributors, and their respective roles.</li>
+<li>Knowledge object, contribution, and conditions of applicability.</li>
+<li>Relationship identifier, type, direction, references to both endpoints and applicable conditions.</li>
+<li>Evidence, review status, objections, and links between revisions.</li>
+</ul>
+<p>A record relayed by other platforms should retain its original provenance. Citations to the same material on several platforms count as one source of evidence.</p>
+<h2 id="s13.3">13.3 Cross-Registry Identifiers</h2>
+<p>Each registry maintains its own namespace. A registry should generate a random UUID at creation and retain it. Records keep their namespace and identifiers across changes of server, domain or operator.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>namespace</td>
+<td>Namespace of the registry where the record originated</td>
+</tr>
+<tr>
+<td>kind</td>
+<td>Object, Contribution, Claim or Relationship</td>
+</tr>
+<tr>
+<td>id</td>
+<td>Local identifier unique within the namespace and kind. Never reassign it</td>
+</tr>
+<tr>
+<td>version</td>
+<td>Version of this record. Each revision creates a new version, cites its predecessor and preserves access to prior versions</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first three fields identify a record. Cite the version as well when referring to specific content. Distinguish the record version from the protocol version and the edition of any source. A source address may accompany a reference to aid retrieval.</p>
+<h2 id="s13.4">13.4 Cross-Registry References and Exchange</h2>
+<ol>
+<li>Relays and mirrors preserve the original identifier, version and declaration. A recipient may assign a local index.</li>
+<li>Copies with the same identifier, version and original content may share a single stored record. Retain the provenance of each copy.</li>
+<li>If the identifier and version match but original contents differ, retain both and flag the conflict. Check the sources and any available signatures. Arrival order must not determine which copy prevails.</li>
+<li>Independently filed records retain their identifiers. Use Equivalent To to document the conditions and evidence for equivalence. Equivalence neither transfers attribution nor establishes actual reliance.</li>
+<li>Label translations with their language and source version. Retain the original reference when changing the display language. A translation must preserve the original declaration as a separate source.</li>
+<li>Keep a complete reference when its target is unavailable. Resolve it when the record becomes available. Registries can maintain separate indexes without a central numbering authority.</li>
+</ol>
+<h2 id="s13.5">13.5 Example</h2>
+<p>Let A and B stand for two registry namespaces. In A, (A, Object, parallel, 1) denotes parallel computing. In B, (B, Object, parallel, 1) denotes the parallel layer structure in PaLM. A recipient retains both records. The shared local identifier alone cannot establish identity.</p>
+<p>If B cites version 1 of the record from A, its reference remains (A, Object, parallel, 1) when A publishes version 2. A new relationship filed by B receives a relationship identifier in B’s namespace.</p>
+<hr />
+<h1 id="s14">14. Extensibility &amp; Governance</h1>
+<h2 id="s14.1">14.1 Four-Layer Structure</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Name</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1</td>
+<td>Core Protocol</td>
+<td>Core data structures and basic rules</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>Ontology Registry</td>
+<td>Knowledge and relationship types</td>
+</tr>
+<tr>
+<td>L3</td>
+<td>Domain Extensions</td>
+<td>Discipline-specific extensions</td>
+</tr>
+<tr>
+<td>L4</td>
+<td>Governance &amp; Evolution</td>
+<td>Standards governance and version management</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s14.2">14.2 Extensions</h2>
+<p>The following elements may be extended over time.</p>
+<ul>
+<li>Knowledge Object Type</li>
+<li>Contribution Type</li>
+<li>Relationship Type</li>
+<li>Domain Profile</li>
+<li>Validation Extension</li>
+</ul>
+<p>Globally unique namespaces prevent identifier collisions across domains. Third parties may define extensions and should state their versions and compatibility.</p>
+<h2 id="s14.3">14.3 Standards Committee</h2>
+<p>The proposed OKAP Standards Committee would have the following responsibilities.</p>
+<ul>
+<li>Maintain the core protocol.</li>
+<li>Manage the knowledge ontology.</li>
+<li>Maintain attribution rules.</li>
+<li>Specify interfaces for AI tools.</li>
+<li>Manage domain extensions.</li>
+<li>Maintain version compatibility.</li>
+</ul>
+<p>The standards process uses public requests for comments (RFCs), technical review, public discussion, and committee votes.</p>
+<p>Any individual or organization that complies with the protocol may operate an independent registry.</p>
+<h2 id="s14.4">14.4 Version Management</h2>
+<p>OKAP uses semantic versioning.</p>
+<ul>
+<li><strong>Major</strong> — incompatible changes to core semantics.</li>
+<li><strong>Minor</strong> — compatible additions of types and features.</li>
+<li><strong>Patch</strong> — corrections to definitions and documentation.</li>
+</ul>
+<p>Earlier published versions of the standard should remain available.</p>
+<hr />
+<h1 id="s15">15. Reference Architecture</h1>
+<p>Each layer of the reference architecture may be implemented independently. A platform may implement any subset of the layers.</p>
+<h3>Layer 1 — Contribution Extraction</h3>
+<p>Extracts objects and contributions from papers, code, reports, and experimental materials. It may integrate OpenNovelty, ORKG, and other tools, including AI systems.</p>
+<h3>Layer 2 — Knowledge Registry</h3>
+<p>Stores persistent records of knowledge objects, contributions, identities, sources, and relationships. It may support Nanopublications and W3C PROV.</p>
+<h3>Layer 3 — Knowledge Genealogy</h3>
+<p>Maintains the genealogy over time. It supports different levels of detail, unresolved references, refinement, merging, and links involving multiple parties.</p>
+<h3>Layer 4 — Attribution Engine</h3>
+<p>Compares registered contributions and their sources to identify prior work, additions and unresolved questions.</p>
+<h3>Layer 5 — Curation Engine</h3>
+<p>Helps the community add sources, maintain relationships, track revisions and select what to display.</p>
+<h3>Layer 6 — Certification &amp; Adjudication</h3>
+<p>Connects to independent services for certification, appeals, and human assessment.</p>
+<h3>Layer 7 — External Integration</h3>
+<p>Connects to scholarly publishing, patent filing, and other systems for formal publication.</p>
+<hr />
+<h1 id="s16">16. Implementation Roadmap</h1>
+<p>Each domain may develop its own genealogy independently. The following phases may proceed in parallel.</p>
+<h2>Phase 1 — Core Specification</h2>
+<p>Define the core entities, identifiers, relationship semantics, source records, and versioning rules.</p>
+<h2>Phase 2 — Domain Knowledge Graph Prototype</h2>
+<p>Build an initial genealogy from public literature, code, data, and experimental records in the field.</p>
+<p>Give priority to widely used or influential knowledge and to cases of disputed attribution. Allow broad descriptions and unresolved sources.</p>
+<h2>Phase 3 — AI Attribution Prototype</h2>
+<p>Integrate existing tools for contribution extraction and novelty analysis.</p>
+<p>Trace the same set of works manually and with AI assistance. Compare elapsed time, missed precedents, incorrect attributions, and the amount of human review required.</p>
+<h2>Phase 4 — Community Curation</h2>
+<p>Support community maintenance. AI systems may suggest an initial graph and candidate relationships for the community to examine and extend.</p>
+<h2>Phase 5 — Certification &amp; Adjudication</h2>
+<p>Organizations may establish independent services for certification, appeals, and public-interest adjudication as needed.</p>
+<h2>Phase 6 — External Adoption</h2>
+<p>Enable organizations involved in scholarly publishing, research, software development, and intellectual property to connect to the protocol and exchange attribution records.</p>
+<hr />
+<h1 id="s17">17. Open Issues</h1>
+<p>Future RFCs and domain specifications will address the following questions.</p>
+<ol>
+<li>How should services resolve cross-registry references, migrate namespaces and handle conflicts?</li>
+<li>Which exchange formats and version compatibility rules should registries use?</li>
+<li>How should each domain classify objects, choose granularity, and determine equivalence?</li>
+<li>How should records express the precision of historical dates and the evidence for them?</li>
+<li>What evidence and conditions establish equivalence across disciplines?</li>
+<li>How should coverage of the genealogy and the accuracy of attributions be evaluated?</li>
+<li>How should the accuracy and coverage of AI suggestions be evaluated?</li>
+<li>How should unpublished work and patent application materials be kept confidential?</li>
+<li>How should adjudicating bodies recognize one another’s decisions?</li>
+<li>What implementation rules should apply to different types of publishers and registries?</li>
+</ol>
+<hr />
+<h1 id="s18">18. Final Statement</h1>
+<p>The long-term goal of OKAP is an open, verifiable, continually evolving global graph of contributions to knowledge.</p>
+<p>Any individual or organization may help build the genealogy, register contributions, supply missing sources for existing knowledge, and supplement or correct attributions.</p>
+<p>Once a source has been traced, later researchers, authors, and reviewers can cite the resulting attribution record.</p></article></div></main><footer>Open Knowledge Attribution Protocol · Working Draft 0.6<a href="#top">Back to top ↑</a></footer><script src="./language.js"></script></body></html>

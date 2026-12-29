@@ -1,0 +1,762 @@
+{
+  "snapshot": "83182b366c59d4fcb4c571d0c83729e821cf7ce7a7d15584cc96de10ef8f3581",
+  "incoming": {
+    "llama2": {
+      "id": "llama2",
+      "version": "2307.09288v1",
+      "title": "Llama 2",
+      "author": "Touvron 等",
+      "url": "https://arxiv.org/pdf/2307.09288v1",
+      "date": "2023-07-18",
+      "pages": 76
+    },
+    "mistral": {
+      "id": "mistral",
+      "version": "2310.06825v1",
+      "title": "Mistral 7B",
+      "author": "Jiang 等",
+      "url": "https://arxiv.org/pdf/2310.06825v1",
+      "date": "2023-10-10",
+      "pages": 9
+    },
+    "mixtral": {
+      "id": "mixtral",
+      "version": "2401.04088v1",
+      "title": "Mixtral of Experts",
+      "author": "Jiang 等",
+      "url": "https://arxiv.org/pdf/2401.04088v1",
+      "date": "2024-01-08",
+      "pages": 13
+    },
+    "olmo": {
+      "id": "olmo",
+      "version": "2402.00838v1",
+      "title": "OLMo",
+      "author": "Groeneveld 等",
+      "url": "https://arxiv.org/pdf/2402.00838v1",
+      "date": "2024-02-01",
+      "pages": 21
+    },
+    "gemma": {
+      "id": "gemma",
+      "version": "2403.08295v1",
+      "title": "Gemma",
+      "author": "Gemma Team",
+      "url": "https://arxiv.org/pdf/2403.08295v1",
+      "date": "2024-03-13",
+      "pages": 16
+    },
+    "qwen": {
+      "id": "qwen",
+      "version": "2407.10671v1",
+      "title": "Qwen2",
+      "author": "Yang 等",
+      "url": "https://arxiv.org/pdf/2407.10671v1",
+      "date": "2024-07-15",
+      "pages": 25
+    }
+  },
+  "cases": [
+    {
+      "id": "paired",
+      "page": "mistral:1",
+      "title": "推理与长序列",
+      "query": "Our model leverages grouped-query attention (GQA) for faster inference, coupled with sliding window attention (SWA) to effectively handle sequences of arbitrary length with a reduced inference cost.",
+      "targets": [
+        "gqa",
+        "window"
+      ],
+      "evidence": [
+        "gqa:2",
+        "long:3"
+      ],
+      "note": "Mistral 7B 结合使用 GQA 和滑动窗口注意力。Longformer 记载了较早的滑窗方案，两者的实现是否相同仍需核查。",
+      "hits": {
+        "gqa": "grouped-query attention",
+        "window": "sliding window attention"
+      },
+      "top": {
+        "bm25": [
+          "gqa:1",
+          "alibi:11",
+          "gqa:2",
+          "gqa:4",
+          "alibi:13"
+        ],
+        "hybrid": [
+          "gqa:1",
+          "gqa:4",
+          "alibi:13",
+          "gqa:2",
+          "alibi:1"
+        ],
+        "registry": [
+          "gqa:2",
+          "long:3",
+          "gqa:1",
+          "gqa:4",
+          "alibi:13"
+        ]
+      }
+    },
+    {
+      "id": "depth",
+      "page": "mistral:2",
+      "title": "跨层传播",
+      "query": "Note that tokens outside the sliding window still influence next word prediction. At each attention layer, information can move forward by W tokens. Hence, after k attention layers, information can move forward by up to k × W tokens.",
+      "targets": [
+        "window"
+      ],
+      "evidence": [
+        "long:3"
+      ],
+      "note": "滑动窗口限制单层的注意力范围。信息经过多层传递后可到达更远的位置，传播范围的推导见 Mistral 7B 原文。",
+      "hits": {
+        "window": "sliding window"
+      },
+      "top": {
+        "bm25": [
+          "alibi:12",
+          "alibi:11",
+          "long:3",
+          "long:4",
+          "swin:2"
+        ],
+        "hybrid": [
+          "long:3",
+          "long:4",
+          "tr:5",
+          "alibi:4",
+          "rope:3"
+        ],
+        "registry": [
+          "long:3",
+          "long:4",
+          "tr:5",
+          "alibi:4",
+          "rope:3"
+        ]
+      }
+    },
+    {
+      "id": "size",
+      "page": "llama2:6",
+      "title": "适用的模型规模",
+      "query": "Bigger models — 34B and 70B — use Grouped-Query Attention (GQA) for improved inference scalability.",
+      "targets": [
+        "gqa"
+      ],
+      "evidence": [
+        "gqa:2"
+      ],
+      "note": "表下注明 Llama 2 的 34B 和 70B 模型使用 GQA。该说明仅适用于所列型号。",
+      "hits": {
+        "gqa": "Grouped-Query Attention"
+      },
+      "top": {
+        "bm25": [
+          "gqa:2",
+          "gqa:1",
+          "gqa:3",
+          "gqa:4",
+          "gqa:7"
+        ],
+        "hybrid": [
+          "gqa:1",
+          "gqa:2",
+          "gqa:4",
+          "gqa:3",
+          "gqa:7"
+        ],
+        "registry": [
+          "gqa:2",
+          "gqa:1",
+          "gqa:4",
+          "gqa:3",
+          "gqa:7"
+        ]
+      }
+    },
+    {
+      "id": "stack",
+      "page": "llama2:5",
+      "title": "模型组件",
+      "query": "apply pre-normalization using RMSNorm (Zhang and Sennrich, 2019), use the SwiGLU activation function (Shazeer, 2020), and rotary positional embeddings (RoPE, Su et al. 2022).",
+      "targets": [
+        "pre",
+        "rms",
+        "swiglu",
+        "rope"
+      ],
+      "evidence": [
+        "prenorm:2",
+        "rms:3",
+        "swiglu:2",
+        "rope:1"
+      ],
+      "note": "归一化的位置和所用函数是两项独立的设计选择。本段涉及四个不同的证据页，前三个结果至多覆盖其中三页。",
+      "hits": {
+        "pre": "pre-normalization",
+        "rms": "RMSNorm",
+        "swiglu": "SwiGLU",
+        "rope": "rotary positional embeddings"
+      },
+      "top": {
+        "bm25": [
+          "llama:3",
+          "palm:5",
+          "llama:16",
+          "alibi:4",
+          "vit:3"
+        ],
+        "hybrid": [
+          "llama:3",
+          "alibi:4",
+          "llama:16",
+          "rope:1",
+          "prenorm:5"
+        ],
+        "registry": [
+          "prenorm:2",
+          "rms:3",
+          "swiglu:2",
+          "rope:1",
+          "llama:3"
+        ]
+      }
+    },
+    {
+      "id": "change",
+      "page": "llama2:5",
+      "title": "版本差异",
+      "query": "The primary architectural differences from Llama 1 include increased context length and grouped-query attention (GQA).",
+      "targets": [
+        "gqa"
+      ],
+      "evidence": [
+        "gqa:2"
+      ],
+      "note": "相较于 Llama 1，Llama 2 延长了上下文，并在部分型号中采用 GQA。这一变化仅说明两个版本的差异。",
+      "hits": {
+        "llama": "Llama",
+        "gqa": "grouped-query attention"
+      },
+      "top": {
+        "bm25": [
+          "gqa:2",
+          "gqa:1",
+          "gqa:4",
+          "mqa:1",
+          "gqa:7"
+        ],
+        "hybrid": [
+          "gqa:2",
+          "gqa:4",
+          "gqa:1",
+          "gqa:3",
+          "mqa:1"
+        ],
+        "registry": [
+          "llama:3",
+          "gqa:2",
+          "gqa:4",
+          "gqa:1",
+          "gqa:3"
+        ]
+      }
+    },
+    {
+      "id": "expert",
+      "page": "mixtral:3",
+      "title": "专家网络结构",
+      "query": "For Mixtral we use the same SwiGLU architecture as the expert function Ei (x) and set K = 2. This means each token is routed to two SwiGLU sub-blocks with different sets of weights.",
+      "targets": [
+        "swiglu"
+      ],
+      "evidence": [
+        "swiglu:2"
+      ],
+      "note": "每个词元分配给两个权重不同的 SwiGLU 子网络。K=2 是该模型的路由设置。",
+      "hits": {
+        "swiglu": "SwiGLU"
+      },
+      "top": {
+        "bm25": [
+          "switch:5",
+          "llama:3",
+          "switch:4",
+          "switch:25",
+          "moe:17"
+        ],
+        "hybrid": [
+          "switch:4",
+          "switch:5",
+          "switch:30",
+          "moe:19",
+          "switch:25"
+        ],
+        "registry": [
+          "swiglu:2",
+          "switch:4",
+          "switch:5",
+          "switch:30",
+          "moe:19"
+        ]
+      }
+    },
+    {
+      "id": "routing",
+      "page": "mixtral:2",
+      "title": "未指明方法名称的路由描述",
+      "query": "Each input vector is assigned to 2 of the 8 experts by a router. The layer’s output is the weighted sum of the outputs of the two selected experts.",
+      "targets": [
+        "moe"
+      ],
+      "evidence": [
+        "moe:1"
+      ],
+      "note": "原文描述了从八个专家中选出两个并对输出加权的过程。稀疏专家层可供对照。仅凭本段无法确定门控是否加入噪声。",
+      "hits": {},
+      "top": {
+        "bm25": [
+          "tr:3",
+          "sparse:4",
+          "switch:29",
+          "switch:4",
+          "switch:5"
+        ],
+        "hybrid": [
+          "sparse:4",
+          "switch:5",
+          "switch:29",
+          "switch:4",
+          "moe:3"
+        ],
+        "registry": [
+          "sparse:4",
+          "switch:5",
+          "switch:29",
+          "switch:4",
+          "moe:3"
+        ]
+      }
+    },
+    {
+      "id": "replace",
+      "page": "mixtral:3",
+      "title": "前馈子层的替换",
+      "query": "In a Transformer model, the MoE layer is applied independently per token and replaces the feed-forward (FFN) sub-block of the transformer block.",
+      "targets": [
+        "moe",
+        "ffn"
+      ],
+      "evidence": [
+        "moe:1",
+        "tr:5"
+      ],
+      "note": "Mixtral 用专家层替换前馈子层。核查对象包括两种结构。检索还会因原文提及 Transformer 而返回整体架构的记录。",
+      "hits": {
+        "transformer": "Transformer",
+        "moe": "MoE",
+        "ffn": "FFN"
+      },
+      "top": {
+        "bm25": [
+          "switch:4",
+          "mac:3",
+          "conf:2",
+          "prenorm:3",
+          "mac:1"
+        ],
+        "hybrid": [
+          "prenorm:3",
+          "conf:2",
+          "mac:1",
+          "switch:25",
+          "mac:2"
+        ],
+        "registry": [
+          "tr:1",
+          "moe:1",
+          "tr:5",
+          "prenorm:3",
+          "conf:2"
+        ]
+      }
+    },
+    {
+      "id": "compare",
+      "page": "olmo:3",
+      "title": "采用方案与对照方案",
+      "query": "We use the non-parametric formulation of layer norm (Ba et al., 2016) in which there is no affine transformation within the norm, i.e. no “adaptive gain” (or bias). We believe this was the safest option and it was also the fastest compared to the other variants we considered: parametric layer norm and RMSNorm (Zhang and Sennrich, 2019).",
+      "targets": [
+        "ln",
+        "rms"
+      ],
+      "evidence": [
+        "ln:2",
+        "rms:3"
+      ],
+      "note": "OLMo 采用不含仿射参数的 LayerNorm。RMSNorm 在本段中仅作比较。",
+      "hits": {
+        "ln": "layer norm",
+        "rms": "RMSNorm"
+      },
+      "top": {
+        "bm25": [
+          "ln:1",
+          "llama:3",
+          "rms:1",
+          "rms:3",
+          "ln:8"
+        ],
+        "hybrid": [
+          "rms:3",
+          "rms:1",
+          "llama:3",
+          "sparse:6",
+          "rms:6"
+        ],
+        "registry": [
+          "ln:2",
+          "rms:3",
+          "rms:1",
+          "llama:3",
+          "sparse:6"
+        ]
+      }
+    },
+    {
+      "id": "activation",
+      "page": "olmo:3",
+      "title": "激活函数",
+      "query": "Like LLaMA, PaLM, and others we use the SwiGLU activation function (Shazeer, 2020) instead of ReLU",
+      "targets": [
+        "swiglu"
+      ],
+      "evidence": [
+        "swiglu:2"
+      ],
+      "note": "原文提及 LLaMA 和 PaLM 作为参照。本项检索仅以 SwiGLU 的定义页为目标。",
+      "hits": {
+        "llama": "LLaMA",
+        "palm": "PaLM",
+        "swiglu": "SwiGLU"
+      },
+      "top": {
+        "bm25": [
+          "llama:3",
+          "palm:5",
+          "sil:2",
+          "moe:17",
+          "sil:4"
+        ],
+        "hybrid": [
+          "palm:5",
+          "swiglu:1",
+          "gelu:1",
+          "llama:3",
+          "llama:7"
+        ],
+        "registry": [
+          "llama:3",
+          "palm:5",
+          "swiglu:2",
+          "swiglu:1",
+          "gelu:1"
+        ]
+      }
+    },
+    {
+      "id": "pos",
+      "page": "olmo:3",
+      "title": "位置表示",
+      "query": "we replace absolute positional embeddings with rotary positional embeddings (RoPE; Su et al., 2021).",
+      "targets": [
+        "rope"
+      ],
+      "evidence": [
+        "rope:1"
+      ],
+      "note": "OLMo 用旋转位置嵌入替换绝对位置嵌入。具体参数需另行核查。",
+      "hits": {
+        "rope": "rotary positional embeddings"
+      },
+      "top": {
+        "bm25": [
+          "llama:3",
+          "palm:5",
+          "rope:1",
+          "alibi:4",
+          "xl:5"
+        ],
+        "hybrid": [
+          "palm:5",
+          "rope:1",
+          "rope:6",
+          "llama:3",
+          "alibi:4"
+        ],
+        "registry": [
+          "rope:1",
+          "palm:5",
+          "rope:6",
+          "llama:3",
+          "alibi:4"
+        ]
+      }
+    },
+    {
+      "id": "sizes",
+      "page": "gemma:2",
+      "title": "不同规模的注意力配置",
+      "query": "Notably, the 7B model uses multi-head attention while the 2B checkpoints use multi-query attention (with num_kv_heads = 1)",
+      "targets": [
+        "mha",
+        "mqa"
+      ],
+      "evidence": [
+        "tr:4",
+        "mqa:1"
+      ],
+      "note": "Gemma 7B 采用多头注意力，2B 采用多查询注意力。两条记录分别注明适用型号。",
+      "hits": {
+        "mha": "multi-head attention",
+        "mqa": "multi-query attention"
+      },
+      "top": {
+        "bm25": [
+          "gqa:1",
+          "gqa:4",
+          "mqa:8",
+          "gqa:2",
+          "palm:5"
+        ],
+        "hybrid": [
+          "gqa:1",
+          "palm:5",
+          "gqa:2",
+          "gqa:4",
+          "mqa:8"
+        ],
+        "registry": [
+          "tr:4",
+          "mqa:1",
+          "gqa:1",
+          "palm:5",
+          "gqa:2"
+        ]
+      }
+    },
+    {
+      "id": "gate",
+      "page": "gemma:3",
+      "title": "门控函数",
+      "query": "The standard ReLU non-linearity is replaced by the GeGLU activation function.",
+      "targets": [
+        "geglu"
+      ],
+      "evidence": [
+        "swiglu:2"
+      ],
+      "note": "GEGLU 与 SwiGLU 的定义位于同一页。本段采用的是 GEGLU。",
+      "hits": {
+        "geglu": "GeGLU activation"
+      },
+      "top": {
+        "bm25": [
+          "llama:3",
+          "ln:5",
+          "rms:3",
+          "gelu:1",
+          "prenorm:3"
+        ],
+        "hybrid": [
+          "gelu:1",
+          "rms:3",
+          "swiglu:1",
+          "gelu:2",
+          "sil:4"
+        ],
+        "registry": [
+          "swiglu:2",
+          "gelu:1",
+          "rms:3",
+          "swiglu:1",
+          "gelu:2"
+        ]
+      }
+    },
+    {
+      "id": "norm",
+      "page": "gemma:3",
+      "title": "子层输入归一化",
+      "query": "We normalize the input of each transformer sub-layer, the attention layer and the feedforward layer, with RMSNorm (Zhang and Sennrich, 2019)",
+      "targets": [
+        "rms"
+      ],
+      "evidence": [
+        "rms:3"
+      ],
+      "note": "本项核查 RMSNorm 的定义。将归一化置于子层输入端属于另一项架构选择。",
+      "hits": {
+        "transformer": "transformer",
+        "rms": "RMSNorm"
+      },
+      "top": {
+        "bm25": [
+          "llama:3",
+          "prenorm:3",
+          "mac:13",
+          "prenorm:36",
+          "switch:25"
+        ],
+        "hybrid": [
+          "prenorm:3",
+          "llama:3",
+          "mac:3",
+          "prenorm:36",
+          "mac:1"
+        ],
+        "registry": [
+          "tr:1",
+          "rms:3",
+          "prenorm:3",
+          "llama:3",
+          "mac:3"
+        ]
+      }
+    },
+    {
+      "id": "switch",
+      "page": "qwen:4",
+      "title": "稠密模型的注意力配置",
+      "query": "We adopt Grouped Query Attention (GQA, Ainslie et al., 2023) instead of conventional multi-head attention (MHA).",
+      "targets": [
+        "gqa",
+        "mha"
+      ],
+      "evidence": [
+        "gqa:2",
+        "tr:4"
+      ],
+      "note": "Qwen2 稠密模型以 GQA 替换 MHA。两种方法的定义页均列为检索目标。",
+      "hits": {
+        "gqa": "Grouped Query Attention",
+        "mha": "multi-head attention"
+      },
+      "top": {
+        "bm25": [
+          "gqa:1",
+          "gqa:2",
+          "gqa:4",
+          "mqa:5",
+          "gqa:7"
+        ],
+        "hybrid": [
+          "gqa:2",
+          "gqa:1",
+          "gqa:4",
+          "mqa:5",
+          "gqa:7"
+        ],
+        "registry": [
+          "gqa:2",
+          "tr:4",
+          "gqa:1",
+          "gqa:4",
+          "mqa:5"
+        ]
+      }
+    },
+    {
+      "id": "base",
+      "page": "qwen:6",
+      "title": "RoPE 基频调整",
+      "query": "we modified the base frequency of RoPE from 10,000 to 1,000,000 to optimize performance in long-context scenarios",
+      "targets": [
+        "rope"
+      ],
+      "evidence": [
+        "rope:1"
+      ],
+      "note": "Qwen2 沿用 RoPE，将基频从 10,000 调至 1,000,000。该记录仅说明本模型的配置，未确定这一调整的最早出处。",
+      "hits": {
+        "rope": "RoPE"
+      },
+      "top": {
+        "bm25": [
+          "palm:40",
+          "sparse:8",
+          "palm:5",
+          "alibi:2",
+          "rope:2"
+        ],
+        "hybrid": [
+          "rope:2",
+          "palm:5",
+          "rope:5",
+          "rope:12",
+          "long:7"
+        ],
+        "registry": [
+          "rope:1",
+          "rope:2",
+          "palm:5",
+          "rope:5",
+          "rope:12"
+        ]
+      }
+    },
+    {
+      "id": "gap",
+      "page": "qwen:6",
+      "title": "未收录的方法",
+      "query": "we adopted the YARN mechanism (Peng et al., 2023) and the Dual Chunk Attention mechanism (An et al., 2024).",
+      "targets": [],
+      "evidence": [],
+      "note": "谱系尚未收录 YaRN 和 Dual Chunk Attention。两项来源均标为未解析，不计入命中率。",
+      "hits": {},
+      "top": {
+        "bm25": [
+          "gqa:4",
+          "gqa:1",
+          "luong:2",
+          "xl:6",
+          "ln:9"
+        ],
+        "hybrid": [
+          "luong:5",
+          "long:8",
+          "long:6",
+          "tr:2",
+          "luong:4"
+        ],
+        "registry": [
+          "luong:5",
+          "long:8",
+          "long:6",
+          "tr:2",
+          "luong:4"
+        ]
+      }
+    }
+  ],
+  "scored": 16,
+  "pages": 551,
+  "total": 24,
+  "metrics": {
+    "bm25": {
+      "found": 6,
+      "complete": 4
+    },
+    "hybrid": {
+      "found": 6,
+      "complete": 4
+    },
+    "registry": {
+      "found": 22,
+      "complete": 14
+    }
+  }
+}

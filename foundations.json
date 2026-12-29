@@ -1,0 +1,2403 @@
+{
+  "namespace": "e4701d8a-810d-4506-b37b-4beccc6f2f95",
+  "nodes": {
+    "translation": {
+      "id": "translation",
+      "kind": "Object",
+      "version": 1,
+      "column": 0,
+      "row": 0,
+      "year": "1954",
+      "references": [
+        "ibm"
+      ],
+      "topic": "",
+      "title": "机器翻译",
+      "attribution": "早期示例 · 乔治敦大学与 IBM",
+      "description": "1954 年，乔治敦大学与 IBM 使用 IBM 701 演示了俄英机器翻译。",
+      "scope": "基于规则的翻译、统计机器翻译、平行语料的收集与人工校订。",
+      "granularity": "overview"
+    },
+    "encoder": {
+      "id": "encoder",
+      "kind": "Object",
+      "version": 1,
+      "column": 1,
+      "row": 0,
+      "year": "2014",
+      "references": [
+        "cho"
+      ],
+      "topic": "",
+      "title": "编码与解码",
+      "attribution": "Cho 等 · 短语建模",
+      "description": "编码器将输入序列转换为固定长度的向量，解码器据此生成目标序列。Cho 等用这一模型为候选短语对评分。",
+      "scope": "本条记录限于该文的循环神经网络实现。同期其他序列模型尚未收录。",
+      "granularity": "example"
+    },
+    "align": {
+      "id": "align",
+      "kind": "Object",
+      "version": 1,
+      "column": 2,
+      "row": 0,
+      "year": "2014",
+      "references": [
+        "bah"
+      ],
+      "topic": "align",
+      "title": "软对齐",
+      "attribution": "Bahdanau、Cho、Bengio · 对齐机制",
+      "description": "解码器每生成一个目标词，都会重新计算源句各位置的权重，据此确定当前所需的上下文。",
+      "scope": "该文采用加性注意力。点积评分另列。",
+      "granularity": "example"
+    },
+    "math": {
+      "id": "math",
+      "kind": "Object",
+      "version": 1,
+      "column": 0,
+      "row": 1,
+      "year": "",
+      "references": [
+        "mat"
+      ],
+      "topic": "",
+      "title": "向量与矩阵",
+      "attribution": "教学材料 · Gilbert Strang，MIT",
+      "description": "矩阵乘积的每个元素都可由左矩阵的一行与右矩阵的一列求点积得到。例如，[1, 2] 与 [3, 4] 的点积为 1×3 + 2×4 = 11。",
+      "scope": "线性代数史、数值误差及矩阵乘法算法。所引课程仅用于说明运算方法。",
+      "granularity": "overview"
+    },
+    "dot": {
+      "id": "dot",
+      "kind": "Object",
+      "version": 1,
+      "column": 1,
+      "row": 1,
+      "year": "2015",
+      "references": [
+        "luong"
+      ],
+      "topic": "dot",
+      "title": "点积评分",
+      "attribution": "Luong、Pham、Manning · 评分函数比较",
+      "description": "Luong 等以目标端和源端隐状态的点积作为对齐分数，并与其他评分函数作了比较。",
+      "scope": "对齐分数经归一化后，才用作计算上下文向量的权重。",
+      "granularity": "example"
+    },
+    "scaled": {
+      "id": "scaled",
+      "kind": "Object",
+      "version": 1,
+      "column": 2,
+      "row": 1,
+      "year": "2017",
+      "references": [
+        "qk",
+        "heads"
+      ],
+      "topic": "scaled",
+      "title": "缩放点积注意力",
+      "attribution": "Vaswani 等 · 注意力计算",
+      "description": "查询向量与键向量的点积除以键向量维数的平方根，再经 softmax 归一化。所得权重用于计算值向量的加权和。",
+      "scope": "本条记录单个注意力头的计算。多头投影与拼接见 Transformer 专题。",
+      "granularity": "example"
+    },
+    "learning": {
+      "id": "learning",
+      "kind": "Object",
+      "version": 1,
+      "column": 0,
+      "row": 2,
+      "year": "1959",
+      "references": [
+        "samuel"
+      ],
+      "topic": "",
+      "title": "机器学习",
+      "attribution": "早期示例 · Arthur L. Samuel",
+      "description": "Samuel 在 1959 年发表的论文中，报告了跳棋程序根据对局经验改进棋局评估的方法。",
+      "scope": "统计学习、神经网络、误差反向传播及参数优化的发展过程。",
+      "granularity": "overview"
+    },
+    "words": {
+      "id": "words",
+      "kind": "Object",
+      "version": 1,
+      "column": 1,
+      "row": 2,
+      "year": "2003",
+      "references": [
+        "bengio"
+      ],
+      "topic": "",
+      "title": "词向量学习",
+      "attribution": "Bengio 等 · 神经语言模型",
+      "description": "Bengio 等在训练语言模型时，同时学习词的向量表示和给定上下文中下一个词的概率分布。",
+      "scope": "本条记录限于 2003 年发表的模型。更早的分布式表示研究尚未收录。",
+      "granularity": "example"
+    },
+    "token": {
+      "id": "token",
+      "kind": "Object",
+      "version": 1,
+      "column": 2,
+      "row": 2,
+      "year": "2017",
+      "references": [
+        "token"
+      ],
+      "topic": "sin",
+      "title": "词元嵌入",
+      "attribution": "Vaswani 等 · 输入表示",
+      "description": "模型根据词元编号查找对应的嵌入向量，再加上位置编码。词元可以是完整的词，也可以是词的一部分。",
+      "scope": "词元向量、权重共享和位置表示各有独立记录。",
+      "granularity": "example"
+    },
+    "compression": {
+      "id": "compression",
+      "kind": "Object",
+      "version": 1,
+      "column": 0,
+      "row": 4,
+      "year": "",
+      "references": [
+        "gage",
+        "sennrich"
+      ],
+      "topic": "",
+      "title": "数据压缩",
+      "attribution": "示例资料 · Philip Gage",
+      "description": "无损压缩的一种方法是用较短的符号代替重复出现的片段，并保留恢复原文所需的替换规则。",
+      "scope": "信息论、熵编码、字典压缩、文件格式和解压软件的演进。",
+      "granularity": "overview"
+    },
+    "bpe": {
+      "id": "bpe",
+      "kind": "Object",
+      "version": 1,
+      "column": 1,
+      "row": 4,
+      "year": "1994",
+      "references": [
+        "gage",
+        "sennrich"
+      ],
+      "topic": "",
+      "title": "字节对编码",
+      "attribution": "Philip Gage · 压缩程序",
+      "description": "Gage 公布了字节对编码的压缩和解压程序。压缩程序反复查找出现频率最高的相邻字节对，用尚未使用的字节替换，并保存替换表。",
+      "scope": "例如，若字节 X 尚未使用，以 X 替换 AB 可将 ABABAB 写成 XXX。计入替换表的开销后，短文件的总长度未必减少。",
+      "granularity": "example"
+    },
+    "subword": {
+      "id": "subword",
+      "kind": "Object",
+      "version": 1,
+      "column": 2,
+      "row": 4,
+      "year": "2016",
+      "references": [
+        "sennrich"
+      ],
+      "topic": "",
+      "title": "子词切分",
+      "attribution": "Sennrich、Haddow、Birch · 子词切分方法",
+      "description": "Sennrich 等引用了 Gage 的字节对编码算法，将合并单位由字节改为字符或字符序列，用较常见的子词表示低频词。",
+      "scope": "该文将合并规则用于构建翻译词表。图中年份取自 ACL 会议版，预印本发表于 2015 年。",
+      "granularity": "example"
+    },
+    "parallel": {
+      "id": "parallel",
+      "kind": "Object",
+      "version": 1,
+      "column": 0,
+      "row": 5,
+      "year": "",
+      "references": [
+        "parallel"
+      ],
+      "topic": "",
+      "title": "并行计算",
+      "attribution": "工程示例 · NVIDIA GP100",
+      "description": "并行计算将彼此独立的运算分配给多个执行单元。例如，矩阵乘积中不同位置的元素可以同时计算。",
+      "scope": "多核处理器、向量机、任务调度、内存和分布式计算。",
+      "granularity": "overview"
+    },
+    "gpu": {
+      "id": "gpu",
+      "kind": "Object",
+      "version": 1,
+      "column": 1,
+      "row": 5,
+      "year": "",
+      "references": [
+        "parallel"
+      ],
+      "topic": "",
+      "title": "GPU 并行执行",
+      "attribution": "示例 · NVIDIA 工程团队",
+      "description": "NVIDIA 的 GP100 芯片包含多个流式多处理器，可并行执行大量线程。",
+      "scope": "GPU 架构的演变、驱动程序、编程接口、数学库及其他厂商的实现。",
+      "granularity": "overview"
+    },
+    "p100": {
+      "id": "p100",
+      "kind": "Object",
+      "version": 1,
+      "column": 2,
+      "row": 5,
+      "year": "",
+      "references": [
+        "parallel",
+        "p100"
+      ],
+      "topic": "",
+      "title": "Tesla P100 加速卡",
+      "attribution": "NVIDIA · 硬件设计",
+      "description": "NVIDIA 的 Tesla P100 加速卡采用 GP100 芯片。Vaswani 等在论文第 5.2 节列出了训练时所用的 P100 数量。",
+      "scope": "所引规格书对应 PCIe 版本。论文未明确板卡版本。",
+      "granularity": "example"
+    },
+    "program": {
+      "id": "program",
+      "kind": "Object",
+      "version": 1,
+      "column": 0,
+      "row": 6,
+      "year": "1948",
+      "references": [
+        "baby"
+      ],
+      "topic": "",
+      "title": "存储程序",
+      "attribution": "早期实例 · 曼彻斯特大学 Baby 计算机",
+      "description": "1948 年 6 月，曼彻斯特大学的 Baby 计算机运行了存储在内存中的程序。该机由 Williams 和 Kilburn 设计并建造。",
+      "scope": "逻辑电路、存储器、指令集、操作系统及程序设计语言的发展过程。",
+      "granularity": "overview"
+    },
+    "compiler": {
+      "id": "compiler",
+      "kind": "Object",
+      "version": 1,
+      "column": 1,
+      "row": 6,
+      "year": "",
+      "references": [
+        "cc"
+      ],
+      "topic": "",
+      "title": "编译工具",
+      "attribution": "工具示例 · Emscripten 项目",
+      "description": "Emscripten 工具链可将 C 和 C++ 代码编译为 WebAssembly，供浏览器执行。",
+      "scope": "编译器的发展、语言前端、代码优化、链接及运行库。",
+      "granularity": "overview"
+    },
+    "wasm": {
+      "id": "wasm",
+      "kind": "Object",
+      "version": 1,
+      "column": 2,
+      "row": 6,
+      "year": "2019",
+      "references": [
+        "wasm",
+        "cc"
+      ],
+      "topic": "",
+      "title": "WebAssembly 标准",
+      "attribution": "W3C WebAssembly 工作组 · 标准",
+      "description": "WebAssembly 规定了一种可移植的低层代码格式。编译器生成符合该格式的代码，浏览器提供执行环境。",
+      "scope": "2019 年是核心规范 1.0 成为 W3C 推荐标准的年份。各浏览器的实现和后续扩展另行记录。",
+      "granularity": "example"
+    },
+    "transformer": {
+      "id": "transformer",
+      "kind": "Object",
+      "version": 1,
+      "column": 3,
+      "row": 1,
+      "year": "2017",
+      "references": [
+        "arch",
+        "qk",
+        "heads",
+        "token"
+      ],
+      "topic": "transformer",
+      "title": "Transformer 架构",
+      "attribution": "Vaswani 等 · 模型架构",
+      "description": "Vaswani 等在编码器和解码器中采用多头注意力，并行计算词元之间的关系。",
+      "scope": "本图列出注意力机制、点积评分和词元表示的部分来源。残差连接、归一化及各层结构见 Transformer 专题。",
+      "granularity": "example"
+    },
+    "training": {
+      "id": "training",
+      "kind": "Object",
+      "version": 1,
+      "column": 3,
+      "row": 4.5,
+      "year": "2017",
+      "references": [
+        "data",
+        "hardware"
+      ],
+      "topic": "",
+      "title": "英德翻译实验",
+      "attribution": "Vaswani 等 · 实验配置",
+      "description": "英德翻译实验使用约 450 万对句子，采用字节对编码（BPE）切分文本。作者在一台配有 8 块 NVIDIA P100 加速卡的计算机上训练模型。",
+      "scope": "本条记录该实验的训练条件。语料收集、数据清洗及相关人员分工尚未列全。",
+      "granularity": "example"
+    },
+    "port": {
+      "id": "port",
+      "kind": "Object",
+      "version": 1,
+      "column": 3,
+      "row": 6,
+      "year": "2022",
+      "references": [
+        "port"
+      ],
+      "topic": "",
+      "title": "翻译引擎移植",
+      "attribution": "Bergamot 项目 · 引擎移植",
+      "description": "Bergamot 团队调整了多线程相关代码，用 Emscripten 将翻译引擎编译为 WebAssembly，并通过 JavaScript 接口将引擎集成到浏览器扩展中。",
+      "scope": "本条依据 2022 年的技术报告。代码提交、测试用例和维护记录待补。",
+      "granularity": "example"
+    },
+    "student": {
+      "id": "student",
+      "kind": "Object",
+      "version": 1,
+      "column": 4,
+      "row": 1,
+      "year": "2022",
+      "references": [
+        "teacher"
+      ],
+      "topic": "",
+      "title": "模型蒸馏",
+      "attribution": "Firefox Translations 团队 · 模型训练与压缩",
+      "description": "Firefox Translations 团队用大型 Transformer 生成译文，再用这些译文训练适合在个人电脑上运行的学生模型。团队还对模型权重进行了 8 位量化。",
+      "scope": "资料明确了教师模型的架构，未表明团队使用了 2017 年原论文的模型权重，也不足以认定师生模型的架构相同。",
+      "granularity": "example"
+    },
+    "pack": {
+      "id": "pack",
+      "kind": "Object",
+      "version": 1,
+      "column": 4,
+      "row": 6,
+      "year": "2022",
+      "references": [
+        "pack"
+      ],
+      "topic": "",
+      "title": "语言包按需下载",
+      "attribution": "Bergamot 项目 · 接口与打包改进",
+      "description": "早期版本将全部语言文件打包进翻译引擎。Bergamot 团队增加了从外部读取语言文件的接口，扩展可按用户选择的语言对下载相应文件。",
+      "scope": "接口修改和语言包分发可作为工程贡献单独登记，归属范围限于这两项工作。",
+      "granularity": "example"
+    },
+    "test": {
+      "id": "test",
+      "kind": "Object",
+      "version": 1,
+      "column": 5,
+      "row": 1,
+      "year": "2022",
+      "references": [
+        "bench"
+      ],
+      "topic": "",
+      "title": "单核性能测试",
+      "attribution": "Firefox Translations 团队 · 性能与质量测量",
+      "description": "在 FLORES 英译葡测试中，教师模型和量化后的学生模型使用单个 CPU 核心完成全部译文的解码，分别耗时 631 秒和 17.9 秒，BLEU 得分分别为 52.5 和 50.7。",
+      "scope": "耗时按整个测试集统计，不能据此推算单个网页的翻译延迟。数据引自项目组报告，未经独立复测。",
+      "granularity": "example"
+    },
+    "firefox": {
+      "id": "firefox",
+      "kind": "Object",
+      "version": 1,
+      "column": 5,
+      "row": 4.5,
+      "year": "2022",
+      "references": [
+        "addon",
+        "pack",
+        "teacher"
+      ],
+      "topic": "",
+      "title": "Firefox 网页翻译",
+      "attribution": "Mozilla 与 Bergamot 合作团队 · 浏览器集成",
+      "description": "2022 年发布的 Firefox Translations 扩展在用户设备上翻译网页。模型训练、翻译引擎移植和语言包分发各有独立的技术记录。",
+      "scope": "本例限于 2022 年的扩展版本。界面设计、无障碍支持、测试及后续维护尚未逐项收录。",
+      "granularity": "example"
+    }
+  },
+  "edges": [
+    {
+      "source": "translation",
+      "target": "encoder",
+      "label": "同一任务的不同方法",
+      "basis": "context",
+      "reference": null
+    },
+    {
+      "source": "encoder",
+      "target": "align",
+      "label": "扩展编码器与解码器",
+      "basis": "documented",
+      "reference": "bah"
+    },
+    {
+      "source": "align",
+      "target": "transformer",
+      "label": "原论文引用的早期方法",
+      "basis": "documented",
+      "reference": "arch"
+    },
+    {
+      "source": "math",
+      "target": "dot",
+      "label": "以点积计算对齐分数",
+      "basis": "documented",
+      "reference": "luong"
+    },
+    {
+      "source": "dot",
+      "target": "scaled",
+      "label": "对点积作缩放处理",
+      "basis": "documented",
+      "reference": "heads"
+    },
+    {
+      "source": "scaled",
+      "target": "transformer",
+      "label": "构成多头注意力",
+      "basis": "documented",
+      "reference": "heads"
+    },
+    {
+      "source": "learning",
+      "target": "words",
+      "label": "学习任务的另一实例",
+      "basis": "context",
+      "reference": null
+    },
+    {
+      "source": "words",
+      "target": "token",
+      "label": "向量表示的不同应用",
+      "basis": "context",
+      "reference": null
+    },
+    {
+      "source": "token",
+      "target": "transformer",
+      "label": "提供输入表示",
+      "basis": "documented",
+      "reference": "token"
+    },
+    {
+      "source": "compression",
+      "target": "bpe",
+      "label": "一种压缩实现",
+      "basis": "documented",
+      "reference": "sennrich"
+    },
+    {
+      "source": "bpe",
+      "target": "subword",
+      "label": "引用原算法并调整合并单位",
+      "basis": "documented",
+      "reference": "sennrich"
+    },
+    {
+      "source": "subword",
+      "target": "training",
+      "label": "英德实验采用 BPE",
+      "basis": "documented",
+      "reference": "data"
+    },
+    {
+      "source": "parallel",
+      "target": "gpu",
+      "label": "并行计算的硬件实现",
+      "basis": "documented",
+      "reference": "parallel"
+    },
+    {
+      "source": "gpu",
+      "target": "p100",
+      "label": "采用 GP100 芯片",
+      "basis": "documented",
+      "reference": "parallel"
+    },
+    {
+      "source": "p100",
+      "target": "training",
+      "label": "训练使用 8 块 P100",
+      "basis": "documented",
+      "reference": "hardware"
+    },
+    {
+      "source": "transformer",
+      "target": "training",
+      "label": "论文报告的训练实验",
+      "basis": "documented",
+      "reference": "data"
+    },
+    {
+      "source": "program",
+      "target": "compiler",
+      "label": "程序的存储与编译",
+      "basis": "context",
+      "reference": null
+    },
+    {
+      "source": "compiler",
+      "target": "wasm",
+      "label": "工具链的输出格式",
+      "basis": "documented",
+      "reference": "cc"
+    },
+    {
+      "source": "wasm",
+      "target": "port",
+      "label": "引擎编译目标",
+      "basis": "documented",
+      "reference": "port"
+    },
+    {
+      "source": "port",
+      "target": "pack",
+      "label": "修改引擎接口与打包方式",
+      "basis": "documented",
+      "reference": "pack"
+    },
+    {
+      "source": "pack",
+      "target": "firefox",
+      "label": "按语言对下载文件",
+      "basis": "documented",
+      "reference": "pack"
+    },
+    {
+      "source": "transformer",
+      "target": "student",
+      "label": "用作教师模型架构",
+      "basis": "documented",
+      "reference": "teacher"
+    },
+    {
+      "source": "student",
+      "target": "test",
+      "label": "测量速度和质量",
+      "basis": "documented",
+      "reference": "bench"
+    },
+    {
+      "source": "student",
+      "target": "firefox",
+      "label": "为本地翻译训练模型",
+      "basis": "documented",
+      "reference": "teacher"
+    }
+  ],
+  "routes": [
+    {
+      "name": "机器翻译",
+      "ids": [
+        "translation",
+        "encoder",
+        "align",
+        "transformer",
+        "student",
+        "firefox"
+      ]
+    },
+    {
+      "name": "注意力计算",
+      "ids": [
+        "math",
+        "dot",
+        "scaled",
+        "transformer",
+        "student",
+        "firefox"
+      ]
+    },
+    {
+      "name": "机器学习",
+      "ids": [
+        "learning",
+        "words",
+        "token",
+        "transformer",
+        "student",
+        "test"
+      ]
+    },
+    {
+      "name": "数据压缩",
+      "ids": [
+        "compression",
+        "bpe",
+        "subword",
+        "training"
+      ]
+    },
+    {
+      "name": "硬件",
+      "ids": [
+        "parallel",
+        "gpu",
+        "p100",
+        "training"
+      ]
+    },
+    {
+      "name": "浏览器工程",
+      "ids": [
+        "program",
+        "compiler",
+        "wasm",
+        "port",
+        "pack",
+        "firefox"
+      ]
+    }
+  ],
+  "status": "示例编录，待复核",
+  "sources": {
+    "ibm": {
+      "title": "IBM Developer · Introduction to natural language processing",
+      "locator": "Georgetown demonstration, 1954",
+      "url": "https://developer.ibm.com/learningpaths/get-started-artificial-intelligence/next-steps/beginner-natural-language-processing/"
+    },
+    "cho": {
+      "title": "Cho et al. · Learning Phrase Representations using RNN Encoder–Decoder",
+      "locator": "EMNLP 2014 · §2",
+      "url": "https://aclanthology.org/D14-1179/"
+    },
+    "bah": {
+      "title": "Bahdanau, Cho & Bengio · Jointly Learning to Align and Translate",
+      "locator": "v1 · pp. 2–3",
+      "url": "https://arxiv.org/pdf/1409.0473v1#page=3"
+    },
+    "mat": {
+      "title": "Gilbert Strang · MIT OpenCourseWare",
+      "locator": "Lecture 2 · Multiplying and Factoring Matrices",
+      "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/resources/lecture-2-multiplying-and-factoring-matrices/"
+    },
+    "luong": {
+      "title": "Luong, Pham & Manning · Effective Approaches to Attention-based Neural Machine Translation",
+      "locator": "v1 · §3.1, p. 3",
+      "url": "https://arxiv.org/pdf/1508.04025v1#page=3"
+    },
+    "samuel": {
+      "title": "Arthur L. Samuel · Some Studies in Machine Learning Using the Game of Checkers",
+      "locator": "IBM Journal of Research and Development · 1959",
+      "url": "https://ebiquity.umbc.edu/paper/html/id/1190/Some-Studies-in-Machine-Learning-Using-the-Game-of-Checkers"
+    },
+    "bengio": {
+      "title": "Bengio et al. · A Neural Probabilistic Language Model",
+      "locator": "JMLR 2003 · PDF p. 3",
+      "url": "https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf#page=3"
+    },
+    "gage": {
+      "title": "Philip Gage · A New Algorithm for Data Compression",
+      "locator": "1994 · archived text, PDF p. 1",
+      "url": "https://www.derczynski.com/papers/archive/BPE_Gage.pdf#page=1"
+    },
+    "sennrich": {
+      "title": "Sennrich, Haddow & Birch · Neural Machine Translation of Rare Words with Subword Units",
+      "locator": "ACL 2016 · pp. 1717–1718, Algorithm 1",
+      "url": "https://aclanthology.org/P16-1162.pdf#page=3"
+    },
+    "parallel": {
+      "title": "NVIDIA · Pascal Architecture Whitepaper",
+      "locator": "v1.2 · GP100, p. 10",
+      "url": "https://images.nvidia.com/content/pdf/tesla/whitepaper/pascal-architecture-whitepaper-v1.2.pdf#page=10"
+    },
+    "p100": {
+      "title": "NVIDIA · Tesla P100 PCIe",
+      "locator": "Product data sheet · p. 1",
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/tesla-p100/pdf/nvidia-tesla-p100-PCIe-datasheet.pdf#page=1"
+    },
+    "baby": {
+      "title": "University of Manchester · History and heritage",
+      "locator": "1948 · Small-Scale Experimental Machine",
+      "url": "https://www.cs.manchester.ac.uk/about/history-and-heritage/"
+    },
+    "cc": {
+      "title": "Emscripten · About Emscripten",
+      "locator": "Compiler toolchain",
+      "url": "https://emscripten.org/docs/introducing_emscripten/about_emscripten.html"
+    },
+    "wasm": {
+      "title": "W3C · WebAssembly Core Specification",
+      "locator": "1.0 · 2019 Recommendation, Introduction",
+      "url": "https://www.w3.org/TR/2019/REC-wasm-core-1-20191205/"
+    },
+    "arch": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · §§1–3, p. 2",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=2"
+    },
+    "qk": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · §3.2.1 · Eq. 1, p. 3",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=3"
+    },
+    "heads": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · Fig. 2 · §3.2.2, p. 4",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=4"
+    },
+    "token": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · §3.4, p. 5",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=5"
+    },
+    "data": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · §5.1, p. 6",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=6"
+    },
+    "hardware": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · §5.2, p. 7",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=7"
+    },
+    "teacher": {
+      "title": "Evgeny Pavlov · Training efficient neural network models for Firefox Translations",
+      "locator": "The model · Knowledge distillation · Quantization",
+      "url": "https://hacks.mozilla.org/2022/06/training-efficient-neural-network-models-for-firefox-translations/"
+    },
+    "bench": {
+      "title": "Evgeny Pavlov · Training efficient neural network models for Firefox Translations",
+      "locator": "Results · en–pt, FLORES",
+      "url": "https://hacks.mozilla.org/2022/06/training-efficient-neural-network-models-for-firefox-translations/"
+    },
+    "addon": {
+      "title": "Mozilla Hacks · Neural Machine Translation Engine for Firefox Translations add-on",
+      "locator": "Introduction · Firefox Translations add-on",
+      "url": "https://hacks.mozilla.org/2022/06/neural-machine-translation-engine-for-firefox-translations-add-on/"
+    },
+    "port": {
+      "title": "Mozilla Hacks · Neural Machine Translation Engine for Firefox Translations add-on",
+      "locator": "Prototyping · Porting to Wasm",
+      "url": "https://hacks.mozilla.org/2022/06/neural-machine-translation-engine-for-firefox-translations-add-on/"
+    },
+    "pack": {
+      "title": "Mozilla Hacks · Neural Machine Translation Engine for Firefox Translations add-on",
+      "locator": "Solution · Scalability, demand-based language support and binary size",
+      "url": "https://hacks.mozilla.org/2022/06/neural-machine-translation-engine-for-firefox-translations-add-on/"
+    },
+    "roles1": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · 2017-06-12 · p. 1, author note",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=1"
+    },
+    "roles7": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v7 · 2023-08-02 · p. 1, author note",
+      "url": "https://arxiv.org/pdf/1706.03762v7#page=1"
+    },
+    "tie7": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v7 · p. 5, §3.4 · ref. [30]",
+      "url": "https://arxiv.org/pdf/1706.03762v7#page=5"
+    },
+    "pos7": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v7 · p. 6, §3.5",
+      "url": "https://arxiv.org/pdf/1706.03762v7#page=6"
+    },
+    "pos1": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v1 · p. 5, §3.5",
+      "url": "https://arxiv.org/pdf/1706.03762v1#page=5"
+    },
+    "ablate": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v7 · p. 9, Table 3, base & (E)",
+      "url": "https://arxiv.org/pdf/1706.03762v7#page=9"
+    },
+    "prior": {
+      "title": "Press & Wolf · Using the Output Embedding to Improve Language Models",
+      "locator": "EACL 2017 · PDF p. 3, TWWT",
+      "url": "https://aclanthology.org/E17-2025.pdf#page=3"
+    },
+    "trial": {
+      "title": "Press & Wolf · Using the Output Embedding to Improve Language Models",
+      "locator": "EACL 2017 · PDF p. 5, Table 8",
+      "url": "https://aclanthology.org/E17-2025.pdf#page=5"
+    },
+    "rare": {
+      "title": "Sennrich, Haddow & Birch · Neural Machine Translation of Rare Words with Subword Units",
+      "locator": "ACL 2016 · p. 1720, Table 2",
+      "url": "https://aclanthology.org/P16-1162.pdf#page=6"
+    },
+    "request": {
+      "title": "Bergamot Translator · Issue #28",
+      "locator": "2021-02-16 · opening request",
+      "url": "https://github.com/browsermt/bergamot-translator/issues/28"
+    },
+    "closure": {
+      "title": "Bergamot Translator · Issue #28",
+      "locator": "2021-05-18 · closing comment by abhi-agg",
+      "url": "https://github.com/browsermt/bergamot-translator/issues/28"
+    },
+    "modelPR": {
+      "title": "Bergamot Translator · PR #55",
+      "locator": "XapaJIaMnu · model loading",
+      "url": "https://github.com/browsermt/bergamot-translator/pull/55"
+    },
+    "shortPR": {
+      "title": "Bergamot Translator · PR #69",
+      "locator": "qianqianzhu · binary shortlist",
+      "url": "https://github.com/browsermt/bergamot-translator/pull/69"
+    },
+    "headsTrial": {
+      "title": "Vaswani et al. · Attention Is All You Need",
+      "locator": "v7 · p. 9, Table 3, base & (A)",
+      "url": "https://arxiv.org/pdf/1706.03762v7#page=9"
+    },
+    "fermatNote": {
+      "title": "University of Alberta · Notes on the Fermat Numbers",
+      "locator": "p. 1 · Fermat’s conjecture and Euler’s counterexample",
+      "url": "https://www.math.ualberta.ca/~isaac/math324/s10/fermat_numbers.pdf#page=1"
+    },
+    "fermatHistory": {
+      "title": "Heinz Klaus Strick · Pierre de Fermat",
+      "locator": "MacTutor · p. 3, Fermat primes",
+      "url": "https://mathshistory.st-andrews.ac.uk/Strick/fermat.pdf#page=3"
+    }
+  },
+  "resultBranches": {
+    "compare": {
+      "anchor": "token",
+      "column": 2,
+      "row": 3,
+      "title": "可学习位置嵌入",
+      "metric": "BLEU 25.8 → 25.7",
+      "topic": "sin"
+    },
+    "size": {
+      "anchor": "token",
+      "column": 1,
+      "row": 3,
+      "title": "仅解码器共享",
+      "metric": "BLEU 16.79 → 16.54",
+      "topic": null
+    },
+    "headcount": {
+      "anchor": "transformer",
+      "column": 3,
+      "row": 0,
+      "title": "8 头与 32 头",
+      "metric": "BLEU 25.8 → 25.4",
+      "topic": "mha"
+    },
+    "measure": {
+      "anchor": "student",
+      "column": 4,
+      "row": 0,
+      "title": "量化学生模型",
+      "metric": "BLEU 52.5 → 50.7",
+      "topic": null
+    }
+  },
+  "objects": {
+    "lookup": {
+      "id": "lookup",
+      "title": "词元向量",
+      "type": "Method"
+    },
+    "tying": {
+      "id": "tying",
+      "title": "权重共享",
+      "type": "Method"
+    },
+    "position": {
+      "id": "position",
+      "title": "位置表示",
+      "type": "Method"
+    },
+    "design": {
+      "id": "design",
+      "title": "模型设计",
+      "type": "Model"
+    },
+    "attention": {
+      "id": "attention",
+      "title": "注意力计算",
+      "type": "Method"
+    },
+    "code": {
+      "id": "code",
+      "title": "模型与软件实现",
+      "type": "Implementation"
+    },
+    "pairs": {
+      "id": "pairs",
+      "title": "相邻符号合并",
+      "type": "Algorithm"
+    },
+    "vocab": {
+      "id": "vocab",
+      "title": "翻译词表",
+      "type": "Method"
+    },
+    "files": {
+      "id": "files",
+      "title": "语言文件接口",
+      "type": "Implementation"
+    },
+    "delivery": {
+      "id": "delivery",
+      "title": "扩展与分发",
+      "type": "Implementation"
+    },
+    "models": {
+      "id": "models",
+      "title": "本地翻译模型",
+      "type": "Model"
+    },
+    "fermat": {
+      "id": "fermat",
+      "title": "费马数猜想",
+      "type": "Hypothesis"
+    },
+    "counterexample": {
+      "id": "counterexample",
+      "title": "反例",
+      "type": "Finding"
+    }
+  },
+  "contributions": {
+    "embedding": {
+      "id": "embedding",
+      "object": "lookup",
+      "role": "Uses",
+      "title": "查表与缩放",
+      "work": "编码器和解码器将词元编号映射为向量。查表所得向量乘以模型维度的平方根，再与位置编码相加。",
+      "version": 1
+    },
+    "three": {
+      "id": "three",
+      "object": "tying",
+      "role": "Proposes",
+      "title": "提出三处共享方案",
+      "work": "Press 和 Wolf 在翻译模型中使用源语言和目标语言词表的并集，使编码器输入、解码器输入和解码器输出共用一个矩阵。",
+      "version": 1
+    },
+    "decoderTie": {
+      "id": "decoderTie",
+      "object": "tying",
+      "role": "Uses",
+      "title": "仅解码器共享",
+      "work": "在 DL4MT 中，解码器的输入嵌入与输出层共用权重，编码器的嵌入矩阵独立。",
+      "version": 1
+    },
+    "size": {
+      "id": "size",
+      "object": "tying",
+      "role": "Measures",
+      "title": "参数量与翻译质量对照",
+      "work": "作者对照了三种共享方式下的参数量和翻译质量。",
+      "version": 1,
+      "experiment": {
+        "conditions": "英德翻译 · DL4MT · 30 万次更新",
+        "columns": [
+          "共享方式",
+          "参数量",
+          "测试集 BLEU ↑"
+        ],
+        "rows": [
+          [
+            "无",
+            "165M",
+            "16.79"
+          ],
+          [
+            "仅解码器",
+            "119M",
+            "16.54"
+          ],
+          [
+            "三处",
+            "79M",
+            "17.15"
+          ]
+        ],
+        "result": "与不共享相比，两种方案的参数量都减少了。仅解码器共享时，测试集 BLEU 下降 0.25，三处共享时提高 0.36。",
+        "outcome": "trade-off"
+      }
+    },
+    "shared": {
+      "id": "shared",
+      "object": "tying",
+      "role": "Uses",
+      "title": "Transformer 中的共享矩阵",
+      "work": "两个嵌入层与 softmax 前的线性变换共用一个权重矩阵。",
+      "version": 1
+    },
+    "sinusoid": {
+      "id": "sinusoid",
+      "object": "position",
+      "role": "Proposes",
+      "title": "提出无参数位置表示",
+      "work": "位置向量无须训练。Transformer 在相邻维度上交替使用正弦和余弦函数，将位置向量与词元向量相加。",
+      "version": 1
+    },
+    "compare": {
+      "id": "compare",
+      "object": "position",
+      "role": "Measures",
+      "title": "固定与可学习位置表示对照",
+      "work": "将固定位置编码替换为可学习的位置嵌入，比较两种配置的翻译质量。",
+      "version": 1,
+      "experiment": {
+        "conditions": "英德翻译 · newstest2013 开发集 · 10 万步",
+        "columns": [
+          "位置表示",
+          "BLEU ↑",
+          "PPL ↓"
+        ],
+        "rows": [
+          [
+            "正弦与余弦",
+            "25.8",
+            "4.92"
+          ],
+          [
+            "可学习",
+            "25.7",
+            "4.92"
+          ]
+        ],
+        "result": "未观察到改善。两组困惑度相同，BLEU 相差 0.1。",
+        "outcome": "no-gain"
+      }
+    },
+    "replace": {
+      "id": "replace",
+      "object": "design",
+      "role": "Proposes",
+      "title": "以自注意力替代循环网络",
+      "work": "提出用自注意力替代循环网络，启动了对这一设想的评估。",
+      "version": 1
+    },
+    "scale": {
+      "id": "scale",
+      "object": "attention",
+      "role": "Proposes",
+      "title": "缩放点积注意力",
+      "work": "点积除以键向量维数的平方根，再计算注意力权重。",
+      "version": 1
+    },
+    "multi": {
+      "id": "multi",
+      "object": "attention",
+      "role": "Proposes",
+      "title": "多头注意力",
+      "work": "将查询、键和值分别投影，并行计算各头的注意力，再拼接各头的输出。",
+      "version": 1
+    },
+    "first": {
+      "id": "first",
+      "object": "code",
+      "role": "Implements",
+      "title": "早期模型设计与实现",
+      "work": "共同设计并实现最初的 Transformer 模型。",
+      "version": 1
+    },
+    "variants": {
+      "id": "variants",
+      "object": "code",
+      "role": "Measures",
+      "title": "模型变体的设计与评估",
+      "work": "在原始代码库及 Tensor2Tensor 中设计、实现、调优和评估多种模型变体。脚注没有将某一张表的全部实验指定给个人。",
+      "version": 1
+    },
+    "engine": {
+      "id": "engine",
+      "object": "code",
+      "role": "Implements",
+      "title": "初始代码与推理优化",
+      "work": "负责原始代码库、高效推理和可视化，并参与模型变体实验。",
+      "version": 1
+    },
+    "t2t": {
+      "id": "t2t",
+      "object": "code",
+      "role": "Implements",
+      "title": "Tensor2Tensor 的设计与实现",
+      "work": "参与设计并实现替代早期代码库的 Tensor2Tensor。",
+      "version": 1
+    },
+    "compress": {
+      "id": "compress",
+      "object": "pairs",
+      "role": "Implements",
+      "title": "压缩与解压程序",
+      "work": "Gage 公布了字节对编码的压缩和解压程序。压缩程序反复查找出现频率最高的相邻字节对，用尚未使用的字节替换，并保存替换表。",
+      "version": 1
+    },
+    "adapt": {
+      "id": "adapt",
+      "object": "vocab",
+      "role": "Extends",
+      "title": "将合并规则用于子词切分",
+      "work": "Sennrich 等引用了 Gage 的字节对编码算法，将合并单位由字节改为字符或字符序列，用较常见的子词表示低频词。",
+      "version": 1
+    },
+    "raretest": {
+      "id": "raretest",
+      "object": "vocab",
+      "role": "Measures",
+      "title": "低频词翻译实验",
+      "work": "英德翻译 newstest2015 上，BPE-60k 与联合切分 BPE-J90k 的低频词 unigram F1 分别为 40.9 和 41.8。",
+      "version": 1
+    },
+    "trainbpe": {
+      "id": "trainbpe",
+      "object": "vocab",
+      "role": "Uses",
+      "title": "英德训练数据切分",
+      "work": "Transformer 英德实验使用 BPE，源语言与目标语言共用约 3.7 万个词元。",
+      "version": 1
+    },
+    "requestbytes": {
+      "id": "requestbytes",
+      "object": "files",
+      "role": "Proposes",
+      "title": "提出按字节传入文件的需求",
+      "work": "2021 年 2 月 16 日，@andrenatal 在 Issue #28 中要求引擎直接接收模型、词表和候选词表的字节内容，免去传递文件路径的步骤。",
+      "version": 1
+    },
+    "modelbytes": {
+      "id": "modelbytes",
+      "object": "files",
+      "role": "Implements",
+      "title": "模型加载 · PR #55",
+      "work": "提交从字节数组加载模型的改动。该请求于 2021 年 3 月 22 日合并。",
+      "version": 1
+    },
+    "shortlist": {
+      "id": "shortlist",
+      "object": "files",
+      "role": "Implements",
+      "title": "候选词表加载 · PR #69",
+      "work": "提交从字节缓冲区加载二进制候选词表的改动。该请求于 2021 年 4 月 1 日合并。",
+      "version": 1
+    },
+    "browser": {
+      "id": "browser",
+      "object": "delivery",
+      "role": "Implements",
+      "title": "移植到 WebAssembly",
+      "work": "Bergamot 团队调整了多线程相关代码，用 Emscripten 将翻译引擎编译为 WebAssembly，并通过 JavaScript 接口将引擎集成到浏览器扩展中。",
+      "version": 1
+    },
+    "download": {
+      "id": "download",
+      "object": "delivery",
+      "role": "Uses",
+      "title": "按语言对下载",
+      "work": "早期版本将全部语言文件打包进翻译引擎。Bergamot 团队增加了从外部读取语言文件的接口，扩展可按用户选择的语言对下载相应文件。",
+      "version": 1
+    },
+    "distill": {
+      "id": "distill",
+      "object": "models",
+      "role": "Uses",
+      "title": "蒸馏与量化",
+      "work": "Firefox Translations 团队用大型 Transformer 生成译文，再用这些译文训练适合在个人电脑上运行的学生模型。团队还对模型权重进行了 8 位量化。",
+      "version": 1
+    },
+    "measure": {
+      "id": "measure",
+      "object": "models",
+      "role": "Measures",
+      "title": "单核性能与翻译质量",
+      "work": "团队在相同语言对上测量两种模型的解码时间和翻译质量。",
+      "version": 1,
+      "experiment": {
+        "conditions": "英译葡 · FLORES 全集解码 · 单个 CPU 核心",
+        "columns": [
+          "模型",
+          "耗时",
+          "BLEU ↑"
+        ],
+        "rows": [
+          [
+            "教师模型",
+            "631 s",
+            "52.5"
+          ],
+          [
+            "量化学生模型",
+            "17.9 s",
+            "50.7"
+          ]
+        ],
+        "result": "解码时间缩短，BLEU 下降 1.8。蒸馏和量化的影响未单独测量。",
+        "outcome": "trade-off"
+      }
+    },
+    "headcount": {
+      "id": "headcount",
+      "object": "attention",
+      "role": "Measures",
+      "title": "增加注意力头数的对照实验",
+      "work": "在计算量保持不变的条件下，将注意力头数从 8 增至 16 和 32，同时将每头键和值的维度从 64 降至 32 和 16。",
+      "version": 1,
+      "experiment": {
+        "conditions": "英德翻译 · newstest2013 开发集 · 10 万步",
+        "columns": [
+          "头数",
+          "dₖ / dᵥ",
+          "BLEU ↑",
+          "PPL ↓"
+        ],
+        "rows": [
+          [
+            "8",
+            "64 / 64",
+            "25.8",
+            "4.92"
+          ],
+          [
+            "16",
+            "32 / 32",
+            "25.8",
+            "4.91"
+          ],
+          [
+            "32",
+            "16 / 16",
+            "25.4",
+            "5.01"
+          ]
+        ],
+        "result": "16 头的 BLEU 与基线相同，32 头下降 0.4。",
+        "outcome": "no-gain"
+      }
+    },
+    "conjecture": {
+      "id": "conjecture",
+      "object": "fermat",
+      "role": "Proposes",
+      "title": "提出全称猜想",
+      "work": "对每个非负整数 n，费马数 Fₙ = 2^(2^n) + 1 都是素数。",
+      "version": 1,
+      "proof": null,
+      "statementStatus": "refuted"
+    },
+    "refutation": {
+      "id": "refutation",
+      "object": "counterexample",
+      "role": "Refutes",
+      "title": "给出反例",
+      "work": "1732 年，欧拉指出 n = 5 时，F₅ = 4,294,967,297 = 641 × 6,700,417。两个因数均大于 1。",
+      "version": 1
+    }
+  },
+  "claims": {
+    "embedding": {
+      "id": "claim-embedding",
+      "contribution": "embedding",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Vaswani 等（团队）",
+          "evidence": [
+            "token",
+            "pos1"
+          ],
+          "scope": "论文说明了模型的具体用法。Bengio 等的词向量工作在图中仅列作背景。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Uses"
+    },
+    "three": {
+      "id": "claim-three",
+      "contribution": "three",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Ofir Press & Lior Wolf",
+          "evidence": [
+            "prior"
+          ],
+          "scope": "此处只记录三处共享。语言模型中的输入、输出权重共享另有研究。",
+          "basis": "authorStatement"
+        }
+      ],
+      "role": "Proposes"
+    },
+    "decoderTie": {
+      "id": "claim-decoderTie",
+      "contribution": "decoderTie",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Ofir Press & Lior Wolf",
+          "evidence": [
+            "trial"
+          ],
+          "scope": "记录表 8 中的实验配置，不涉及方法首创归属。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Uses"
+    },
+    "size": {
+      "id": "claim-size",
+      "contribution": "size",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Ofir Press & Lior Wolf",
+          "evidence": [
+            "trial"
+          ],
+          "scope": "三组数据来自同一论文表 8。该实验使用 DL4MT，不能据此计算 Transformer 的参数节省量。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Measures"
+    },
+    "shared": {
+      "id": "claim-shared",
+      "contribution": "shared",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Vaswani 等（团队）",
+          "evidence": [
+            "token"
+          ],
+          "scope": "初稿第 3.4 节已记载三处共享，未在该处注明这一做法的来源。",
+          "basis": "historicalEntry",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Vaswani 等（团队）",
+          "evidence": [
+            "tie7",
+            "prior"
+          ],
+          "scope": "第 3.4 节以 “similar to [30]” 描述二者的关系。相似性和引用有据可查，是否直接沿用该方案仍待查证。",
+          "basis": "historicalEntry",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Uses"
+    },
+    "sinusoid": {
+      "id": "claim-sinusoid",
+      "contribution": "sinusoid",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1",
+            "pos1"
+          ],
+          "scope": "第 3.5 节已给出公式。首页只注明共同贡献，无法据此确定提出者。",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Noam Shazeer",
+          "evidence": [
+            "roles7",
+            "pos7"
+          ],
+          "scope": "作者在首页脚注中将无参数位置表示归于 Shazeer。该说明未将词元嵌入或权重共享归于他。",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Proposes"
+    },
+    "compare": {
+      "id": "claim-compare",
+      "contribution": "compare",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Vaswani 等（团队）",
+          "evidence": [
+            "ablate",
+            "pos7"
+          ],
+          "scope": "表 3 未列该组实验的具体执行人。两次测量不足以证明两种表示在其他任务上等价。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Measures"
+    },
+    "replace": {
+      "id": "claim-replace",
+      "contribution": "replace",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "初稿注明作者贡献相同，署名顺序随机。仅据该说明无法确定这项工作的具体分工。",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Jakob Uszkoreit",
+          "evidence": [
+            "roles7",
+            "arch"
+          ],
+          "scope": "依据论文作者对本项目分工的说明。个人归属仅限所列工作，历史优先权待另行核查。",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Proposes"
+    },
+    "scale": {
+      "id": "claim-scale",
+      "contribution": "scale",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "初稿注明作者贡献相同，署名顺序随机。仅据该说明无法确定这项工作的具体分工。",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Noam Shazeer",
+          "evidence": [
+            "roles7",
+            "qk"
+          ],
+          "scope": "依据论文作者对本项目分工的说明。个人归属仅限所列工作，历史优先权待另行核查。",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Proposes"
+    },
+    "multi": {
+      "id": "claim-multi",
+      "contribution": "multi",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "初稿注明作者贡献相同，署名顺序随机。仅据该说明无法确定这项工作的具体分工。",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Noam Shazeer",
+          "evidence": [
+            "roles7",
+            "heads"
+          ],
+          "scope": "依据论文作者对本项目分工的说明。个人归属仅限所列工作，历史优先权待另行核查。",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Proposes"
+    },
+    "first": {
+      "id": "claim-first",
+      "contribution": "first",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "初稿注明作者贡献相同，署名顺序随机。仅据该说明无法确定这项工作的具体分工。",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Ashish Vaswani & Illia Polosukhin",
+          "evidence": [
+            "roles7"
+          ],
+          "scope": "依据论文作者对本项目分工的说明。个人归属仅限所列工作，历史优先权待另行核查。",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Implements"
+    },
+    "variants": {
+      "id": "claim-variants",
+      "contribution": "variants",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "初稿注明作者贡献相同，署名顺序随机。仅据该说明无法确定这项工作的具体分工。",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Niki Parmar",
+          "evidence": [
+            "roles7"
+          ],
+          "scope": "依据论文作者对本项目分工的说明。个人归属仅限所列工作，历史优先权待另行核查。",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Measures"
+    },
+    "engine": {
+      "id": "claim-engine",
+      "contribution": "engine",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "初稿注明作者贡献相同，署名顺序随机。仅据该说明无法确定这项工作的具体分工。",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Llion Jones",
+          "evidence": [
+            "roles7"
+          ],
+          "scope": "依据论文作者对本项目分工的说明。个人归属仅限所列工作，历史优先权待另行核查。",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Implements"
+    },
+    "t2t": {
+      "id": "claim-t2t",
+      "contribution": "t2t",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": null,
+          "evidence": [
+            "roles1"
+          ],
+          "scope": "初稿注明作者贡献相同，署名顺序随机。仅据该说明无法确定这项工作的具体分工。",
+          "basis": "unresolved",
+          "sourceVersion": "v1",
+          "sourceDate": "2017-06-12"
+        },
+        {
+          "version": 2,
+          "contributor": "Łukasz Kaiser & Aidan N. Gomez",
+          "evidence": [
+            "roles7"
+          ],
+          "scope": "依据论文作者对本项目分工的说明。个人归属仅限所列工作，历史优先权待另行核查。",
+          "basis": "authorStatement",
+          "sourceVersion": "v7",
+          "sourceDate": "2023-08-02",
+          "supersedes": 1
+        }
+      ],
+      "role": "Implements"
+    },
+    "compress": {
+      "id": "claim-compress",
+      "contribution": "compress",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Philip Gage",
+          "evidence": [
+            "gage",
+            "sennrich"
+          ],
+          "scope": "1994 年的资料记录压缩程序。子词切分的贡献另列。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Implements"
+    },
+    "adapt": {
+      "id": "claim-adapt",
+      "contribution": "adapt",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Rico Sennrich, Barry Haddow & Alexandra Birch",
+          "evidence": [
+            "sennrich"
+          ],
+          "scope": "论文明确引用 Gage 的压缩算法，并说明如何从词表学习合并规则。",
+          "basis": "authorStatement"
+        }
+      ],
+      "role": "Extends"
+    },
+    "raretest": {
+      "id": "claim-raretest",
+      "contribution": "raretest",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Rico Sennrich, Barry Haddow & Alexandra Birch",
+          "evidence": [
+            "rare"
+          ],
+          "scope": "词表大小也有差异，不能把分数之差全部归因于联合切分。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Measures"
+    },
+    "trainbpe": {
+      "id": "claim-trainbpe",
+      "contribution": "trainbpe",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Vaswani 等（团队）",
+          "evidence": [
+            "data"
+          ],
+          "scope": "论文说明了算法和词表规模。仅凭这段文字无法确定代码版本和合并规则文件。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Uses"
+    },
+    "requestbytes": {
+      "id": "claim-requestbytes",
+      "contribution": "requestbytes",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "@andrenatal",
+          "evidence": [
+            "request",
+            "closure"
+          ],
+          "scope": "该账号提交了接口需求。结单说明指向两份合并请求，分别列作实现记录。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Proposes"
+    },
+    "modelbytes": {
+      "id": "claim-modelbytes",
+      "contribution": "modelbytes",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "@XapaJIaMnu",
+          "evidence": [
+            "modelPR",
+            "closure"
+          ],
+          "scope": "归属限于合并请求的提交。参与编写、审查或合并代码的其他人员可另行补录。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Implements"
+    },
+    "shortlist": {
+      "id": "claim-shortlist",
+      "contribution": "shortlist",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "@qianqianzhu",
+          "evidence": [
+            "shortPR",
+            "closure"
+          ],
+          "scope": "归属限于合并请求的提交。参与编写、审查或合并代码的其他人员可另行补录。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Implements"
+    },
+    "browser": {
+      "id": "claim-browser",
+      "contribution": "browser",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Bergamot 团队",
+          "evidence": [
+            "port"
+          ],
+          "scope": "本条依据 2022 年的技术报告。代码提交、测试用例和维护记录待补。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Implements"
+    },
+    "download": {
+      "id": "claim-download",
+      "contribution": "download",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Bergamot 团队",
+          "evidence": [
+            "pack"
+          ],
+          "scope": "接口修改和语言包分发可作为工程贡献单独登记，归属范围限于这两项工作。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Uses"
+    },
+    "distill": {
+      "id": "claim-distill",
+      "contribution": "distill",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Firefox Translations 团队",
+          "evidence": [
+            "teacher"
+          ],
+          "scope": "资料明确了教师模型的架构，未表明团队使用了 2017 年原论文的模型权重，也不足以认定师生模型的架构相同。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Uses"
+    },
+    "measure": {
+      "id": "claim-measure",
+      "contribution": "measure",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Firefox Translations 团队",
+          "evidence": [
+            "bench"
+          ],
+          "scope": "耗时按整个测试集统计，不能据此推算单个网页的翻译延迟。数据引自项目组报告，未经独立复测。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Measures"
+    },
+    "headcount": {
+      "id": "claim-headcount",
+      "contribution": "headcount",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Vaswani 等（团队）",
+          "evidence": [
+            "headsTrial"
+          ],
+          "scope": "这两种配置的 BLEU 均未超过基线。比较同时改变了每头维度，结论限于所列配置。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Measures"
+    },
+    "conjecture": {
+      "id": "claim-conjecture",
+      "contribution": "conjecture",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Pierre de Fermat",
+          "evidence": [
+            "fermatNote",
+            "fermatHistory"
+          ],
+          "scope": "登记内容为猜想及其提出者。初始五项均为素数，有限个实例不能证明全称命题。原始书信待补。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Proposes"
+    },
+    "refutation": {
+      "id": "claim-refutation",
+      "contribution": "refutation",
+      "claimant": "OKAP demo",
+      "status": "unreviewed",
+      "versions": [
+        {
+          "version": 1,
+          "contributor": "Leonhard Euler",
+          "evidence": [
+            "fermatNote",
+            "fermatHistory"
+          ],
+          "scope": "一个反例足以否定全称命题。反例归于欧拉，提出猜想的记录仍归于费马。",
+          "basis": "historicalEntry"
+        }
+      ],
+      "role": "Refutes"
+    }
+  },
+  "relationships": [
+    {
+      "id": "rel-1",
+      "source": "token",
+      "type": "Decomposes Into",
+      "target": "lookup",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-2",
+      "source": "token",
+      "type": "Decomposes Into",
+      "target": "tying",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-3",
+      "source": "token",
+      "type": "Combines",
+      "target": "position",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-4",
+      "source": "embedding",
+      "type": "Combines",
+      "target": "sinusoid",
+      "evidence": [
+        "pos1"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-5",
+      "source": "size",
+      "type": "Tests",
+      "target": "three",
+      "evidence": [
+        "trial"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-6",
+      "source": "shared",
+      "type": "Overlaps With",
+      "target": "three",
+      "evidence": [
+        "tie7",
+        "prior"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-7",
+      "source": "shared",
+      "type": "Derived From",
+      "target": "three",
+      "evidence": [
+        "tie7",
+        "prior"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "rel-8",
+      "source": "compare",
+      "type": "Tests",
+      "target": "sinusoid",
+      "evidence": [
+        "ablate",
+        "pos7"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-9",
+      "source": "lookup",
+      "type": "Overlaps With",
+      "target": "words",
+      "evidence": [
+        "bengio",
+        "token"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-10",
+      "source": "transformer",
+      "type": "Decomposes Into",
+      "target": "design",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-11",
+      "source": "transformer",
+      "type": "Decomposes Into",
+      "target": "attention",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-12",
+      "source": "transformer",
+      "type": "Decomposes Into",
+      "target": "position",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-13",
+      "source": "transformer",
+      "type": "Decomposes Into",
+      "target": "code",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-14",
+      "source": "first",
+      "type": "Implements",
+      "target": "replace",
+      "evidence": [
+        "roles7",
+        "arch"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-15",
+      "source": "multi",
+      "type": "Uses",
+      "target": "scale",
+      "evidence": [
+        "heads"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-16",
+      "source": "shared",
+      "type": "Applied To",
+      "target": "transformer",
+      "evidence": [
+        "token"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-17",
+      "source": "variants",
+      "type": "Overlaps With",
+      "target": "compare",
+      "evidence": [
+        "roles7",
+        "ablate"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "rel-18",
+      "source": "t2t",
+      "type": "Replaces",
+      "target": "engine",
+      "evidence": [
+        "roles7"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-19",
+      "source": "bpe",
+      "type": "Decomposes Into",
+      "target": "pairs",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-20",
+      "source": "bpe",
+      "type": "Applied To",
+      "target": "vocab",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-21",
+      "source": "bpe",
+      "type": "Related Topic",
+      "target": "tying",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-22",
+      "source": "adapt",
+      "type": "Extends",
+      "target": "compress",
+      "evidence": [
+        "sennrich"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-23",
+      "source": "raretest",
+      "type": "Tests",
+      "target": "adapt",
+      "evidence": [
+        "rare"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-24",
+      "source": "trainbpe",
+      "type": "Uses",
+      "target": "vocab",
+      "evidence": [
+        "data"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-25",
+      "source": "three",
+      "type": "Uses",
+      "target": "adapt",
+      "evidence": [
+        "prior"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-26",
+      "source": "firefox",
+      "type": "Decomposes Into",
+      "target": "files",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-27",
+      "source": "firefox",
+      "type": "Decomposes Into",
+      "target": "delivery",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-28",
+      "source": "firefox",
+      "type": "Decomposes Into",
+      "target": "models",
+      "evidence": [],
+      "status": "curated"
+    },
+    {
+      "id": "rel-29",
+      "source": "modelbytes",
+      "type": "Implements",
+      "target": "requestbytes",
+      "evidence": [
+        "modelPR",
+        "closure"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-30",
+      "source": "shortlist",
+      "type": "Implements",
+      "target": "requestbytes",
+      "evidence": [
+        "shortPR",
+        "closure"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-31",
+      "source": "download",
+      "type": "Uses",
+      "target": "files",
+      "evidence": [
+        "pack"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-32",
+      "source": "download",
+      "type": "Extends",
+      "target": "browser",
+      "evidence": [
+        "pack",
+        "port"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-33",
+      "source": "distill",
+      "type": "Uses",
+      "target": "transformer",
+      "evidence": [
+        "teacher"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-34",
+      "source": "measure",
+      "type": "Tests",
+      "target": "distill",
+      "evidence": [
+        "bench"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-35",
+      "source": "headcount",
+      "type": "Tests",
+      "target": "multi",
+      "evidence": [
+        "headsTrial"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-36",
+      "source": "refutation",
+      "type": "Refutes",
+      "target": "conjecture",
+      "evidence": [
+        "fermatNote",
+        "fermatHistory"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "rel-37",
+      "source": "size",
+      "type": "Tests",
+      "target": "decoderTie",
+      "evidence": [
+        "trial"
+      ],
+      "status": "documented"
+    }
+  ],
+  "views": {
+    "token": {
+      "active": "sinusoid",
+      "objects": [
+        "lookup",
+        "tying",
+        "position"
+      ]
+    },
+    "transformer": {
+      "active": "replace",
+      "objects": [
+        "design",
+        "attention",
+        "position",
+        "code"
+      ]
+    },
+    "bpe": {
+      "active": "adapt",
+      "objects": [
+        "pairs",
+        "vocab",
+        "tying"
+      ]
+    },
+    "firefox": {
+      "active": "requestbytes",
+      "objects": [
+        "files",
+        "delivery",
+        "models"
+      ]
+    },
+    "fermat": {
+      "active": "conjecture",
+      "objects": [
+        "fermat",
+        "counterexample"
+      ]
+    },
+    "words": {
+      "parent": "token",
+      "active": "embedding"
+    },
+    "scaled": {
+      "parent": "transformer",
+      "active": "scale"
+    },
+    "subword": {
+      "parent": "bpe",
+      "active": "adapt"
+    },
+    "training": {
+      "parent": "bpe",
+      "active": "trainbpe"
+    },
+    "compression": {
+      "parent": "bpe",
+      "active": "compress"
+    },
+    "port": {
+      "parent": "firefox",
+      "active": "browser"
+    },
+    "pack": {
+      "parent": "firefox",
+      "active": "download"
+    },
+    "student": {
+      "parent": "firefox",
+      "active": "distill"
+    },
+    "test": {
+      "parent": "firefox",
+      "active": "measure"
+    },
+    "wasm": {
+      "parent": "firefox",
+      "active": "browser"
+    }
+  },
+  "curation": {
+    "id": "OKAP demo",
+    "type": "AI-assisted historical registration",
+    "review": "pending"
+  }
+}
