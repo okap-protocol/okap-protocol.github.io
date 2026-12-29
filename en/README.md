@@ -6,6 +6,8 @@ Working Draft 0.6 · [中文](../README.md)
 
 - [White paper](whitepaper.md) · [PDF](whitepaper.pdf)
 - [Case 001 — Three names for one formula](case.md)
+- [002 — Erdős #339](https://okap-protocol.github.io/en/erdos.html) · [Markdown](erdos.md) · [JSON](erdos.json)
+- [003 — Components of language models](https://okap-protocol.github.io/en/architectures.html) · [Markdown](architectures.md) · [JSON](architectures.json)
 - [From computer science to the Transformer](https://okap-protocol.github.io/en/foundations.html) · [Illustrative graph and sources](foundations.json)
 - [Transformer knowledge graph](demo/graph.json) · [Page retrieval results](demo/results.json)
 

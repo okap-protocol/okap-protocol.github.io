@@ -1,0 +1,297 @@
+{
+  "namespace": "08b4a02c-056c-4670-8773-e6509b7db156",
+  "case": "002",
+  "slug": "erdos",
+  "title": "Erdős #339: A proof and its rediscovery",
+  "intro": "A 2003 paper answered the question. In 2025, researchers used GPT‑5 Pro to match the paper to a catalogue entry that lacked a known solution. A Lean formalization appeared in a public repository in 2026.",
+  "heads": [
+    "Question and proof",
+    "Later work"
+  ],
+  "columns": [
+    [
+      "question",
+      "proof"
+    ],
+    [
+      "search",
+      "lean"
+    ]
+  ],
+  "active": "search",
+  "records": {
+    "question": {
+      "id": "question",
+      "kind": "Contribution",
+      "version": 1,
+      "year": "1980",
+      "title": "Problem record",
+      "caption": "Erdős & Graham",
+      "role": "Documents",
+      "work": "Let A be an additive basis of order r, so every sufficiently large integer is a sum of at most r members of A. Do sums of exactly r distinct members of A form a set of positive lower density? Lower density is the limit inferior of the fraction of integers from 1 to N that belong to the set.",
+      "scope": "The year refers to the collection. Its authors are listed as documenting the problem. The date of first proposal and individual roles remain open. The number follows Thomas Bloom’s catalogue.",
+      "evidence": [
+        "eg",
+        "catalog",
+        "paper"
+      ],
+      "topic": "",
+      "claim": {
+        "id": "claim-question",
+        "kind": "Claim",
+        "version": 1,
+        "claimant": "OKAP demo",
+        "contribution": "question",
+        "contributor": "Paul Erdős & Ronald L. Graham",
+        "role": "Documents",
+        "evidence": [
+          "eg",
+          "catalog",
+          "paper"
+        ]
+      }
+    },
+    "proof": {
+      "id": "proof",
+      "kind": "Contribution",
+      "version": 1,
+      "year": "2003",
+      "title": "Published proof",
+      "caption": "Hegyvári et al.",
+      "role": "Proves",
+      "work": "The authors proved positive lower density for the restricted sumset. Their paper also treats a conjecture about upper density. This entry covers only the lower-density result for additive bases.",
+      "scope": "The year and statement follow the journal volume and abstract. The byline supports joint attribution. The material cited here does not divide the proof into individual steps.",
+      "evidence": [
+        "paper",
+        "catalog"
+      ],
+      "topic": "",
+      "claim": {
+        "id": "claim-proof",
+        "kind": "Claim",
+        "version": 1,
+        "claimant": "OKAP demo",
+        "contribution": "proof",
+        "contributor": "Norbert Hegyvári · François Hennecart · Alain Plagne",
+        "role": "Proves",
+        "evidence": [
+          "paper",
+          "catalog"
+        ]
+      }
+    },
+    "search": {
+      "id": "search",
+      "kind": "Contribution",
+      "version": 1,
+      "year": "2025",
+      "title": "Literature search",
+      "caption": "Sawhney · GPT‑5 Pro",
+      "role": "Locates",
+      "work": "Sawhney supplied a screenshot of the problem to GPT‑5 Pro. The search connected the catalogue entry to an existing proof. Sawhney and Mark Sellke documented the search in their joint report.",
+      "scope": "The report attributes the session in [Saw25a]. The searcher, tool and authors of the report have different roles. The proof remains attributed to the 2003 authors.",
+      "evidence": [
+        "report",
+        "log",
+        "paper"
+      ],
+      "topic": "",
+      "claim": {
+        "id": "claim-search",
+        "kind": "Claim",
+        "version": 1,
+        "claimant": "OKAP demo",
+        "contribution": "search",
+        "contributor": "Mehtaab Sawhney",
+        "role": "Locates",
+        "evidence": [
+          "report",
+          "log",
+          "paper"
+        ]
+      },
+      "tool": "GPT-5 Pro",
+      "reportAuthors": [
+        "Mehtaab Sawhney",
+        "Mark Sellke"
+      ]
+    },
+    "lean": {
+      "id": "lean",
+      "kind": "Contribution",
+      "version": 1,
+      "year": "2026",
+      "title": "Lean contribution",
+      "caption": "Boris Alexeev",
+      "role": "Deposits",
+      "work": "Boris Alexeev committed Erdos339.lean. The file cites the 2003 proof and lists Codex and GPT-5.6 Sol as formal authors. The theorem erdos_339 states that the restricted sumset has positive lower density.",
+      "scope": "This entry attributes the commit. The file header and theorem statement were inspected. No local compilation was performed. An independent verifier and verification log remain undocumented here.",
+      "evidence": [
+        "commit",
+        "header",
+        "statement"
+      ],
+      "topic": "",
+      "claim": {
+        "id": "claim-lean",
+        "kind": "Claim",
+        "version": 1,
+        "claimant": "OKAP demo",
+        "contribution": "lean",
+        "contributor": "Boris Alexeev",
+        "role": "Deposits",
+        "evidence": [
+          "commit",
+          "header",
+          "statement"
+        ]
+      },
+      "formalAuthorsAsListed": [
+        "Codex",
+        "GPT-5.6 Sol"
+      ],
+      "independentVerification": null
+    }
+  },
+  "relationships": [
+    {
+      "id": "proof-question",
+      "kind": "Relationship",
+      "version": 1,
+      "source": "proof",
+      "target": "question",
+      "type": "Proves",
+      "label": "answers",
+      "evidence": [
+        "paper",
+        "catalog"
+      ],
+      "assertedBy": "OKAP demo"
+    },
+    {
+      "id": "search-question",
+      "kind": "Relationship",
+      "version": 1,
+      "source": "search",
+      "target": "question",
+      "type": "Investigates",
+      "label": "concerns",
+      "evidence": [
+        "report"
+      ],
+      "assertedBy": "OKAP demo"
+    },
+    {
+      "id": "search-proof",
+      "kind": "Relationship",
+      "version": 1,
+      "source": "search",
+      "target": "proof",
+      "type": "Locates",
+      "label": "identified",
+      "evidence": [
+        "report",
+        "paper"
+      ],
+      "assertedBy": "OKAP demo"
+    },
+    {
+      "id": "lean-proof",
+      "kind": "Relationship",
+      "version": 1,
+      "source": "lean",
+      "target": "proof",
+      "type": "CitesProof",
+      "label": "cites the proof in",
+      "evidence": [
+        "header",
+        "statement"
+      ],
+      "assertedBy": "OKAP demo"
+    }
+  ],
+  "sources": {
+    "catalog": {
+      "title": "Thomas F. Bloom · Erdős Problems",
+      "locator": "Problem 339 · statement and references",
+      "url": "https://www.erdosproblems.com/339"
+    },
+    "paper": {
+      "title": "Hegyvári, Hennecart & Plagne · A proof of two Erdős conjectures on restricted addition and further results",
+      "locator": "2003 · vol. 560, pp. 199–220 · second conjecture in the abstract",
+      "url": "https://doi.org/10.1515/crll.2003.055"
+    },
+    "report": {
+      "title": "Mehtaab Sawhney & Mark Sellke · Early science acceleration experiments with GPT-5",
+      "locator": "§II.2, pp. 25–26 · list of prior solutions and search for #339",
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf#page=26"
+    },
+    "eg": {
+      "title": "P. Erdős & R. L. Graham · Old and New Problems and Results in Combinatorial Number Theory",
+      "locator": "1980 collection · cited via the search report, p. 87 [EG80]",
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf#page=87"
+    },
+    "log": {
+      "title": "Mehtaab Sawhney · Interaction with GPT-5 Pro",
+      "locator": "Report p. 89 [Saw25a] · attribution of the search session",
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf#page=89"
+    },
+    "commit": {
+      "title": "Boris Alexeev · Add Erdos339",
+      "locator": "17 Aug 2026 · initial commit 9482cc9",
+      "url": "https://github.com/plby/lean-proofs/commit/9482cc90c4b51c9fa76d43f4920cec3ea6ceb51b"
+    },
+    "header": {
+      "title": "Erdos339.lean · 33a6b9a",
+      "locator": "Lines 1–25 · credits, toolchain and source paper",
+      "url": "https://github.com/plby/lean-proofs/blob/33a6b9a285cb64ac276ce4d0b3a4111b82c972b6/src/latest/ErdosProblems/Erdos339.lean#L1-L25"
+    },
+    "statement": {
+      "title": "Erdos339.lean · erdos_339",
+      "locator": "Lines 456–457 · theorem statement",
+      "url": "https://github.com/plby/lean-proofs/blob/33a6b9a285cb64ac276ce4d0b3a4111b82c972b6/src/latest/ErdosProblems/Erdos339.lean#L456-L457"
+    },
+    "tao": {
+      "title": "Terence Tao · The story of Erdős problem #1026",
+      "locator": "8 Dec 2025 · formulation, update on Steele and 7 December proofs",
+      "url": "https://terrytao.wordpress.com/2025/12/08/the-story-of-erdos-problem-126/"
+    },
+    "slides": {
+      "title": "Terence Tao · AI contributions to Erdős problems",
+      "locator": "pp. 29–31 · sources for the square case",
+      "url": "https://terrytao.wordpress.com/wp-content/uploads/2026/01/ai-contributions-to-erdos-problems.pdf#page=30"
+    },
+    "twy": {
+      "title": "Tidor, Wang & Yang · 1-color-avoiding paths, special tournaments, and incidence geometry",
+      "locator": "2016 preprint · connection to this problem identified in Tao’s account",
+      "url": "https://arxiv.org/abs/1608.04153v1"
+    }
+  },
+  "extra": "Comparison · The square case of #1026",
+  "lead": "The sources reviewed for #339 do not establish an independent second proof. Problem #1026 illustrates a different sequence of events. Two approaches led to the same result before an earlier paper was located. Only sequences of length k² are considered below.",
+  "notes": [
+    {
+      "title": "Scope of the proposition",
+      "body": "For a sequence of k² distinct positive numbers, a monotone subsequence captures at least 1/k of the total sum. Stijn Cambie conjectured that 1/k is sharp. Tao later noted that an AI-assisted search found the same conjecture in Section 12 of a 1980 paper by Steele.",
+      "evidence": [
+        "tao"
+      ]
+    },
+    {
+      "title": "Two proof methods",
+      "body": "Tao reports that in December 2025 Boris Alexeev ran Aristotle and obtained a Lean proof using rectangle packing. Koishi Chan then gave a different argument using a blow-up construction and the Erdős–Szekeres theorem.",
+      "evidence": [
+        "tao",
+        "slides"
+      ]
+    },
+    {
+      "title": "Earlier record",
+      "body": "Tao reports that a conventional search then located the argument in a 2016 paper by Tidor, Wang and Yang. A different proof method, independent discovery and first publication require separate evidence.",
+      "evidence": [
+        "slides",
+        "twy"
+      ]
+    }
+  ]
+}

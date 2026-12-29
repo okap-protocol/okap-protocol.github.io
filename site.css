@@ -64,3 +64,7 @@ html:lang(en) article h1{font-size:23px}
 .wide>a{display:inline-block;margin:4px 18px 0 0}
 
 .morecases{display:flex;flex-wrap:wrap;gap:5px 25px;margin:20px 0;font-size:15px}
+.case-menu{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:14px;margin:24px 0 16px;border-bottom:1px solid #cfdfdb;padding-bottom:10px}
+.case-menu a[aria-current]{font-weight:700;color:#193b42}
+.case-menu a[aria-current]::after{content:"";display:block;height:3px;background:#118574;border-radius:2px}
+.links + .morecases{margin-top:-20px;margin-bottom:34px}

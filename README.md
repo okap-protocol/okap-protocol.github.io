@@ -6,6 +6,8 @@
 
 - [白皮书](whitepaper.md) · [PDF](whitepaper.pdf)
 - [SiLU、SiL 与 Swish 的定义及贡献归属](case.md)
+- [002 — Erdős 第 339 题](https://okap-protocol.github.io/erdos.html) · [Markdown](erdos.md) · [JSON](erdos.json)
+- [003 — 语言模型架构](https://okap-protocol.github.io/architectures.html) · [Markdown](architectures.md) · [JSON](architectures.json)
 - [从计算机科学到 Transformer](https://okap-protocol.github.io/foundations.html) · [谱系示例与出处](foundations.json)
 - [Transformer 专题数据](demo/graph.json) · [检索对照数据](demo/results.json)
 
