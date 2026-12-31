@@ -119,3 +119,8 @@ h1{font-size:26px}h2{font-size:21px}h2 small{font-size:14px}.muted{font-size:13p
 }
 
 .language{color:#a7f3de;font-size:14px;white-space:nowrap}
+
+.traffic-note{width:min(1080px,91%);margin:0 auto 26px;color:#47626a;font:14px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+.traffic-note summary{cursor:pointer;width:fit-content}
+.traffic-note a{color:#006858;text-decoration:underline}
+.traffic-note p{max-width:810px;margin:6px 0}
